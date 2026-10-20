@@ -3,9 +3,24 @@ namespace Legion
 {
     public sealed partial class CombatWorld
     {
-        public const float ShieldChaseRadius=.75f;
+        public const float FormationSpacing=.25f,ProtectionFieldRadius=.8f;
+        public Vector2 SquadCenter {get;private set;}
+        public float SquadRadius {get;private set;}
+        public float ShieldLeashRadius=>SquadRadius+.4f;
+        private void UpdateSquadBounds()
+        {
+            Vector2 sum=Vector2.zero;int count=0;
+            foreach(var ally in Entities)if(ally.Alive&&!ally.IsEnemy&&!ally.isDecoy){sum+=ally.position;count++;}
+            SquadCenter=count>0?sum/count:Anchor;SquadRadius=FormationSpacing*Mathf.Sqrt(Mathf.Max(1,count));
+        }
         private bool ShieldCanEngage(UnitRuntime u,UnitRuntime target)
-        {return Vector2.Distance(FormationPosition(u),target.position)<=ShieldChaseRadius+u.range;}
+        {return Vector2.Distance(u.position,target.position)<=u.range;}
+        public bool HasProtectionField(UnitRuntime target)
+        {
+            if(Build.Stack("C33")==0||!target.Alive||target.IsEnemy||target.isDecoy)return false;
+            foreach(var ally in Entities)if(ally!=target&&ally.Alive&&!ally.IsEnemy&&!ally.isDecoy&&ally.definition.kind==UnitKind.Shield&&(ally.position-target.position).sqrMagnitude<=ProtectionFieldRadius*ProtectionFieldRadius)return true;
+            return false;
+        }
         private void ActorTick(UnitRuntime u,float dt)
         {
             if(u.knockedUntil>GameTime){u.position=SafePosition(u.position+u.knockVelocity*dt);u.knockVelocity*=Mathf.Exp(-5*dt);return;}
@@ -21,18 +36,17 @@ namespace Legion
             UnitRuntime target=u.targetSlot>=0?Entities[u.targetSlot]:null;
             bool healer=u.definition.kind==UnitKind.Medic||u.definition.kind==UnitKind.Engineer;
             if(target!=null&&(!target.Alive||target.generation!=u.targetGeneration||(!healer&&target.IsEnemy==u.IsEnemy)||Vector2.Distance(u.position,target.position)>u.range+5)&&!(u.definition.kind==UnitKind.Shield&&u.targetLockedUntil>GameTime&&target.Alive&&target.generation==u.targetGeneration))target=null;
-            if(target!=null&&u.definition.kind==UnitKind.Shield&&!ShieldCanEngage(u,target))target=null;
+            if(target!=null&&(u.definition.kind==UnitKind.Shield&&!ShieldCanEngage(u,target)||u.definition.kind==UnitKind.ArmorBreaker&&Vector2.Distance(u.position,target.position)>u.range))target=null;
             if(u.nextAcquire<=GameTime)
             {
                 u.nextAcquire=GameTime+(u.definition.kind==UnitKind.Grenadier?0.25f:0.2f);
-                if(healer||target==null||u.definition.kind==UnitKind.Grenadier)
+                if(healer||target==null||u.definition.kind==UnitKind.Grenadier||u.definition.kind==UnitKind.ArmorBreaker&&u.focusUntil>GameTime||RangedBaitActive(u))
                 {
                     var acquired=Acquire(u,healer);if(acquired!=null&&u.definition.kind==UnitKind.Shield)u.targetLockedUntil=GameTime+1.25f;target=acquired;
                 }
                 if(target==null&&u.definition.kind==UnitKind.Engineer)target=Acquire(u,false);
                 u.targetSlot=target==null?-1:target.slot;u.targetGeneration=target==null?0:target.generation;
             }
-            bool shieldChasing=false;
             Vector2 destination=u.IsEnemy?Anchor:u.position;
             float distance=target==null?999:Vector2.Distance(u.position,target.position);
             if(target!=null)u.direction=(target.position-u.position).normalized;
@@ -49,9 +63,11 @@ namespace Legion
                 else QueueDamage(target,u,u.attack,u.definition.damageType);
                 u.nextAttack=GameTime+u.interval;
             }
+            // A melee unit that can attack holds its ground, including against crowd separation.
+            if(u.IsEnemy&&u.range<=2&&target!=null&&distance<=u.range){u.stuckTime=0;return;}
             if(u.IsEnemy)
             {
-                if(target!=null&&distance>u.range*0.9f)destination=target.position;
+                if(target!=null)destination=target.position;
                 if(u.definition.kind==UnitKind.Stinger&&target!=null)
                 {
                     if(distance<2.5f&&GameTime>=u.nextRetreat){u.retreatUntil=GameTime+1;u.nextRetreat=GameTime+2;}
@@ -61,40 +77,33 @@ namespace Legion
             else
             {
                 destination=FormationPosition(u);
-                bool shield=u.definition.kind==UnitKind.Shield;
-                if(shield)
-                {
-                    // Follow the squad and recover the front-row seat before advancing defensively.
-                    if(AnchorVelocity.sqrMagnitude<.01f&&Vector2.Distance(u.position,destination)<=ShieldChaseRadius&&target!=null&&distance>u.range&&ShieldCanEngage(u,target))
-                    {destination+=Vector2.ClampMagnitude(target.position-destination,ShieldChaseRadius);shieldChasing=true;}
-                    if(target!=null&&distance<=u.range&&AnchorVelocity.sqrMagnitude<.01f&&Vector2.Distance(u.position,FormationPosition(u))<=ShieldChaseRadius)destination=u.position;
-                }
-                else
-                {
-                    if(target!=null&&distance>u.range*.9f&&Vector2.Distance(target.position,Anchor)<4.5f)destination=target.position;
-                    if(target!=null&&distance<=u.range&&AnchorVelocity.sqrMagnitude<.01f)destination=u.position;
-                }
+                if(u.definition.kind!=UnitKind.Shield&&AnchorVelocity.sqrMagnitude<.01f&&target!=null&&distance<=u.range&&Vector2.Distance(u.position,Anchor)<=SquadRadius+.5f)destination=u.position;
             }
             float moveSpeed=CombatMath.Speed(u.definition.speed,u.speed/u.definition.speed+(!u.IsEnemy&&rallyUntil>GameTime?Build.Value("C25",.3f)*CommandPower("C25"):0));
-            if(shieldChasing)moveSpeed*=.5f;
             if(u.stationedUntil>GameTime)moveSpeed*=.3f;
             Vector2 velocity=Vector2.ClampMagnitude((destination-u.position)*4,moveSpeed);
-            int n=grid.Query(u.position,0.65f,neighbors);
-            for(int i=0;i<n;i++){var other=Entities[neighbors[i]];if(other==u||!other.Alive)continue;var delta=u.previousPosition-other.previousPosition;float d=delta.magnitude;if(d<0.55f)velocity+=(d<0.001f?(u.slot<other.slot?Vector2.left:Vector2.right):delta/d)*(0.55f-d)*3;}
+            int n=grid.Query(u.position,u.FootRadius+.36f,neighbors);
+            for(int i=0;i<n;i++){var other=Entities[neighbors[i]];if(other==u||!other.Alive)continue;var delta=u.previousPosition-other.previousPosition;float d=delta.magnitude,gap=u.FootRadius+other.FootRadius;if(d<gap)velocity+=(d<0.001f?(u.slot<other.slot?Vector2.left:Vector2.right):delta/d)*(gap-d)*8;}
             if(velocity.sqrMagnitude<0.0004f)velocity=Vector2.zero;
             if(u.slowUntil>GameTime)velocity*=0.7f;
             var next=SafePosition(u.position+Vector2.ClampMagnitude(velocity,moveSpeed)*dt);
             if((next-u.position).sqrMagnitude<0.000001f&&velocity.sqrMagnitude>0.2f)u.stuckTime+=dt;else u.stuckTime=0;
             if(u.stuckTime>1)next=SafePosition(next+new Vector2(-velocity.y,velocity.x).normalized*dt);
             if(u.stuckTime>3){next=SafePosition(u.IsEnemy?u.position+Heading:FormationPosition(u));u.stuckTime=0;TraceEvent("stuck_recovery",u.entityId.ToString());}
+            if(!u.IsEnemy&&u.definition.kind==UnitKind.Shield&&AnchorVelocity.sqrMagnitude<.01f&&(u.position-SquadCenter).sqrMagnitude<=ShieldLeashRadius*ShieldLeashRadius)
+                next=SquadCenter+Vector2.ClampMagnitude(next-SquadCenter,ShieldLeashRadius);
             u.position=next;
         }
         private Vector2 FormationPosition(UnitRuntime u)
         {
-            float front=u.definition.kind==UnitKind.Shield?1.2f:u.definition.kind==UnitKind.Grenadier?0:(u.definition.kind==UnitKind.Medic||u.definition.kind==UnitKind.Engineer)?-1.5f:-.8f;
-            float angle=u.formationSeat*2.399963f, radius=.48f*Mathf.Sqrt(u.formationSeat+1);
-            return SafePosition(Anchor+Heading*(front+Mathf.Sin(angle)*radius)+new Vector2(Heading.y,-Heading.x)*(Mathf.Cos(angle)*radius));
+            // All kinds share the same compact, world-aligned spiral; close gaps after casualties.
+            int rank=0;
+            foreach(var ally in Entities)if(ally.Alive&&!ally.IsEnemy&&!ally.isDecoy&&ally.formationSeat<u.formationSeat)rank++;
+            float angle=rank*2.399963f,radius=FormationSpacing*Mathf.Sqrt(rank+.5f);
+            return SafePosition(Anchor+new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*radius);
         }
+        private bool RangedBaitActive(UnitRuntime u)=>Build.Stack("C34")>0&&u.IsEnemy&&!u.IsBoss&&u.definition.range>2;
+        private static int ThreatPriority(UnitRuntime u)=>u.definition.kind==UnitKind.Bomber?5:u.definition.kind==UnitKind.Drone?4:u.definition.kind==UnitKind.Stinger?3:u.IsBoss?2:0;
         private UnitRuntime Acquire(UnitRuntime u,bool healer)
         {
             UnitRuntime best=null;float score=float.NegativeInfinity;
@@ -115,8 +124,14 @@ namespace Legion
                     s=-d;
                     if(u.IsEnemy&&v.isDecoy&&!u.IsBoss)s+=10000;
                     if(u.IsBoss&&v.isDecoy)continue;
+                    if(RangedBaitActive(u)&&v.definition.kind==UnitKind.Shield&&!v.isDecoy)s+=5000;
                     if(u.definition.kind==UnitKind.Rifle)s=-v.hp-d*0.01f;
-                    if(u.definition.kind==UnitKind.ArmorBreaker&&v.definition.heavy)s+=1000;
+                    if(u.definition.kind==UnitKind.ArmorBreaker)
+                    {
+                        if(d>u.range)continue;
+                        if(u.focusUntil>GameTime)s=ThreatPriority(v)*10000-d;
+                        else if(v.definition.heavy)s+=1000;
+                    }
                     if(u.definition.kind==UnitKind.Grenadier){int dense=grid.Query(v.position,u.aoeRadius,auraQuery);int enemies=0;for(int j=0;j<dense;j++)if(Entities[auraQuery[j]].Alive&&Entities[auraQuery[j]].IsEnemy)enemies++;s+=Mathf.Min(enemies,u.aoeLimit)*100;}
                 }
                 if(s>score){score=s;best=v;}

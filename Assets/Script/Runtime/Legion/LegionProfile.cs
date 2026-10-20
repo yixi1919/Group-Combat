@@ -5,7 +5,7 @@ namespace Legion
     [Serializable]
     public sealed class LegionProfile
     {
-        public int schemaVersion=2,progressionRevision=3;
+        public int schemaVersion=2,progressionRevision=4;
         public int adTickets,blindBoxes,stageChestMask,dailySupplyMask,shopAdRefreshes;
         public int[] enhancementLevels=new int[40],enhancementFragments=new int[40],dailyAdProgress=new int[9];
         public string[] enhancementUpgradeDays=new string[40];
@@ -21,7 +21,7 @@ namespace Legion
         public int diamonds,stamina=100,commandSlots=3,firstClearDiamondMask;
         public long staminaTick;
         public float cameraSize=9.6f;
-        public int[] commandLevels={0,1,0,0,0,0,1,1,0,0,0,0},commandFragments=new int[12];
+        public int[] commandLevels={0,1,0,0,0,0,1,1,0,0,0,0,0},commandFragments=new int[ProgressionRules.CommandCount];
         public int[] dailyProgress=new int[5];public bool[] dailyClaimed=new bool[5];
         public int dailyActivity,weeklyActivity,dailyChestMask,weeklyChestMask;
         public string weekStamp="",challengeDay="";
@@ -34,7 +34,7 @@ namespace Legion
         public List<string> claims=new List<string>(),discovered=new List<string>();
         public bool IsStageUnlocked(int index)=>index==0||index>0&&index<8&&((stageStars[index-1]&1)!=0||(firstClearDiamondMask&(1<<(index-1)))!=0);
         public bool RelicUnlocked=>(stageStars[7]&1)!=0;
-        public int CommandLevel(string id){int i=ProgressionRules.CommandIndex(id);return i<0||commandLevels==null?0:commandLevels[i];}
+        public int CommandLevel(string id){int i=ProgressionRules.CommandIndex(id);return i<0||commandLevels==null||i>=commandLevels.Length?0:commandLevels[i];}
     }
     public sealed class RunResult
     {

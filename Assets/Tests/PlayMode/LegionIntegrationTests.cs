@@ -27,6 +27,25 @@ public sealed class LegionIntegrationTests
     {
         if(Boot!=null){Boot.Scenes.Load("LegionBase");yield return null;yield return null;Set(Boot.LegionMeta,"Profile",original);Set(Boot.LegionMeta,"IsReadOnly",readOnly);}
     }
+    [UnityTest]public IEnumerator NewFocusCommandCanBeUnlockedAndAppearsInResearchWithFixedBait()
+    {
+        var p=Boot.LegionMeta.Profile;p.commandFragments[12]=10;Assert.True(Boot.LegionMeta.UpgradeCommand(12));Assert.That(p.CommandLevel("C35"),Is.EqualTo(1));Assert.False(Boot.LegionMeta.UpgradeEnhancement("C34"));
+        var view=UnityEngine.Object.FindObjectOfType<LegionBaseController>();typeof(LegionBaseController).GetMethod("ShowCommands",Flags).Invoke(view,null);yield return null;
+        var library=GameObject.Find("LegionCommandLibrary");Assert.NotNull(library.transform.Find("Scroll/Content/C35"));
+        typeof(LegionBaseController).GetMethod("ClosePanel",Flags).Invoke(view,new object[]{library.GetComponent<RectTransform>()});
+        typeof(LegionBaseController).GetMethod("ShowEnhancements",Flags).Invoke(view,null);yield return null;
+        Assert.NotNull(GameObject.Find("LegionEnhancements").transform.Find("Scroll/Content/C34"));
+    }
+    [UnityTest]public IEnumerator ProtectionFieldsRenderOnlyForLivingShieldUnitsAndStayFixedOutsideGrowth()
+    {
+        Assert.False(Boot.LegionMeta.UpgradeEnhancement("C33"));
+        UnityEngine.Object.FindObjectOfType<LegionBaseController>().EnterStage(0,101);
+        int guard=0;while(UnityEngine.Object.FindObjectOfType<LegionGameController>()==null&&guard++<200)yield return null;yield return null;
+        var c=UnityEngine.Object.FindObjectOfType<LegionGameController>();c.World.ApplyCard(new CardOffer(Boot.LegionConfig.Card("C33"),"C33",1));c.ShowPause();yield return null;
+        var field=GameObject.Find("ProtectionField0").GetComponent<LineRenderer>();Assert.True(field.enabled);Assert.That(field.positionCount,Is.GreaterThan(20));Assert.That(Vector2.Distance(field.GetPosition(0),c.World.Entities[0].position),Is.EqualTo(.8f).Within(.01f));
+        Assert.True(GameObject.Find("ProtectionField1").GetComponent<LineRenderer>().enabled);Assert.IsNull(GameObject.Find("ProtectionField2"));
+        c.World.Entities[0].hp=0;yield return null;Assert.False(field.enabled);
+    }
     [UnityTest]public IEnumerator CodexWrapsAndCompactPopupsBlockTheBackgroundWhileStaminaCountsDown()
     {
         var view=UnityEngine.Object.FindObjectOfType<LegionBaseController>();
@@ -225,7 +244,7 @@ public sealed class LegionIntegrationTests
         UnityEngine.Object.FindObjectOfType<LegionBaseController>().EnterStage(0,91);int safety=0;while(UnityEngine.Object.FindObjectOfType<LegionGameController>()==null&&safety++<200)yield return null;yield return null;
         var c=UnityEngine.Object.FindObjectOfType<LegionGameController>();Assert.That(c.ActiveTerrainTiles,Is.EqualTo(49));var healer=c.World.Entities[5];var target=c.World.Entities[0];target.hp=50;
         typeof(CombatWorld).GetMethod("Heal",Flags).Invoke(c.World,new object[]{healer,target,10f});yield return null;Assert.NotNull(GameObject.Find("HealingBeam"));Assert.True(GameObject.Find("HealingBeam").GetComponent<LineRenderer>().enabled);Assert.NotNull(GameObject.Find("HealingCross"));
-        var far=new Vector2(5000,-5000);var delta=far-c.World.Anchor;Set(c.World,"Anchor",far);foreach(var u in c.World.Entities)if(u.Alive){u.position+=delta;u.previousPosition+=delta;}c.battleCamera.transform.position=new Vector3(5000,-5000.4f,-10);yield return null;foreach(var view in c.GetComponentsInChildren<LegionUnitView>())Assert.That(view.body.sortingOrder,Is.GreaterThan(-1000).And.LessThan(2000));Assert.That(c.ActiveTerrainTiles,Is.EqualTo(49));Assert.NotNull(GameObject.Find("Terrain_416_-417"));
+        var far=new Vector2(5000,-5000);var delta=far-c.World.Anchor;Set(c.World,"Anchor",far);foreach(var u in c.World.Entities)if(u.Alive){u.position+=delta;u.previousPosition+=delta;}c.battleCamera.transform.position=new Vector3(5000,-5000.4f,-10);yield return null;foreach(var view in c.GetComponentsInChildren<LegionUnitView>())Assert.That(view.body.sortingOrder,Is.GreaterThan(0).And.LessThan(20000));Assert.That(c.ActiveTerrainTiles,Is.EqualTo(49));Assert.NotNull(GameObject.Find("Terrain_416_-417"));
     }
     [UnityTest]public IEnumerator DeveloperNCompletesNewestStageAndUnlocksTheNext()
     {

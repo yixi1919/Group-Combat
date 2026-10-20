@@ -1,0 +1,33 @@
+{
+  "version": "0.3.2",
+  "editModeUniquePassed": 78,
+  "playModePassed": 23,
+  "totalUniquePassed": 101,
+  "balanceHash": "e95a7685b7131d06f5b701b70e775b140693d74bf38512654ebe929c2ba4e399",
+  "squad": {
+    "radiusFormula": ".42 * sqrt(living non-decoy allies)",
+    "shieldExtraLeash": 0.75,
+    "shieldSpeed": 2.7,
+    "commonSpeed": 2.4,
+    "medicSpeed": 2.3
+  },
+  "protectionField": {
+    "card": "C33",
+    "radius": 2,
+    "reduction": 0.1,
+    "maxSelections": 1,
+    "stackable": false,
+    "outsideGrowth": false
+  },
+  "screenshots": [
+    "compact-squad-fields.png"
+  ],
+  "playerGrowthModified": false,
+  "build": {
+    "target": "StandaloneWindows64",
+    "sizeMB": 131.95,
+    "errors": 0,
+    "warnings": 0,
+    "startup": "D3D11 alive after 8s; no exceptions or ERROR entries"
+  }
+}

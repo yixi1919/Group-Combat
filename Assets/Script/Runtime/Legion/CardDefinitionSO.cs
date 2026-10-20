@@ -21,5 +21,6 @@ namespace Legion
         public bool rare;
         public int weight, maxStacks, requiredCount;
         public CardEffectDefinition[] effects;
+        public bool FixedEnhancement=>id=="C33"||id=="C34";
     }
 }

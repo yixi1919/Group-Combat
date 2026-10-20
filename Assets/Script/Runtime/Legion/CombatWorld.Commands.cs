@@ -23,6 +23,7 @@ namespace Legion
             if(card!=null)
             {
                 if(card.category==CardCategory.Recruit){Spawn(Config.Unit(card.requiredUnit),SafePosition(Anchor+new Vector2((AllyCount%3)-1,-1.5f)));return;}
+                if(card.FixedEnhancement&&Build.Stack(card.id)>0)return;
                 Build.Add(card.id);
             }
             else switch(offer.id)
@@ -36,7 +37,7 @@ namespace Legion
             }
             foreach(var u in Entities)if(u.Alive&&!u.IsEnemy)StatResolver.Resolve(u,Build,Profile,Stage.multiplier,GameTime);
         }
-        public bool IsGlobalCommand(string id)=>id=="C25"||id=="C30"||id=="C32";
+        public bool IsGlobalCommand(string id)=>id=="C25"||id=="C30"||id=="C32"||id=="C35";
         public SkillGeometry CommandGeometry(string id,Vector2 point)
         {
             if(IsGlobalCommand(id)){float radius=3;foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)radius=Mathf.Max(radius,Vector2.Distance(u.position,Anchor)+.5f);return Circle(Anchor,radius);}
@@ -45,6 +46,7 @@ namespace Legion
         public int CommandTargetCount(string id,Vector2 point)
         {
             if(id=="C25"||id=="C27"||id=="C30")return AllyCount;
+            if(id=="C35")return Count(UnitKind.ArmorBreaker);
             if(id=="C32")return Population<Build.PopulationCap&&AllyCount<60?1:0;
             if(id=="C26")return FindFusionGroup(point,CommandGeometry(id,point).radius);
             bool enemy=id=="C22"||id=="C23"||id=="C28";int count=0;var shape=CommandGeometry(id,point);
@@ -70,6 +72,11 @@ namespace Legion
             {
                 int minimum=int.MaxValue;for(int i=0;i<6;i++)if(counts[i]>0)minimum=Mathf.Min(minimum,counts[i]);int matches=0;for(int i=0;i<6;i++)if(counts[i]>0&&counts[i]==minimum)fusionCandidates[matches++]=i;
                 if(matches==0)return false;int kind=fusionCandidates[dropRandom.Range(matches)];if(Spawn(Config.Data.units[kind],SafePosition(Anchor+Vector2.down))==null)return false;
+            }
+            else if(id=="C35")
+            {
+                foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy&&u.definition.kind==UnitKind.ArmorBreaker)
+                {u.focusUntil=GameTime+CommandDuration(id,8);u.nextAcquire=GameTime;StatResolver.Resolve(u,Build,Profile,Stage.multiplier,GameTime);}
             }
             else if(id=="C30"){foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)u.stationedUntil=GameTime+10;}
             else if(id=="C25")rallyUntil=GameTime+CommandDuration(id,5);

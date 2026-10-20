@@ -1,0 +1,37 @@
+{
+  "version": "0.3.4",
+  "editModePassed": 106,
+  "playModePassed": 24,
+  "totalPassed": 130,
+  "balanceHash": "e9dbcb80973d077f93b4e8c7df9a107e6898bb703abbc2b64188abeae74b1865",
+  "protectionRadius": 0.8,
+  "shieldChases": false,
+  "normalFootRadius": 0.13,
+  "bossFootRadius": 0.3,
+  "formationSpacing": 0.25,
+  "newCards": {
+    "C34": "诱饵",
+    "C35": "集中攻击"
+  },
+  "sniperKind": "U03 ArmorBreaker",
+  "focus": {
+    "baseDuration": 8,
+    "baseRangeBonus": 0.5,
+    "maxDuration": 9.6,
+    "maxRange": 9.6
+  },
+  "bomberBlastMultiplier": 10,
+  "commandSaveMigration": "12 to 13; preserve levels and fragments",
+  "shadows": "shared mesh and material; static world scale and ground origin",
+  "screenshots": [
+    "ground-shadow-close.png"
+  ],
+  "playerGrowthModified": false,
+  "build": {
+    "target": "StandaloneWindows64",
+    "sizeMB": 131.96,
+    "errors": 0,
+    "warnings": 0,
+    "startup": "D3D11 alive after 8s; no exceptions or ERROR entries"
+  }
+}

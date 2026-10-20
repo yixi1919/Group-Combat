@@ -80,7 +80,16 @@ namespace Legion
             Spawn(Config.Unit("U01"),new Vector2(-0.6f,1));Spawn(Config.Unit("U01"),new Vector2(0.6f,1));
             Spawn(Config.Unit("U02"),new Vector2(-0.8f,-0.2f));Spawn(Config.Unit("U02"),new Vector2(0,-0.5f));Spawn(Config.Unit("U02"),new Vector2(0.8f,-0.2f));Spawn(Config.Unit("U05"),new Vector2(0,-1.4f));
             Cards.Commands[0]=Config.Card("C26");
-            grid.Rebuild();TraceEvent("run_start",Stage.id+";seed="+Seed+";balance="+Config.Data.balanceVersion+";hash="+Config.Data.contentHash);
+            // Only the opening placement prefers shields on the circular perimeter; no front/back rows.
+            int outerSeat=AllyCount-1;
+            foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&u.definition.kind==UnitKind.Shield)
+            {
+                foreach(var other in Entities)if(other.Alive&&!other.IsEnemy&&other.formationSeat==outerSeat)
+                {int oldSeat=u.formationSeat;u.formationSeat=outerSeat;other.formationSeat=oldSeat;break;}
+                outerSeat--;
+            }
+            foreach(var u in Entities)if(u.Alive&&!u.IsEnemy)u.position=u.previousPosition=FormationPosition(u);
+            UpdateSquadBounds();grid.Rebuild();TraceEvent("run_start",Stage.id+";seed="+Seed+";balance="+Config.Data.balanceVersion+";hash="+Config.Data.contentHash);
         }
         public void SetMoveInput(Vector2 value){input=Vector2.ClampMagnitude(value,1);}
         public UnitRuntime Spawn(UnitDefinitionSO definition,Vector2 position,bool summoned=false,int summonerId=0)
@@ -110,7 +119,7 @@ namespace Legion
             if(Outcome!=BattleOutcome.Running||IsChoosing)return;
             clock=Math.Min(600.0,clock+dt);MoveAnchor(dt);
             foreach(var far in Entities)if(far.Alive&&far.IsEnemy&&!far.IsBoss&&(far.position-Anchor).sqrMagnitude>80*80){far.summoned=true;far.deathExplosionTriggered=true;far.active=false;EnemyCount--;counts[(int)far.definition.kind]--;Died?.Invoke(far);}
-            SpawnTick();
+            SpawnTick();UpdateSquadBounds();
             foreach(var u in Entities)if(u.Alive)
             {
                 u.previousPosition=u.position;
@@ -175,6 +184,7 @@ namespace Legion
                 if(u.IsEnemy)damage*=Stage.enemyDamageTakenMultiplier;
                 else
                 {
+                    if(HasProtectionField(u))damage*=.9f;
                     if(e.kind==DamageKind.Explosive)damage*=1-Mathf.Clamp(Build.Stack("C29")*Build.Value("C29",.2f),0,.8f);
                     if(u.stationedUntil>GameTime)damage*=1-Mathf.Clamp(Build.Value("C30",.7f)*CommandPower("C30"),0,.85f);
                 }

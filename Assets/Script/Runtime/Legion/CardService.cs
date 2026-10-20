@@ -45,6 +45,7 @@ namespace Legion
                 case "C17":return world.Count(UnitKind.Medic)>0&&world.Count(UnitKind.Engineer)>0;
                 case "C19":case "C20":return world.HasBiologicalAlly;
                 case "C21":return world.HasMechanicalAlly;
+                case "C35":return world.Count(UnitKind.ArmorBreaker)>0;
                 case "C32":return world.Population<world.Build.PopulationCap&&world.AllyCount<60;
                 case "C26":return world.FindFusionPair(out _,out _);
                 case "L02":return world.Count(UnitKind.Rifle)+world.Count(UnitKind.ArmorBreaker)>0;

@@ -1,10 +1,10 @@
 id,name,kind,heavy,mechanical,damageType,hp,attack,interval,range,speed,armor,population,aoeLimit,healing,threat,xp,description,spawnTime,prefabKey,spriteKey
-U01,盾卫,0,True,False,1,165.0,7.5,1.1,0.9,2.4,35,1,1,0.0,0,0,优先拦截最近敌人；受击不追出军团半径,0,Legion/Units/U01_ShieldGuard,Art/FieldScifi02/U01_ShieldGuard
-U02,步枪手,1,False,False,1,71.25,9.0,0.7,5.5,2.8,5,1,1,0.0,0,0,优先低血目标；移动中攻击前摇可中断,0,Legion/Units/U02_Rifleman,Art/FieldScifi02/U02_Rifleman
+U01,盾卫,0,True,False,1,165.0,7.5,1.1,0.9,3.3,35,1,1,0.0,0,0,优先拦截最近敌人；受击不追出军团半径,0,Legion/Units/U01_ShieldGuard,Art/FieldScifi02/U01_ShieldGuard
+U02,步枪手,1,False,False,1,71.25,9.0,0.7,5.5,2.6,5,1,1,0.0,0,0,优先低血目标；移动中攻击前摇可中断,0,Legion/Units/U02_Rifleman,Art/FieldScifi02/U02_Rifleman
 U03,破甲手,2,False,False,2,63.75,24.0,1.8,6,2.5,5,1,1,0.0,0,0,优先重甲；弹道命中单体，不穿透,0,Legion/Units/U03_ArmorBreaker,Art/FieldScifi02/U03_ArmorBreaker
-U04,榴弹机兵,3,True,True,3,112.5,16.5,2.2,5,2.2,20,1,5,0.0,0,0,优先密集点；半径1.6米，伤害不衰减,0,Legion/Units/U04_GrenadeMech,Art/FieldScifi02/U04_GrenadeMech
-U05,医疗兵,4,False,False,0,60.0,0.0,1,4.5,2.9,0,1,1,13.5,0,0,优先生物缺血比例；18HP每秒单体治疗,0,Legion/Units/U05_Medic,Art/FieldScifi02/U05_Medic
-U06,工程兵,5,False,True,1,78.75,6.0,1,4.5,2.6,10,1,1,10.5,0,0,机械缺血时维修优先；否则攻击；不同时输出维修,0,Legion/Units/U06_Engineer,Art/FieldScifi02/U06_Engineer
+U04,榴弹机兵,3,True,True,3,112.5,16.5,2.2,5,2.25,20,1,5,0.0,0,0,优先密集点；半径1.6米，伤害不衰减,0,Legion/Units/U04_GrenadeMech,Art/FieldScifi02/U04_GrenadeMech
+U05,医疗兵,4,False,False,0,60.0,0.0,1,4.5,2.7,0,1,1,13.5,0,0,优先生物缺血比例；18HP每秒单体治疗,0,Legion/Units/U05_Medic,Art/FieldScifi02/U05_Medic
+U06,工程兵,5,False,True,1,78.75,6.0,1,4.5,2.35,10,1,1,10.5,0,0,机械缺血时维修优先；否则攻击；不同时输出维修,0,Legion/Units/U06_Engineer,Art/FieldScifi02/U06_Engineer
 E01,爬行虫,6,False,False,1,55,7,1.2,0.8,3.3000000000000003,0,0,1,0,1,1.0,近战包围；接敌后攻击,0,Legion/Units/E01_Crawler,Art/FieldScifi02/E01_Crawler
 E02,铁壳兵,7,True,True,1,180,13,1.6,0.8,2.25,30,0,1,0,3,2.5,缓慢推线；优先最近单位,0,Legion/Units/E02_IronShell,Art/FieldScifi02/E02_IronShell
 E03,针刺虫,8,False,False,2,65,9,1.5,4,2.7,0,0,1,0,2,1.5,距军团4米停射；受贴身后退至5米,0,Legion/Units/E03_Stinger,Art/FieldScifi02/E03_Stinger

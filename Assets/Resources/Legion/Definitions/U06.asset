@@ -25,7 +25,7 @@ MonoBehaviour:
   attack: 6
   interval: 1
   range: 4.5
-  speed: 2.6
+  speed: 2.35
   armor: 10
   healing: 10.5
   population: 1

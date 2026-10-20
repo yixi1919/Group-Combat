@@ -10,11 +10,12 @@ public sealed class ExpansionCombatTests
     private LegionConfigRepository Config()=>new LegionConfigRepository(Resources.Load<LegionGameConfig>("Legion/GameConfig"));
     private CombatWorld World(int stage=3){var w=new CombatWorld(Config(),new LegionProfile(),stage,83);w.StartRun();return w;}
     private void Freeze(CombatWorld w){foreach(var u in w.Entities)if(u.Alive)u.frozenUntil=100;}
-    [Test]public void ShieldRetainsAValidLockedTargetInsteadOfTurningTowardCloserEnemy()
+    [Test]public void ShieldRejectsOutOfRangeLockedEnemyAndDoesNotChase()
     {
-        var w=World();var shield=w.Entities[0];var seat=(Vector2)typeof(CombatWorld).GetMethod("FormationPosition",Flags).Invoke(w,new object[]{shield});shield.position=shield.previousPosition=seat;var a=w.Spawn(w.Config.Unit("E01"),seat+Vector2.right*1.4f);var b=w.Spawn(w.Config.Unit("E01"),seat+Vector2.left*.8f);a.frozenUntil=b.frozenUntil=100;
-        shield.targetSlot=a.slot;shield.targetGeneration=a.generation;shield.targetLockedUntil=1.25f;shield.nextAcquire=0;w.Tick();Assert.That(shield.targetSlot,Is.EqualTo(a.slot));Assert.Greater(shield.position.x,seat.x);
-        a.hp=0;shield.nextAcquire=0;w.Tick();Assert.That(shield.targetSlot,Is.Not.EqualTo(a.slot));
+        var w=World();Freeze(w);var shield=w.Entities[0];shield.frozenUntil=0;var seat=(Vector2)typeof(CombatWorld).GetMethod("FormationPosition",Flags).Invoke(w,new object[]{shield});
+        shield.position=shield.previousPosition=seat;var a=w.Spawn(w.Config.Unit("E01"),seat+Vector2.right*1.4f);a.frozenUntil=100;
+        shield.targetSlot=a.slot;shield.targetGeneration=a.generation;shield.targetLockedUntil=100;shield.nextAcquire=0;
+        for(int i=0;i<20;i++)w.Tick();Assert.That(shield.position,Is.EqualTo(seat));Assert.That(shield.targetSlot,Is.Not.EqualTo(a.slot));
     }
     [Test]public void ShieldIgnoresDistantEnemiesEvenDuringTargetLockAndReturnsToFormation()
     {
@@ -24,20 +25,7 @@ public sealed class ExpansionCombatTests
         var enemy=w.Spawn(w.Config.Unit("E01"),seat+Vector2.right*5);enemy.frozenUntil=100;
         shield.targetSlot=enemy.slot;shield.targetGeneration=enemy.generation;shield.targetLockedUntil=100;shield.nextAcquire=0;
         float before=Vector2.Distance(shield.position,seat);w.Tick();Assert.That(shield.targetSlot,Is.Not.EqualTo(enemy.slot));Assert.Less(Vector2.Distance(shield.position,seat),before);
-        Assert.That(w.Config.Unit("U01").speed,Is.EqualTo(2.4f).Within(.001f));
-    }
-    [Test]public void ShieldAdvancesSlowlyToEnemyButRecoversFormationAndFollowsSquadAtFullSpeed()
-    {
-        var w=World();Freeze(w);var shield=w.Entities[0];
-        var seat=(Vector2)typeof(CombatWorld).GetMethod("FormationPosition",Flags).Invoke(w,new object[]{shield});
-        foreach(var u in w.Entities)if(u.Alive&&u!=shield)u.position=u.previousPosition=new Vector2(50+u.slot,50);
-        shield.position=shield.previousPosition=seat;shield.frozenUntil=0;
-        var enemy=w.Spawn(w.Config.Unit("E01"),seat+Vector2.right*1.4f);enemy.frozenUntil=100;shield.nextAttack=100;
-        w.Tick();Assert.That(Vector2.Distance(shield.position,seat),Is.EqualTo(1.2f*.05f).Within(.002f));
-        shield.position=shield.previousPosition=seat-Vector2.right*2;
-        float before=Vector2.Distance(shield.position,seat);w.Tick();Assert.That(before-Vector2.Distance(shield.position,seat),Is.EqualTo(2.4f*.05f).Within(.002f));
-        shield.position=shield.previousPosition=seat-Vector2.right*.7f;var movingStart=shield.position;w.SetMoveInput(Vector2.up);w.Tick();
-        Assert.That(Vector2.Distance(shield.position,movingStart),Is.EqualTo(2.4f*.05f).Within(.002f));
+        Assert.That(w.Config.Unit("U01").speed,Is.EqualTo(3.3f).Within(.001f));
     }
     [Test]public void InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin()
     {
@@ -97,7 +85,7 @@ public sealed class ExpansionCombatTests
     }
     [Test]public void LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth()
     {
-        var p=new LegionProfile{firstClearDiamondMask=1,commandLevels=new[]{0,1,0,0,0,0,1,1,0,3},commandFragments=new int[10],enhancementLevels=null};p.levels[0]=9;ProgressionRules.Migrate(p,DateTime.UtcNow);Assert.That(p.commandLevels.Length,Is.EqualTo(12));Assert.That(p.commandLevels[9],Is.EqualTo(3));Assert.That(p.stageStars[0]&1,Is.EqualTo(1));Assert.True(p.IsStageUnlocked(1));Assert.That(p.levels[0],Is.EqualTo(9));Assert.That(p.enhancementLevels.Length,Is.EqualTo(40));Assert.True(LegionMetaService.IsValid(p));
+        var p=new LegionProfile{firstClearDiamondMask=1,commandLevels=new[]{0,1,0,0,0,0,1,1,0,3},commandFragments=new int[10],enhancementLevels=null};p.levels[0]=9;ProgressionRules.Migrate(p,DateTime.UtcNow);Assert.That(p.commandLevels.Length,Is.EqualTo(ProgressionRules.CommandCount));Assert.That(p.commandLevels[9],Is.EqualTo(3));Assert.That(p.stageStars[0]&1,Is.EqualTo(1));Assert.True(p.IsStageUnlocked(1));Assert.That(p.levels[0],Is.EqualTo(9));Assert.That(p.enhancementLevels.Length,Is.EqualTo(40));Assert.True(LegionMetaService.IsValid(p));
     }
 
     [Test]public void UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime()

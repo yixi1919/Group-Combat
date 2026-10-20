@@ -7,7 +7,7 @@ namespace Legion
         private readonly CardDefinitionSO[] definitions=new CardDefinitionSO[64];
         private LegionProfile profile;
         public void Bind(CardDefinitionSO[] cards,LegionProfile growth=null){profile=growth;foreach(var card in cards)definitions[Index(card.id)]=card;}
-        public float Value(string id,float fallback,int effect=0){int i=Index(id);var d=i>=0?definitions[i]:null;return d!=null&&d.effects!=null&&d.effects.Length>effect?d.effects[effect].value*(d.category==CardCategory.Upgrade&&profile!=null?profile.EnhancementPower(id):1):fallback;}
+        public float Value(string id,float fallback,int effect=0){int i=Index(id);var d=i>=0?definitions[i]:null;return d!=null&&d.effects!=null&&d.effects.Length>effect?d.effects[effect].value*(d.category==CardCategory.Upgrade&&!d.FixedEnhancement&&profile!=null?profile.EnhancementPower(id):1):fallback;}
         public float Duration(string id,float fallback){int i=Index(id);var d=i>=0?definitions[i]:null;return d!=null&&d.effects!=null&&d.effects.Length>0?d.effects[0].duration:fallback;}
         public float extraAttack,extraHealth;
         public int extraPopulation;
@@ -43,6 +43,7 @@ namespace Legion
                 float attackSpeed=(d.kind==UnitKind.Rifle?build.Stack("C10")*build.Value("C10",.15f):0)+(u.stimulantUntil>now?build.Value("C19",.4f)*(1+.05f*Mathf.Max(0,profile.CommandLevel("C19")-1)):0);
                 u.interval=CombatMath.Interval(d.interval,attackSpeed);
                 u.range=d.range;
+                if(d.kind==UnitKind.ArmorBreaker&&u.focusUntil>now)u.range*=1+build.Value("C35",.5f)*(1+.05f*Mathf.Max(0,profile.CommandLevel("C35")-1));
                 u.healing=d.healing*(1+(d.kind==UnitKind.Medic?build.Stack("C13")*build.Value("C13",.2f):build.Stack("C14")*build.Value("C14",.2f)))*fusion;
                 u.aoeRadius=Mathf.Min(2.1f,1.6f+build.Value("C12",.25f)*build.Stack("C12"))+(build.Stack("L04")>0?build.Value("L04",.4f,1):0);
                 u.aoeLimit=d.aoeLimit+(d.kind==UnitKind.Grenadier&&build.Stack("L04")>0?Mathf.RoundToInt(build.Value("L04",3)):0);

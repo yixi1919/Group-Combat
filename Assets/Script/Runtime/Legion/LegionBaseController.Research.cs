@@ -35,10 +35,10 @@ namespace Legion
         }
         private void RebuildCommands(RectTransform panel)
         {
-            var old=panel.Find("Scroll");if(old!=null){old.gameObject.SetActive(false);Destroy(old.gameObject);}var content=ui.Scroll(panel,.06f,.15f,.88f,.50f,2640);var p=Meta.Profile;
-            for(int i=0;i<12;i++)
+            var old=panel.Find("Scroll");if(old!=null){old.gameObject.SetActive(false);Destroy(old.gameObject);}var content=ui.Scroll(panel,.06f,.15f,.88f,.50f,ProgressionRules.CommandCount*220);var p=Meta.Profile;
+            for(int i=0;i<ProgressionRules.CommandCount;i++)
             {
-                int n=i,lv=p.commandLevels[i],maxLevel=i==11?1:5,pieces=lv==0?10:10+lv*5,coins=lv==0?0:lv*150;var d=GameBootstrap.Instance.LegionConfig.Card(ProgressionRules.CommandId(i));var row=ui.Box(content,d.id,0,.922f-i*.083f,1,.078f,LegionUi.Panel);
+                int n=i,lv=p.commandLevels[i],maxLevel=i==11?1:5,pieces=lv==0?10:10+lv*5,coins=lv==0?0:lv*150;var d=GameBootstrap.Instance.LegionConfig.Card(ProgressionRules.CommandId(i));var row=ui.Box(content,d.id,0,1-(i+1)/(float)ProgressionRules.CommandCount,1,.94f/ProgressionRules.CommandCount,LegionUi.Panel);
                 ui.Text(row,d.displayName+" "+(lv==0?"未解锁":"Lv."+lv)+"  碎片 "+p.commandFragments[i]+"\n"+d.description,.025f,.08f,.68f,.84f,26);
                 ui.Button(row,lv==0?"解锁\n10片":lv>=maxLevel?(i==11?"固定招募1名":"已满级"):"升级\n"+pieces+"片+"+coins+"金",.73f,.12f,.245f,.76f,()=>{Meta.UpgradeCommand(n);RebuildCommands(panel);},lv<maxLevel&&p.commandFragments[i]>=pieces&&p.coins>=coins);
             }
@@ -46,9 +46,11 @@ namespace Legion
         private void ShowEnhancements()
         {
             var panel=ui.Modal("LegionEnhancements");ui.Text(panel,"强化研究",.06f,.89f,.88f,.07f,48);ui.Text(panel,"每张每日升1级，至少60天满级。\n效果系数由0.5提升至1.5；需金币和对应碎片。",.06f,.78f,.88f,.09f,27,LegionUi.Muted);
-            var content=ui.Scroll(panel,.06f,.16f,.88f,.58f,2860);int rowIndex=0;foreach(var card in Data.cards)if(card.category==CardCategory.Upgrade)
+            int total=0;foreach(var c in Data.cards)if(c.category==CardCategory.Upgrade)total++;
+            var content=ui.Scroll(panel,.06f,.16f,.88f,.58f,total*220);int rowIndex=0;foreach(var card in Data.cards)if(card.category==CardCategory.Upgrade)
             {
-                string id=card.id;int index=RunBuild.Index(id),lv=Meta.Profile.EnhancementLevel(id),price=Meta.EnhancementCost(id),pieces=Meta.EnhancementPieces(id);var row=ui.Box(content,id,0,.923f-rowIndex++*.077f,1,.072f,LegionUi.Panel);
+                string id=card.id;int index=RunBuild.Index(id),lv=Meta.Profile.EnhancementLevel(id),price=Meta.EnhancementCost(id),pieces=Meta.EnhancementPieces(id);var row=ui.Box(content,id,0,1-(++rowIndex)/(float)total,1,.94f/total,LegionUi.Panel);
+                if(card.FixedEnhancement){ui.Text(row,card.displayName+" · 固定能力\n"+card.description,.025f,.08f,.69f,.84f,25);ui.Button(row,id=="C33"?"固定10%":"固定能力",.74f,.1f,.24f,.8f,()=>{},false,24);continue;}
                 ui.Text(row,card.displayName+" Lv."+lv+" /61 · 效力 "+Meta.Profile.EnhancementPower(id).ToString("0.00")+"\n碎片 "+Meta.Profile.enhancementFragments[index]+" · "+card.description,.025f,.08f,.69f,.84f,25);
                 bool upgraded=Meta.Profile.enhancementUpgradeDays[index]==Meta.Profile.dayStamp;ui.Button(row,lv>=61?"已满级":upgraded?"今日已升":pieces+"片\n"+price+"金",.74f,.1f,.24f,.8f,()=>{Meta.UpgradeEnhancement(id);ClosePanel(panel);ShowEnhancements();},lv<61&&!upgraded&&Meta.Profile.coins>=price&&Meta.Profile.enhancementFragments[index]>=pieces,24);
             }

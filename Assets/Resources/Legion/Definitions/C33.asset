@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C33
+  m_EditorClassIdentifier: 
+  id: C33
+  displayName: "\u9632\u62A4\u529B\u573A"
+  requiredUnit: U01
+  description: "\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002"
+  category: 1
+  rare: 1
+  weight: 12
+  maxStacks: 1
+  requiredCount: 1
+  effects:
+  - effectId: C33
+    targetTag: nearby_allies
+    multiplierGroup: protection_field_unique
+    undoRule: run_end
+    visibleText: "\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002"
+    operation: 0
+    value: 0.1
+    duration: 0
+    maxStacks: 1

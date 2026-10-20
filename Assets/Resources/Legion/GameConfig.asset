@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: GameConfig
   m_EditorClassIdentifier: 
   schemaVersion: 1
-  balanceVersion: 0.3.1
-  contentHash: 9137fb42680e85ee1cc53c40b1809ceee44b7851642a6be38cb3d50ff85280c6
+  balanceVersion: 0.3.4
+  contentHash: e9dbcb80973d077f93b4e8c7df9a107e6898bb703abbc2b64188abeae74b1865
   sourceHash: d27aa0089fcda805241e4772f866f82827c9322bde13238464000379982e9b4b
   units:
   - {fileID: 11400000, guid: c6ebb0283d0df174a9a50eae73c499e9, type: 2}
@@ -66,6 +66,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c58a9ccac77a97c45a3911baf5fdd0b5, type: 2}
   - {fileID: 11400000, guid: 320fed850e258c8479647415261521cb, type: 2}
   - {fileID: 11400000, guid: bf892130f292821468aefb8a9a654a89, type: 2}
+  - {fileID: 11400000, guid: 1d557383348a24c44926124b0dcfe46e, type: 2}
+  - {fileID: 11400000, guid: c3c5f5f5ab2a6404d9755c7ebd1a0560, type: 2}
+  - {fileID: 11400000, guid: 9cb8faeedeca88841b43c7d6f6cb25c9, type: 2}
   waves:
   - {fileID: 11400000, guid: df49812c6613c1b4d90bf5ff5551548b, type: 2}
   - {fileID: 11400000, guid: 1b8be8cf350d5744a851d8ff08ed5aa3, type: 2}

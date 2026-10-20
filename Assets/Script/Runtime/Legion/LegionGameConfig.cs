@@ -33,8 +33,8 @@ namespace Legion
         public CardDefinitionSO Card(string id) => cards.TryGetValue(id, out var value) ? value : null;
         public static void Validate(LegionGameConfig data)
         {
-            if (data.units == null || data.units.Length != 13 || data.cards == null || data.cards.Length != 35 || data.stages == null || data.stages.Length != 8 || data.waves == null || data.waves.Length != 20)
-                throw new InvalidOperationException("Legion config must contain 13 entities, 35 cards, 8 stages and 20 waves.");
+            if (data.units == null || data.units.Length != 13 || data.cards == null || data.cards.Length != 38 || data.stages == null || data.stages.Length != 8 || data.waves == null || data.waves.Length != 20)
+                throw new InvalidOperationException("Legion config must contain 13 entities, 38 cards, 8 stages and 20 waves.");
             var ids = new HashSet<string>();
             foreach (var u in data.units)
                 if (u == null || !ids.Add(u.id) || u.hp <= 0 || u.interval <= 0 || u.range < 0 || u.speed <= 0 || (!u.IsEnemy && u.population <= 0) || string.IsNullOrEmpty(u.prefabKey))

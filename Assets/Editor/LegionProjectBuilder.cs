@@ -49,7 +49,7 @@ public static class LegionProjectBuilder
         var catalog=Asset<LevelCatalog>("Assets/Resources/LevelCatalog.asset");var chapter=new LevelCatalog.ChapterDefinition{chapterId="chapter-1",displayNameKey="荒原防线",sceneName="GamePlay"};foreach(var s in config.stages)chapter.levels.Add(new LevelCatalog.LevelDefinition{levelId=s.id,displayNameKey=s.displayName,unlockedByDefault=s.index==0});catalog.chapters=new List<LevelCatalog.ChapterDefinition>{chapter};EditorUtility.SetDirty(catalog);
         AssetDatabase.DeleteAsset(Root+"/Definitions/C07.asset");
         var white=CreateWhite();CreatePrefabs(config,white);CreateAudio();AssetDatabase.SaveAssets();BuildScenes();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
-        Debug.Log("Legion content ready: 13 unit prefabs, 35 cards, 20 waves, 8 stages; balance "+config.balanceVersion+" / "+config.contentHash);
+        Debug.Log("Legion content ready: 13 unit prefabs, "+config.cards.Length+" cards, 20 waves, 8 stages; balance "+config.balanceVersion+" / "+config.contentHash);
     }
     private static T Asset<T>(string path)where T:ScriptableObject
     {var asset=AssetDatabase.LoadAssetAtPath<T>(path);if(asset!=null)return asset;Directory.CreateDirectory(Path.GetDirectoryName(path));asset=ScriptableObject.CreateInstance<T>();AssetDatabase.CreateAsset(asset,path);return asset;}
@@ -59,17 +59,36 @@ public static class LegionProjectBuilder
         if(!File.Exists(path)){var texture=new Texture2D(4,4);var colors=new Color[16];for(int i=0;i<16;i++)colors[i]=Color.white;texture.SetPixels(colors);texture.Apply();File.WriteAllBytes(path,texture.EncodeToPNG());UnityEngine.Object.DestroyImmediate(texture);}
         AssetDatabase.ImportAsset(path);var importer=(TextureImporter)AssetImporter.GetAtPath(path);importer.textureType=TextureImporterType.Sprite;importer.spritePixelsPerUnit=4;importer.mipmapEnabled=false;importer.filterMode=FilterMode.Point;importer.SaveAndReimport();return AssetDatabase.LoadAssetAtPath<Sprite>(path);
     }
+    private static Mesh CreateFootShadow()
+    {
+        const int segments=24;string path=Root+"/Effects/FootShadow.asset";
+        var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(path);if(mesh==null){mesh=new Mesh{name="FootShadow"};AssetDatabase.CreateAsset(mesh,path);}mesh.Clear();
+        var vertices=new Vector3[1+segments*2];var colors=new Color[vertices.Length];var triangles=new int[segments*9];
+        colors[0]=new Color(0,0,0,.25f);
+        for(int i=0;i<segments;i++)
+        {
+            float angle=i*Mathf.PI*2/segments;var edge=new Vector3(Mathf.Cos(angle)*.26f,Mathf.Sin(angle)*.10f,0);
+            vertices[1+i]=edge*.65f;vertices[1+segments+i]=edge;colors[1+i]=new Color(0,0,0,.22f);colors[1+segments+i]=new Color(0,0,0,0);
+            int next=(i+1)%segments,j=i*9,a=1+i,b=1+next,c=1+segments+i,d=1+segments+next;
+            triangles[j]=0;triangles[j+1]=a;triangles[j+2]=b;triangles[j+3]=a;triangles[j+4]=c;triangles[j+5]=d;triangles[j+6]=a;triangles[j+7]=d;triangles[j+8]=b;
+        }
+        mesh.vertices=vertices;mesh.colors=colors;mesh.triangles=triangles;mesh.RecalculateBounds();EditorUtility.SetDirty(mesh);return mesh;
+    }
     private static void CreatePrefabs(LegionGameConfig config,Sprite white)
     {
+        var shadowMesh=CreateFootShadow();string shadowPath=Root+"/Effects/FootShadow.mat";var shadowMaterial=AssetDatabase.LoadAssetAtPath<Material>(shadowPath);
+        if(shadowMaterial==null){shadowMaterial=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(shadowMaterial,shadowPath);}shadowMaterial.mainTexture=white.texture;shadowMaterial.color=Color.white;EditorUtility.SetDirty(shadowMaterial);
         foreach(var d in config.units)
         {
             var root=new GameObject(d.id+"_"+d.displayName);var view=root.AddComponent<LegionUnitView>();var body=new GameObject("Body");body.transform.SetParent(root.transform,false);view.body=body.AddComponent<SpriteRenderer>();view.body.sprite=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/"+d.spriteKey+".png");
             if(view.body.sprite==null)throw new InvalidDataException("Missing art "+d.spriteKey);float height=d.IsBoss?2.2f:1;body.transform.localScale=Vector3.one*(height/view.body.sprite.bounds.size.y);
+            var shade=new GameObject("FootShadow");shade.transform.SetParent(root.transform,false);shade.transform.localScale=Vector3.one*(d.IsBoss?2.2f:1);
+            shade.AddComponent<MeshFilter>().sharedMesh=shadowMesh;view.shadow=shade.AddComponent<MeshRenderer>();view.shadow.sharedMaterial=shadowMaterial;view.shadow.sortingOrder=0;
             view.health=Bar(root,"Health",white,new Vector3(0,height+0.15f,0),new Color(0.4f,0.7f,0.6f));view.shield=Bar(root,"Shield",white,new Vector3(0,height+0.24f,0),Color.cyan);view.tierMarker=Bar(root,"FusionTier",white,new Vector3(0,height+.4f,0),Color.white);view.tierMarker.transform.localRotation=Quaternion.Euler(0,0,45);
             PrefabUtility.SaveAsPrefabAsset(root,"Assets/Resources/"+d.prefabKey+".prefab");UnityEngine.Object.DestroyImmediate(root);
         }
-        var effect=new GameObject("Effect");var ev=effect.AddComponent<LegionEffectView>();ev.sprite=effect.AddComponent<SpriteRenderer>();ev.sprite.sprite=white;ev.sprite.sortingOrder=1900;
-        ev.line=effect.AddComponent<LineRenderer>();ev.line.useWorldSpace=true;ev.line.widthMultiplier=0.055f;ev.line.numCapVertices=2;ev.line.sortingOrder=1800;
+        var effect=new GameObject("Effect");var ev=effect.AddComponent<LegionEffectView>();ev.sprite=effect.AddComponent<SpriteRenderer>();ev.sprite.sprite=white;ev.sprite.sortingOrder=26000;
+        ev.line=effect.AddComponent<LineRenderer>();ev.line.useWorldSpace=true;ev.line.widthMultiplier=0.055f;ev.line.numCapVertices=2;ev.line.sortingOrder=25000;
         string materialPath=Root+"/Effects/Warning.mat";var material=AssetDatabase.LoadAssetAtPath<Material>(materialPath);if(material==null){material=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(material,materialPath);}ev.line.sharedMaterial=material;PrefabUtility.SaveAsPrefabAsset(effect,Root+"/Effects/Effect.prefab");UnityEngine.Object.DestroyImmediate(effect);
     }
     private static SpriteRenderer Bar(GameObject root,string name,Sprite sprite,Vector3 position,Color color)

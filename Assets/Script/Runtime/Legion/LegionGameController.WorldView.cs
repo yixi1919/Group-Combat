@@ -32,13 +32,13 @@ namespace Legion
             for(int i=0;i<healBeams.Length;i++)
             {
                 var beam=healBeams[i];if(beam!=null&&beam.end>time)continue;
-                if(beam==null){beam=new HealVisual();healBeams[i]=beam;var go=new GameObject("HealingBeam");go.transform.SetParent(transform,false);beam.line=go.AddComponent<LineRenderer>();beam.line.useWorldSpace=true;beam.line.positionCount=2;beam.line.widthMultiplier=.045f;beam.line.numCapVertices=2;beam.line.sharedMaterial=effectPrefab.GetComponent<LegionEffectView>().line.sharedMaterial;beam.line.sortingOrder=2000;}
+                if(beam==null){beam=new HealVisual();healBeams[i]=beam;var go=new GameObject("HealingBeam");go.transform.SetParent(transform,false);beam.line=go.AddComponent<LineRenderer>();beam.line.useWorldSpace=true;beam.line.positionCount=2;beam.line.widthMultiplier=.045f;beam.line.numCapVertices=2;beam.line.sharedMaterial=effectPrefab.GetComponent<LegionEffectView>().line.sharedMaterial;beam.line.sortingOrder=25000;}
                 beam.source=source;beam.target=target;beam.sourceGeneration=source.generation;beam.targetGeneration=target.generation;beam.end=time+.25f;beam.line.enabled=true;break;
             }
             for(int i=0;i<crosses.Length;i++)
             {
                 var cross=crosses[i];if(cross!=null&&cross.end>time)continue;
-                if(cross==null){cross=new CrossVisual();crosses[i]=cross;var root=new GameObject("HealingCross");root.transform.SetParent(transform,false);cross.root=root.transform;var a=new GameObject("Horizontal");a.transform.SetParent(root.transform,false);cross.a=a.AddComponent<SpriteRenderer>();cross.a.sprite=Boot.Assets.Load<Sprite>("Legion/Effects/White");cross.a.sortingOrder=2100;a.transform.localScale=new Vector3(.17f,.045f,1);var b=new GameObject("Vertical");b.transform.SetParent(root.transform,false);cross.b=b.AddComponent<SpriteRenderer>();cross.b.sprite=cross.a.sprite;cross.b.sortingOrder=2100;b.transform.localScale=new Vector3(.045f,.17f,1);}
+                if(cross==null){cross=new CrossVisual();crosses[i]=cross;var root=new GameObject("HealingCross");root.transform.SetParent(transform,false);cross.root=root.transform;var a=new GameObject("Horizontal");a.transform.SetParent(root.transform,false);cross.a=a.AddComponent<SpriteRenderer>();cross.a.sprite=Boot.Assets.Load<Sprite>("Legion/Effects/White");cross.a.sortingOrder=26000;a.transform.localScale=new Vector3(.17f,.045f,1);var b=new GameObject("Vertical");b.transform.SetParent(root.transform,false);cross.b=b.AddComponent<SpriteRenderer>();cross.b.sprite=cross.a.sprite;cross.b.sortingOrder=26000;b.transform.localScale=new Vector3(.045f,.17f,1);}
                 cross.origin=target.position+Vector2.up*.25f;cross.start=time;cross.end=time+.8f;cross.root.gameObject.SetActive(true);break;
             }
         }
@@ -47,9 +47,29 @@ namespace Legion
             for(int i=0;i<explosions.Length;i++)if(explosions[i]==null||explosions[i].end<=World.GameTime)
             {var v=explosions[i]??new ExplosionVisual();explosions[i]=v;if(v.view==null)v.view=Effect();v.center=center;v.radius=radius;v.start=World.GameTime;v.end=World.GameTime+.4f;break;}
         }
+        private readonly LineRenderer[] protectionFields=new LineRenderer[CombatWorld.EntityCapacity];
+        private readonly Vector3[] protectionOutline=new Vector3[64];
+        private void UpdateProtectionFields()
+        {
+            bool unlocked=World.Build.Stack("C33")>0;
+            for(int i=0;i<World.Entities.Length;i++)
+            {
+                var u=World.Entities[i];var line=protectionFields[i];bool active=unlocked&&u.Alive&&!u.IsEnemy&&!u.isDecoy&&u.definition.kind==UnitKind.Shield;
+                if(!active){if(line!=null)line.enabled=false;continue;}
+                if(line==null)
+                {
+                    var go=new GameObject("ProtectionField"+i);go.transform.SetParent(transform,false);line=go.AddComponent<LineRenderer>();protectionFields[i]=line;
+                    line.useWorldSpace=true;line.widthMultiplier=.025f;line.numCapVertices=2;line.sortingOrder=-50;
+                    line.sharedMaterial=effectPrefab.GetComponent<LegionEffectView>().line.sharedMaterial;line.startColor=line.endColor=new Color(.4f,.7f,.76f,.30f);
+                }
+                line.enabled=true;float alpha=World.IsChoosing||Boot.Pause.IsPaused?1:accumulator/CombatWorld.TickInterval;
+                var geometry=new SkillGeometry{shape=SkillShape.Circle,origin=Vector2.Lerp(u.previousPosition,u.position,alpha),radius=CombatWorld.ProtectionFieldRadius};
+                int count=geometry.Outline(protectionOutline);line.positionCount=count;for(int j=0;j<count;j++)line.SetPosition(j,protectionOutline[j]);
+            }
+        }
         private void UpdateSupportVfx()
         {
-            float time=World.GameTime;
+            float time=World.GameTime;UpdateProtectionFields();
             foreach(var beam in healBeams)if(beam!=null)
             {
                 bool active=beam.end>time&&beam.source.Alive&&beam.target.Alive&&beam.source.generation==beam.sourceGeneration&&beam.target.generation==beam.targetGeneration;beam.line.enabled=active;if(!active)continue;

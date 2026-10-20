@@ -9,7 +9,7 @@ namespace Legion
         public UnitDefinitionSO definition;
         public bool active, summoned, isDecoy, windingUp, isArmed;
         public int summonerId, formationSeat=-1;
-        public float targetLockedUntil,stationedUntil,knockedUntil;
+        public float targetLockedUntil,stationedUntil,knockedUntil,focusUntil;
         public Vector2 knockVelocity;
         public bool deathExplosionTriggered;
         public Vector2 position, previousPosition, direction = Vector2.down, chargeOrigin, chargeDirection;
@@ -25,10 +25,11 @@ namespace Legion
         public bool Alive => active && hp > 0;
         public bool IsEnemy => definition != null && definition.IsEnemy;
         public bool IsBoss => definition != null && definition.IsBoss;
+        public float FootRadius=>(IsBoss?.30f:.13f)*(fusion==3?1.35f:fusion==2?1.18f:1);
         public bool Mechanical => definition != null && definition.mechanical;
         public void Reset(UnitDefinitionSO source, int id, Vector2 point, float now)
         {
-            targetLockedUntil=stationedUntil=knockedUntil=0;knockVelocity=Vector2.zero;deathExplosionTriggered=false;
+            targetLockedUntil=stationedUntil=knockedUntil=focusUntil=0;knockVelocity=Vector2.zero;deathExplosionTriggered=false;
             generation++; entityId = id; definition = source; active = true; hp = 0; maxHp = 0;
             position = previousPosition = point; targetSlot = -1; targetGeneration = 0; fusion = 1; population = source.population;
             direction = Vector2.down; summoned = isDecoy = windingUp = isArmed = false; summonerId = 0; formationSeat=-1;

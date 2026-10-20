@@ -67,7 +67,7 @@ namespace Legion
                 if(source.frozenUntil>GameTime&&h.kind==HazardKind.Bomber){h.trigger+=dt;h.end+=dt;continue;}
                 if(GameTime<h.trigger)continue;
                 if(h.kind==HazardKind.Entrance){h.active=false;continue;}
-                if(h.kind==HazardKind.Bomber){source.deathExplosionTriggered=true;Detonate(source,source.attack,1.8f,true);source.summoned=true;source.hp=0;h.active=false;h.executed=true;continue;}
+                if(h.kind==HazardKind.Bomber){source.deathExplosionTriggered=true;Detonate(source,source.attack*10,1.8f,true);source.summoned=true;source.hp=0;h.active=false;h.executed=true;continue;}
                 if(h.kind==HazardKind.Charge)source.position=SafePosition(h.geometry.origin+h.geometry.direction.normalized*h.geometry.length*Mathf.Clamp01((GameTime-h.trigger)/0.6f));
                 foreach(var target in Entities)if(target.Alive&&!target.IsEnemy&&!target.isDecoy&&h.geometry.Contains(target.position))
                 {

@@ -25,6 +25,7 @@ for i,u in enumerate(units):
     u['prefabKey']='Legion/Units/'+names[i]
     u['spriteKey']='Art/FieldScifi02/'+names[i]
     if i<6:
+        u['speed']=[3.3,2.6,2.5,2.25,2.7,2.35][i]
         for field in ('hp','attack','healing'):u[field]*=.75
         u['population']=1
 cards=[]
@@ -58,6 +59,15 @@ for r in records('升级卡牌池',('C','L')):
 for cid,name,category,value,duration,desc,unit in [('C29','防爆装甲',1,.2,0,'降低全军受到的爆炸伤害。',''),('C30','战术驻扎',2,.7,10,'全军驻扎10秒：减伤70%，移速降至30%。',''),('C31','殉爆核心',1,80,0,'盾卫阵亡时自爆，对周围敌人造成爆破伤害。','U01'),('C32','快速招募',2,1,0,'立即获得队伍中数量最少的兵种1名；并列时随机，在已有兵种中选择。','')]:
     effect=dict(effectId=cid,targetTag='all_allies',operation=4 if category==2 else 0,value=value,duration=duration,maxStacks=99 if category==2 else 5,multiplierGroup='run_additive',undoRule='expire_or_consume' if category==2 else 'run_end',visibleText=desc)
     cards.append(dict(id=cid,name=name,category=category,rare=True,weight=12,maxStacks=effect['maxStacks'],requiredUnit=unit,requiredCount=1 if unit else 0,description=desc,effects=[effect]))
+desc='盾卫周围0.8米内的其他队友受到伤害降低10%；多个力场不叠加，每局限选1次。固定效果。'
+effect=dict(effectId='C33',targetTag='nearby_allies',operation=0,value=.1,duration=0,maxStacks=1,multiplierGroup='protection_field_unique',undoRule='run_end',visibleText=desc)
+cards.append(dict(id='C33',name='防护力场',category=1,rare=True,weight=12,maxStacks=1,requiredUnit='U01',requiredCount=1,description=desc,effects=[effect]))
+desc='普通远程敌人优先瞄准盾卫；投影诱饵的吸引优先级更高，Boss技能不受影响。每局限选1次。'
+effect=dict(effectId='C34',targetTag='ranged_enemies',operation=0,value=1,duration=0,maxStacks=1,multiplierGroup='bait_unique',undoRule='run_end',visibleText=desc)
+cards.append(dict(id='C34',name='诱饵',category=1,rare=True,weight=12,maxStacks=1,requiredUnit='U01',requiredCount=1,description=desc,effects=[effect]))
+desc='全队破甲手（狙击手）射程提高50%，持续8秒；优先攻击毒爆虫、护盾蜂等危险目标。'
+effect=dict(effectId='C35',targetTag='armor_breakers',operation=4,value=.5,duration=8,maxStacks=99,multiplierGroup='focus_fire',undoRule='expire_or_consume',visibleText=desc)
+cards.append(dict(id='C35',name='集中攻击',category=2,rare=True,weight=12,maxStacks=99,requiredUnit='U03',requiredCount=1,description=desc,effects=[effect]))
 waves=[]
 for r in book['刷怪波次'].values:
     if isinstance(r[0],int):
@@ -68,11 +78,11 @@ for i,r in enumerate(records('章节关卡','S01')):
     tuning=[(.18,.08,.12,1),(.12,.08,.08,1),(.65,.45,.45,.75)][i] if i<3 else (1,1,1,1)
     stages.append(dict(id=r[0],name=r[7],index=i,multiplier=r[4],coins=r[5],fragments=r[6],mechanic=mechanics[i],enemyHealthScale=tuning[0],enemyDamageScale=tuning[1],bossHealthScale=tuning[2],budgetScale=tuning[3],enemyDamageTakenMultiplier=1.5 if i==0 else 1.2 if i==1 else 1))
 costs=[int(r[3]) for r in book['基础单位成长'].values if isinstance(r[0],int)]
-data=dict(schemaVersion=1,balanceVersion='0.3.1',sourceHash=hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+data=dict(schemaVersion=1,balanceVersion='0.3.4',sourceHash=hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
           units=units,cards=cards,waves=waves,stages=stages,levelCosts=costs,
           starFragments=[0,20,40,80,140],starCoins=[0,500,1000,2000,4000],starMultipliers=[1,1.08,1.16,1.24,1.32])
 payload=json.dumps(data,ensure_ascii=False,separators=(',',':'))
-envelope=dict(schemaVersion=1,balanceVersion='0.3.1',contentHash=hashlib.sha256(payload.encode()).hexdigest(),payload=payload)
+envelope=dict(schemaVersion=1,balanceVersion='0.3.4',contentHash=hashlib.sha256(payload.encode()).hexdigest(),payload=payload)
 dest=ROOT/'Development/ConfigSource'; dest.mkdir(parents=True,exist_ok=True)
 (dest/'balance.json').write_text(json.dumps(envelope,ensure_ascii=False,indent=2),encoding='utf-8')
 for name in ['units','cards','waves','stages']:

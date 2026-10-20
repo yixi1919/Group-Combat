@@ -48,7 +48,7 @@ namespace Legion
         public bool DrawCommandFragments()=>DrawFragments(1);
         public bool UpgradeCommand(int index)
         {
-            if(index<0||index>=12)return false;int level=Profile.commandLevels[index],pieces=level==0?10:10+level*5,coins=level==0?0:150*level;
+            if(index<0||index>=ProgressionRules.CommandCount)return false;int level=Profile.commandLevels[index],pieces=level==0?10:10+level*5,coins=level==0?0:150*level;
             if(level>=(index==11?1:5)||Profile.commandFragments[index]<pieces||Profile.coins<coins)return false;
             Profile.commandFragments[index]-=pieces;Profile.coins-=coins;Profile.commandLevels[index]++;RecordTask(3);Commit();return true;
         }
@@ -109,7 +109,7 @@ namespace Legion
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if(Application.isMobilePlatform)return false;
             Profile.coins=1000000000;Profile.diamonds=10000000;Profile.stamina=100000;
-            for(int i=0;i<6;i++)Profile.fragmentTenths[i]=10000000;for(int i=0;i<12;i++)Profile.commandFragments[i]=100000;for(int i=0;i<40;i++)Profile.enhancementFragments[i]=100000;Profile.adTickets=10000;
+            for(int i=0;i<6;i++)Profile.fragmentTenths[i]=10000000;for(int i=0;i<ProgressionRules.CommandCount;i++)Profile.commandFragments[i]=100000;for(int i=0;i<40;i++)Profile.enhancementFragments[i]=100000;Profile.adTickets=10000;
             LastMessage="开发者资源已发放";Commit();return true;
 #else
             return false;

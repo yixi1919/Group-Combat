@@ -22,7 +22,7 @@ namespace Legion
                 foreach(var u in Entities)if(u.active&&u.hp<=0&&!u.deathExplosionTriggered)
                 {
                     u.deathExplosionTriggered=true;
-                    if(u.definition.kind==UnitKind.Bomber){Detonate(u,u.attack,1.8f,true);queued=true;}
+                    if(u.definition.kind==UnitKind.Bomber){Detonate(u,u.attack*10,1.8f,true);queued=true;}
                     else if(!u.IsEnemy&&!u.isDecoy&&u.definition.kind==UnitKind.Shield&&Build.Stack("C31")>0){Detonate(u,Build.Value("C31",80)*Build.Stack("C31"),2.4f,false);queued=true;}
                 }
                 if(!queued)break;ResolveDamage();

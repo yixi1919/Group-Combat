@@ -32,10 +32,10 @@ namespace Legion
         }
         public static bool IsValid(LegionProfile p)
         {
-            if(p==null||p.schemaVersion!=2||p.coins<0||p.technology<0||p.technology>10||p.levels==null||p.levels.Length!=6||p.stars==null||p.stars.Length!=6||p.fragmentTenths==null||p.fragmentTenths.Length!=6||p.stageStars==null||p.stageStars.Length!=8||p.claims==null||p.discovered==null||p.diamonds<0||p.stamina<0||p.commandSlots<3||p.commandSlots>8||p.cameraSize<7.2f||p.cameraSize>12||p.commandLevels==null||p.commandLevels.Length!=12||p.commandFragments==null||p.commandFragments.Length!=12||p.dailyProgress==null||p.dailyProgress.Length!=5||p.dailyClaimed==null||p.dailyClaimed.Length!=5)return false;
+            if(p==null||p.schemaVersion!=2||p.coins<0||p.technology<0||p.technology>10||p.levels==null||p.levels.Length!=6||p.stars==null||p.stars.Length!=6||p.fragmentTenths==null||p.fragmentTenths.Length!=6||p.stageStars==null||p.stageStars.Length!=8||p.claims==null||p.discovered==null||p.diamonds<0||p.stamina<0||p.commandSlots<3||p.commandSlots>8||p.cameraSize<7.2f||p.cameraSize>12||p.commandLevels==null||p.commandLevels.Length!=ProgressionRules.CommandCount||p.commandFragments==null||p.commandFragments.Length!=ProgressionRules.CommandCount||p.dailyProgress==null||p.dailyProgress.Length!=5||p.dailyClaimed==null||p.dailyClaimed.Length!=5)return false;
             if(p.adTickets<0||p.blindBoxes<0||p.enhancementLevels==null||p.enhancementLevels.Length!=40||p.enhancementFragments==null||p.enhancementFragments.Length!=40||p.enhancementUpgradeDays==null||p.enhancementUpgradeDays.Length!=40||p.dailyAdProgress==null||p.dailyAdProgress.Length!=9||p.dailySupplyMask<0||p.dailySupplyMask>511||p.stageChestMask<0||p.stageChestMask>255||p.shopAdRefreshes<0||p.shopAdRefreshes>3)return false;
             for(int i=0;i<40;i++)if(p.enhancementLevels[i]<0||p.enhancementLevels[i]>61||p.enhancementFragments[i]<0)return false;
-            for(int i=0;i<12;i++)if(p.commandLevels[i]<0||p.commandLevels[i]>5||p.commandFragments[i]<0)return false;
+            for(int i=0;i<ProgressionRules.CommandCount;i++)if(p.commandLevels[i]<0||p.commandLevels[i]>5||p.commandFragments[i]<0)return false;
             for(int i=0;i<6;i++)if(p.levels[i]<1||p.levels[i]>30||p.stars[i]<1||p.stars[i]>5||p.fragmentTenths[i]<0)return false;
             for(int i=0;i<8;i++)if(p.stageStars[i]<0||p.stageStars[i]>7)return false;
             return true;

@@ -1,0 +1,35 @@
+{
+  "version": "0.3.3",
+  "editModeUniquePassed": 94,
+  "playModePassed": 23,
+  "totalUniquePassed": 117,
+  "balanceHash": "37a27095eeaf2b06dfb7a8edfdfc1986b54467818beabe6b12adce96697ddc6f",
+  "unitSpeeds": {
+    "U01": 3.3,
+    "U02": 2.6,
+    "U03": 2.5,
+    "U04": 2.25,
+    "U05": 2.7,
+    "U06": 2.35
+  },
+  "openingShields": "two outermost seats",
+  "animation": {
+    "all13UnitKinds": true,
+    "groundLogicUnchanged": true,
+    "phaseIntegratedFromBattleClock": true,
+    "poolResetVerified": true
+  },
+  "screenshots": [
+    "opening-shields-perimeter.png",
+    "moving-hop-a.png",
+    "moving-hop-b.png"
+  ],
+  "playerGrowthModified": false,
+  "build": {
+    "target": "StandaloneWindows64",
+    "sizeMB": 131.95,
+    "errors": 0,
+    "warnings": 0,
+    "startup": "D3D11 alive after 8s; no exceptions or ERROR entries"
+  }
+}

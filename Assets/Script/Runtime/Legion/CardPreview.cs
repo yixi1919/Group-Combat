@@ -20,8 +20,10 @@ namespace Legion
                 if(card.id=="C25")extra+=" · 当前移速+"+(world.Build.Value(card.id,.3f)*power*100).ToString("0")+"% / "+(world.Build.Duration(card.id,5)*power).ToString("0.#")+"秒";
                 if(card.id=="C27")extra+=" · 当前诱饵 "+(world.Build.Duration(card.id,4)*power).ToString("0.#")+"秒";
                 if(card.id=="C30")extra+=" · 当前减伤 "+(Mathf.Min(.85f,world.Build.Value(card.id,.7f)*power)*100).ToString("0")+"% / 10秒 · 移速30%";
+                if(card.id=="C35")extra+=" · 射程+"+(world.Build.Value(card.id,.5f)*power*100).ToString("0")+"% / "+(world.Build.Duration(card.id,8)*power).ToString("0.#")+"秒";
                 return card.description+"\n"+extra;
             }
+            if(card.FixedEnhancement)return card.description+"\n固定效果 · 每局限选1次";
             string stat="";int count=0;float before=0,after=0,value=world.Build.Value(card.id,0);
             foreach(var u in world.Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)
             {

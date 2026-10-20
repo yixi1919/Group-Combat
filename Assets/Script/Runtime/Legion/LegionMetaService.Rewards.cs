@@ -30,7 +30,7 @@ namespace Legion
         private RewardEntry RandomShard()
         {
             var types=new List<RewardEntry>();for(int i=0;i<6;i++)types.Add(new RewardEntry{kind=RewardKind.UnitFragment,index=i});
-            foreach(var c in config.cards)if(c.category==CardCategory.Command)types.Add(new RewardEntry{kind=RewardKind.CommandFragment,index=ProgressionRules.CommandIndex(c.id)});else if(c.category==CardCategory.Upgrade)types.Add(new RewardEntry{kind=RewardKind.EnhancementFragment,index=RunBuild.Index(c.id)});
+            foreach(var c in config.cards)if(c.category==CardCategory.Command)types.Add(new RewardEntry{kind=RewardKind.CommandFragment,index=ProgressionRules.CommandIndex(c.id)});else if(c.category==CardCategory.Upgrade&&!c.FixedEnhancement)types.Add(new RewardEntry{kind=RewardKind.EnhancementFragment,index=RunBuild.Index(c.id)});
             return types[SecureRange(types.Count)];
         }
         private void RandomFragments(int pieces){for(int i=0;i<pieces;i++){var e=RandomShard();Award(e.kind,e.index,1);}}
@@ -60,7 +60,7 @@ namespace Legion
         public int EnhancementPieces(string id)=>1+Profile.EnhancementLevel(id)/20;
         public bool UpgradeEnhancement(string id)
         {
-            RefreshDay(DateTime.UtcNow);int i=RunBuild.Index(id);var card=GameBootstrap.Instance.LegionConfig.Card(id);if(card==null||card.category!=CardCategory.Upgrade||i<0||i>=40)return false;
+            RefreshDay(DateTime.UtcNow);int i=RunBuild.Index(id);var card=GameBootstrap.Instance.LegionConfig.Card(id);if(card==null||card.FixedEnhancement||card.category!=CardCategory.Upgrade||i<0||i>=40)return false;
             int level=Profile.EnhancementLevel(id);if(level>=61||Profile.enhancementUpgradeDays[i]==Profile.dayStamp){LastMessage="每张强化每日最多升1级，满级61级";return false;}
             int price=EnhancementCost(id),pieces=EnhancementPieces(id);if(Profile.coins<price||Profile.enhancementFragments[i]<pieces)return false;
             Profile.coins-=price;Profile.enhancementFragments[i]-=pieces;Profile.enhancementLevels[i]=level+1;Profile.enhancementUpgradeDays[i]=Profile.dayStamp;RecordTask(3);Commit();return true;
