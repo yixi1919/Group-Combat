@@ -1,0 +1,9 @@
+{
+  "name": "B01_CorrosiveHive",
+  "prompt": "Use case: stylized-concept. A single extremely simple small 2D science-fiction strategy game BEETLE creature sprite. Use attached image only as a reference for muted low-saturation colors, charcoal outlines and broad flat faceted shapes. Subject is an organic beetle, NOT a human or robot. Design: one broad dusty gray-purple oval carapace (#756977); two LARGE plain sage-gray OVAL carapace panels (#9AA47F), one on each side; four short chunky dark-gray legs; a tiny simple dark head at lower front with two short mandible nubs. Only six or seven main shapes. Slight elevated three-quarter overhead view, facing lower-right. Entire character visible with generous transparent empty margin on every edge of square image. Readable when only 48 pixels tall. One flat shadow tone only, no textures, no decorative details, no glow, no bright colors, no cute expression, no tiny spikes. Actual transparent RGBA background. No ground, no shadow, no text, no labels, no extra characters.",
+  "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-04de654d-6460-4c31-891d-35414bb382d8.png",
+  "target": null,
+  "generation": "new matching variant after edit generation errors",
+  "styleReference": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-6b3bbf59-bc89-4b5a-8681-346e290556fe.png",
+  "transparent_background": true
+}

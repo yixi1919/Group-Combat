@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47052abc1fa19a94cb3ace79ecaed46a, type: 3}
+  m_Name: B01
+  m_EditorClassIdentifier: 
+  id: B01
+  displayName: "\u8150\u8680\u6BCD\u5DE2"
+  prefabKey: Legion/Units/B01_CorrosiveHive
+  spriteKey: Art/FieldScifi02/B01_CorrosiveHive
+  description: "\u9178\u6DB2\u6247\u5F62\uFF1A1.2\u79D2\u9884\u8B66\u540E60\u5EA6\u6247\u5F6218\u7206\u7834\u4F24\u5BB3\uFF1B8\u79D2CD\uFF1B\u53EC\u55244\u53EA\u722C\u866B\uFF0C\u6BCF20\u79D2\uFF1B\u8BA1\u5165\u53EC\u5524\u4E0A\u965012\u53EA\uFF0C\u4E0D\u7ED9\u7ECF\u9A8C\uFF1B50%\u8840\u540E\u6BD2\u6C602\u5904\uFF0C\u5EF6\u8FDF1.5\u79D2\uFF1B\u6BCF\u79D24\u4F24\uFF0C\u6301\u7EED5\u79D2"
+  kind: 11
+  damageType: 1
+  heavy: 1
+  mechanical: 0
+  hp: 2400
+  attack: 15
+  interval: 1
+  range: 1.2
+  speed: 0.8
+  armor: 20
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 0
+  experience: 30
+  spawnTime: 240
+  entranceWarning: 2
+  acidRange: 6
+  acidAngle: 60
+  chargeLength: 8
+  chargeWidth: 1.8

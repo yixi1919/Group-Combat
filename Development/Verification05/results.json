@@ -1,0 +1,1115 @@
+{
+  "edit": {
+    "job_id": "0e00c0e51cab43559762aa8a81810f47",
+    "status": "succeeded",
+    "mode": "EditMode",
+    "started_unix_ms": 1792454028233,
+    "finished_unix_ms": 1792454084303,
+    "last_update_unix_ms": 1792454084303,
+    "progress": {
+      "completed": 68,
+      "total": 68,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": null,
+      "last_finished_test_full_name": "ProgressionRulesTests.TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage",
+      "last_finished_unix_ms": 1792454083992,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "run_in_background": true,
+      "focus_nudge_attempts": null,
+      "focus_nudge_limit": null,
+      "focus_nudge_status": null,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "EditMode",
+      "summary": {
+        "total": 68,
+        "passed": 68,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 52.5739682,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "NewSettingsHaveSafeDefaults",
+          "fullName": "CoreDataTests.NewSettingsHaveSafeDefaults",
+          "state": "Passed",
+          "durationSeconds": 0.017535,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "PlayerSaveDataStartsAtCurrentSchemaVersion",
+          "fullName": "CoreDataTests.PlayerSaveDataStartsAtCurrentSchemaVersion",
+          "state": "Passed",
+          "durationSeconds": 0.0010965,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage",
+          "fullName": "ExpansionCombatTests.BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage",
+          "state": "Passed",
+          "durationSeconds": 0.0190488,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BomberChainReactionsDetonateEachCorpseOnlyOnce",
+          "fullName": "ExpansionCombatTests.BomberChainReactionsDetonateEachCorpseOnlyOnce",
+          "state": "Passed",
+          "durationSeconds": 0.0027708,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BossArtilleryKnocksUnitsIntoAnAirborneState",
+          "fullName": "ExpansionCombatTests.BossArtilleryKnocksUnitsIntoAnAirborneState",
+          "state": "Passed",
+          "durationSeconds": 0.0073443,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent",
+          "fullName": "ExpansionCombatTests.EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent",
+          "state": "Passed",
+          "durationSeconds": 0.0050547,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported",
+          "fullName": "ExpansionCombatTests.FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported",
+          "state": "Passed",
+          "durationSeconds": 0.0007118,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)",
+          "fullName": "ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)",
+          "state": "Passed",
+          "durationSeconds": 0.0034075,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)",
+          "fullName": "ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)",
+          "state": "Passed",
+          "durationSeconds": 0.0004878,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin",
+          "fullName": "ExpansionCombatTests.InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin",
+          "state": "Passed",
+          "durationSeconds": 0.0020222,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "KilledBomberDamagesBothSidesAndFallsOffWithDistance",
+          "fullName": "ExpansionCombatTests.KilledBomberDamagesBothSidesAndFallsOffWithDistance",
+          "state": "Passed",
+          "durationSeconds": 0.0010549000000000001,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth",
+          "fullName": "ExpansionCombatTests.LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth",
+          "state": "Passed",
+          "durationSeconds": 0.0032953,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MinuteHordesUseAnIndependentScheduleAndNeverAddFriends",
+          "fullName": "ExpansionCombatTests.MinuteHordesUseAnIndependentScheduleAndNeverAddFriends",
+          "state": "Passed",
+          "durationSeconds": 0.0037689,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity",
+          "fullName": "ExpansionCombatTests.QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity",
+          "state": "Passed",
+          "durationSeconds": 0.0041054,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles",
+          "fullName": "ExpansionCombatTests.QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles",
+          "state": "Passed",
+          "durationSeconds": 0.0007554,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends",
+          "fullName": "ExpansionCombatTests.ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends",
+          "state": "Passed",
+          "durationSeconds": 0.0011516,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ShieldRetainsAValidLockedTargetInsteadOfTurningTowardCloserEnemy",
+          "fullName": "ExpansionCombatTests.ShieldRetainsAValidLockedTargetInsteadOfTurningTowardCloserEnemy",
+          "state": "Passed",
+          "durationSeconds": 0.001489,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement",
+          "fullName": "ExpansionCombatTests.StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement",
+          "state": "Passed",
+          "durationSeconds": 0.0027491,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime",
+          "fullName": "ExpansionCombatTests.UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime",
+          "state": "Passed",
+          "durationSeconds": 0.0020778,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "UpgradedRallySpeedOnlyIncreasesByTwentyPercent",
+          "fullName": "ExpansionCombatTests.UpgradedRallySpeedOnlyIncreasesByTwentyPercent",
+          "state": "Passed",
+          "durationSeconds": 0.0018674,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip",
+          "fullName": "ExpansionCombatTests.VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip",
+          "state": "Passed",
+          "durationSeconds": 0.0174243,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ArtilleryOverlapHitsOncePerCast",
+          "fullName": "LegionRulesTests.ArtilleryOverlapHitsOncePerCast",
+          "state": "Passed",
+          "durationSeconds": 0.0026148,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "AtomicSaveRecoversBackupAndRejectsCorruptedChecksum",
+          "fullName": "LegionRulesTests.AtomicSaveRecoversBackupAndRejectsCorruptedChecksum",
+          "state": "Passed",
+          "durationSeconds": 0.0217491,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "AttackSpeedAndMovementRespectCaps",
+          "fullName": "LegionRulesTests.AttackSpeedAndMovementRespectCaps",
+          "state": "Passed",
+          "durationSeconds": 0.0007191,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BomberKilledDuringWarningExplodesOnceWithFalloff",
+          "fullName": "LegionRulesTests.BomberKilledDuringWarningExplodesOnceWithFalloff",
+          "state": "Passed",
+          "durationSeconds": 0.0016313,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "DamageUsesTagsArmorAndPositiveFloor",
+          "fullName": "LegionRulesTests.DamageUsesTagsArmorAndPositiveFloor",
+          "state": "Passed",
+          "durationSeconds": 0.0004876,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EngineerAttacksOnlyWhenNoMechanicalRepairIsNeeded",
+          "fullName": "LegionRulesTests.EngineerAttacksOnlyWhenNoMechanicalRepairIsNeeded",
+          "state": "Passed",
+          "durationSeconds": 0.0047061,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ExportedConfigIsCompleteAndReferencedAssetsExist",
+          "fullName": "LegionRulesTests.ExportedConfigIsCompleteAndReferencedAssetsExist",
+          "state": "Passed",
+          "durationSeconds": 0.026953,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FailedAdDoesNotConsumeAnyRoll",
+          "fullName": "LegionRulesTests.FailedAdDoesNotConsumeAnyRoll",
+          "state": "Passed",
+          "durationSeconds": 0.0013996,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FailureRewardsRespectSixtySecondThreshold",
+          "fullName": "LegionRulesTests.FailureRewardsRespectSixtySecondThreshold",
+          "state": "Passed",
+          "durationSeconds": 0.0005717,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FullCommandSlotsCanDeclineWithoutLosingOldCommands",
+          "fullName": "LegionRulesTests.FullCommandSlotsCanDeclineWithoutLosingOldCommands",
+          "state": "Passed",
+          "durationSeconds": 0.0070357,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FullPopulationFiltersRecruitAndPopulationCapStopsAtSixty",
+          "fullName": "LegionRulesTests.FullPopulationFiltersRecruitAndPopulationCapStopsAtSixty",
+          "state": "Passed",
+          "durationSeconds": 0.0007795,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FusionFreesPopulationAndKeepsLowerParentHealthFraction",
+          "fullName": "LegionRulesTests.FusionFreesPopulationAndKeepsLowerParentHealthFraction",
+          "state": "Passed",
+          "durationSeconds": 0.0006166,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "GeometryMatchesCircleSectorAndRectangleEdges",
+          "fullName": "LegionRulesTests.GeometryMatchesCircleSectorAndRectangleEdges",
+          "state": "Passed",
+          "durationSeconds": 0.0004489,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "HeadlessRunReachesBothBossWindowsAndTerminates",
+          "fullName": "LegionRulesTests.HeadlessRunReachesBothBossWindowsAndTerminates",
+          "state": "Passed",
+          "durationSeconds": 1.9866221,
+          "message": null,
+          "stackTrace": null,
+          "output": "seed=20261019 outcome=Victory time=556.75 kills=1459 peak=53 projectilePressure=0\r\n"
+        },
+        {
+          "name": "IdenticalSeedsProduceIdenticalOffers",
+          "fullName": "LegionRulesTests.IdenticalSeedsProduceIdenticalOffers",
+          "state": "Passed",
+          "durationSeconds": 0.0066168,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "IndependentCardRngDoesNotChangeSpawnStream",
+          "fullName": "LegionRulesTests.IndependentCardRngDoesNotChangeSpawnStream",
+          "state": "Passed",
+          "durationSeconds": 0.0222443,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "InFlightShotStillHitsAfterItsSourceSlotIsReused",
+          "fullName": "LegionRulesTests.InFlightShotStillHitsAfterItsSourceSlotIsReused",
+          "state": "Passed",
+          "durationSeconds": 0.0026416,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "InitialFormationUsesSixOfTwelvePopulation",
+          "fullName": "LegionRulesTests.InitialFormationUsesSixOfTwelvePopulation",
+          "state": "Passed",
+          "durationSeconds": 0.0009578,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LegendaryFallbackHasDistinctInstancesAndNoDuplicateRewardIds",
+          "fullName": "LegionRulesTests.LegendaryFallbackHasDistinctInstancesAndNoDuplicateRewardIds",
+          "state": "Passed",
+          "durationSeconds": 0.0040645,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MaxHealthUpgradeOnlyFillsNewDeltaOnce",
+          "fullName": "LegionRulesTests.MaxHealthUpgradeOnlyFillsNewDeltaOnce",
+          "state": "Passed",
+          "durationSeconds": 0.0009256,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MechanicalAndBiologicalCommandsHaveSeparateTargets",
+          "fullName": "LegionRulesTests.MechanicalAndBiologicalCommandsHaveSeparateTargets",
+          "state": "Passed",
+          "durationSeconds": 0.0013619,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MidBossLegendaryChoicePrecedesQueuedRegularLevels",
+          "fullName": "LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels",
+          "state": "Passed",
+          "durationSeconds": 0.0017734,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MissingRequiredRoleAndCappedStacksAreFiltered",
+          "fullName": "LegionRulesTests.MissingRequiredRoleAndCappedStacksAreFiltered",
+          "state": "Passed",
+          "durationSeconds": 0.0007818,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "NormalOffersHaveUniqueIdsAndLegendaryNeverLeaks",
+          "fullName": "LegionRulesTests.NormalOffersHaveUniqueIdsAndLegendaryNeverLeaks",
+          "state": "Passed",
+          "durationSeconds": 0.0111077,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OldProjectileCannotDamageReusedSlot",
+          "fullName": "LegionRulesTests.OldProjectileCannotDamageReusedSlot",
+          "state": "Passed",
+          "durationSeconds": 0.0016195,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OutcomeHonorsMutualKillAndSixHundredSecondBoundary",
+          "fullName": "LegionRulesTests.OutcomeHonorsMutualKillAndSixHundredSecondBoundary",
+          "state": "Passed",
+          "durationSeconds": 0.0007258,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "PoolAndSpatialQueryDoNotSilentlyOverflow",
+          "fullName": "LegionRulesTests.PoolAndSpatialQueryDoNotSilentlyOverflow",
+          "state": "Passed",
+          "durationSeconds": 0.0031292,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ProfileRejectsInvalidProgressAndUnlocksSequentially",
+          "fullName": "LegionRulesTests.ProfileRejectsInvalidProgressAndUnlocksSequentially",
+          "state": "Passed",
+          "durationSeconds": 0.0007084,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RealWorldTerminalFrameResolvesDeathsBeforeOutcome",
+          "fullName": "LegionRulesTests.RealWorldTerminalFrameResolvesDeathsBeforeOutcome",
+          "state": "Passed",
+          "durationSeconds": 0.0030202,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EighthCommandSlotCanCastUnlockedBombardment",
+          "fullName": "ProgressionRulesTests.EighthCommandSlotCanCastUnlockedBombardment",
+          "state": "Passed",
+          "durationSeconds": 0.0014186,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EightInitialUnitsFuseIntoThirdTierOnlyInsideCircle",
+          "fullName": "ProgressionRulesTests.EightInitialUnitsFuseIntoThirdTierOnlyInsideCircle",
+          "state": "Passed",
+          "durationSeconds": 0.0036815,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,123,0)",
+          "fullName": "ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,123,0)",
+          "state": "Passed",
+          "durationSeconds": 1.6440435,
+          "message": null,
+          "stackTrace": null,
+          "output": "stage=1 seed=123 choice=0 outcome=Victory time=549.3 allies=21 kills=1498\r\n"
+        },
+        {
+          "name": "FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,234,2)",
+          "fullName": "ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,234,2)",
+          "state": "Passed",
+          "durationSeconds": 1.3137254,
+          "message": null,
+          "stackTrace": null,
+          "output": "stage=1 seed=234 choice=2 outcome=Victory time=555 allies=13 kills=1505\r\n"
+        },
+        {
+          "name": "FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,345,0)",
+          "fullName": "ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,345,0)",
+          "state": "Passed",
+          "durationSeconds": 21.6528046,
+          "message": null,
+          "stackTrace": null,
+          "output": "stage=2 seed=345 choice=0 outcome=Victory time=549.15 allies=16 kills=629\r\n"
+        },
+        {
+          "name": "FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,456,2)",
+          "fullName": "ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,456,2)",
+          "state": "Passed",
+          "durationSeconds": 22.0364602,
+          "message": null,
+          "stackTrace": null,
+          "output": "stage=2 seed=456 choice=2 outcome=Victory time=552.6 allies=10 kills=651\r\n"
+        },
+        {
+          "name": "FormationSeatsAreUniqueAndIdleArmySettlesWithoutJitter",
+          "fullName": "ProgressionRulesTests.FormationSeatsAreUniqueAndIdleArmySettlesWithoutJitter",
+          "state": "Passed",
+          "durationSeconds": 0.033426,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "IncreasedEarlySpawnBudgetCanUseTwentySixBirthsPerBatch",
+          "fullName": "ProgressionRulesTests.IncreasedEarlySpawnBudgetCanUseTwentySixBirthsPerBatch",
+          "state": "Passed",
+          "durationSeconds": 0.0017486,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LegacyProfileMigratesOnceWithoutLosingProgress",
+          "fullName": "ProgressionRulesTests.LegacyProfileMigratesOnceWithoutLosingProgress",
+          "state": "Passed",
+          "durationSeconds": 0.0012148,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "NewDayResetsDailyButKeepsWeekAndMondayResetsWeek",
+          "fullName": "ProgressionRulesTests.NewDayResetsDailyButKeepsWeekAndMondayResetsWeek",
+          "state": "Passed",
+          "durationSeconds": 0.0010993,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets",
+          "fullName": "ProgressionRulesTests.NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets",
+          "state": "Passed",
+          "durationSeconds": 0.0011417,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(0)",
+          "fullName": "ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(0)",
+          "state": "Passed",
+          "durationSeconds": 0.3836461,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(1)",
+          "fullName": "ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(1)",
+          "state": "Passed",
+          "durationSeconds": 2.7127144,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RecruitmentIsGuaranteedAndLockedCommandsNeverOffered",
+          "fullName": "ProgressionRulesTests.RecruitmentIsGuaranteedAndLockedCommandsNeverOffered",
+          "state": "Passed",
+          "durationSeconds": 0.0171465,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RifleWindupUsesCapturedTargetEvenWhenAcquisitionClearsTarget",
+          "fullName": "ProgressionRulesTests.RifleWindupUsesCapturedTargetEvenWhenAcquisitionClearsTarget",
+          "state": "Passed",
+          "durationSeconds": 0.0020922,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RollbackCannotRegenerateStaminaOrResetTaskClaims",
+          "fullName": "ProgressionRulesTests.RollbackCannotRegenerateStaminaOrResetTaskClaims",
+          "state": "Passed",
+          "durationSeconds": 0.0008532,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "StaminaRecoversOfflineWithRemainderAndCap",
+          "fullName": "ProgressionRulesTests.StaminaRecoversOfflineWithRemainderAndCap",
+          "state": "Passed",
+          "durationSeconds": 0.000722,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage",
+          "fullName": "ProgressionRulesTests.TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage",
+          "state": "Passed",
+          "durationSeconds": 0.0010634,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "expandedFinal": {
+    "job_id": "78960d55dac6465fbb89328370a8f86c",
+    "status": "succeeded",
+    "mode": "EditMode",
+    "started_unix_ms": 1792454714011,
+    "finished_unix_ms": 1792454718239,
+    "last_update_unix_ms": 1792454718239,
+    "progress": {
+      "completed": 19,
+      "total": 19,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": null,
+      "last_finished_test_full_name": "ExpansionCombatTests.VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip",
+      "last_finished_unix_ms": 1792454717848,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "run_in_background": true,
+      "focus_nudge_attempts": null,
+      "focus_nudge_limit": null,
+      "focus_nudge_status": null,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "EditMode",
+      "summary": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 1.064102,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage",
+          "fullName": "ExpansionCombatTests.BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage",
+          "state": "Passed",
+          "durationSeconds": 0.0436627,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BomberChainReactionsDetonateEachCorpseOnlyOnce",
+          "fullName": "ExpansionCombatTests.BomberChainReactionsDetonateEachCorpseOnlyOnce",
+          "state": "Passed",
+          "durationSeconds": 0.0021265,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "BossArtilleryKnocksUnitsIntoAnAirborneState",
+          "fullName": "ExpansionCombatTests.BossArtilleryKnocksUnitsIntoAnAirborneState",
+          "state": "Passed",
+          "durationSeconds": 0.0075061,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent",
+          "fullName": "ExpansionCombatTests.EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent",
+          "state": "Passed",
+          "durationSeconds": 0.0040066,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported",
+          "fullName": "ExpansionCombatTests.FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported",
+          "state": "Passed",
+          "durationSeconds": 0.0006189,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)",
+          "fullName": "ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)",
+          "state": "Passed",
+          "durationSeconds": 0.0027756,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)",
+          "fullName": "ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)",
+          "state": "Passed",
+          "durationSeconds": 0.0004653,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin",
+          "fullName": "ExpansionCombatTests.InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin",
+          "state": "Passed",
+          "durationSeconds": 0.0021734,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "KilledBomberDamagesBothSidesAndFallsOffWithDistance",
+          "fullName": "ExpansionCombatTests.KilledBomberDamagesBothSidesAndFallsOffWithDistance",
+          "state": "Passed",
+          "durationSeconds": 0.0011666,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth",
+          "fullName": "ExpansionCombatTests.LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth",
+          "state": "Passed",
+          "durationSeconds": 0.0031757,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MinuteHordesUseAnIndependentScheduleAndNeverAddFriends",
+          "fullName": "ExpansionCombatTests.MinuteHordesUseAnIndependentScheduleAndNeverAddFriends",
+          "state": "Passed",
+          "durationSeconds": 0.0030778,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity",
+          "fullName": "ExpansionCombatTests.QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity",
+          "state": "Passed",
+          "durationSeconds": 0.0033955,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles",
+          "fullName": "ExpansionCombatTests.QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles",
+          "state": "Passed",
+          "durationSeconds": 0.0005616,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends",
+          "fullName": "ExpansionCombatTests.ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends",
+          "state": "Passed",
+          "durationSeconds": 0.0006021,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ShieldRetainsAValidLockedTargetInsteadOfTurningTowardCloserEnemy",
+          "fullName": "ExpansionCombatTests.ShieldRetainsAValidLockedTargetInsteadOfTurningTowardCloserEnemy",
+          "state": "Passed",
+          "durationSeconds": 0.0008076,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement",
+          "fullName": "ExpansionCombatTests.StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement",
+          "state": "Passed",
+          "durationSeconds": 0.00182,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime",
+          "fullName": "ExpansionCombatTests.UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime",
+          "state": "Passed",
+          "durationSeconds": 0.001394,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "UpgradedRallySpeedOnlyIncreasesByTwentyPercent",
+          "fullName": "ExpansionCombatTests.UpgradedRallySpeedOnlyIncreasesByTwentyPercent",
+          "state": "Passed",
+          "durationSeconds": 0.0012336,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip",
+          "fullName": "ExpansionCombatTests.VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip",
+          "state": "Passed",
+          "durationSeconds": 0.0130529,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "play": {
+    "job_id": "f9c913272048477aa645d5bf981bfe27",
+    "status": "succeeded",
+    "mode": "PlayMode",
+    "started_unix_ms": 1792455180903,
+    "finished_unix_ms": 1792455210804,
+    "last_update_unix_ms": 1792455210804,
+    "progress": {
+      "completed": 20,
+      "total": 20,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": null,
+      "last_finished_test_full_name": "LegionIntegrationTests.VictoryOpensResultOnceAndSceneExitUnpauses",
+      "last_finished_unix_ms": 1792455210639,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "run_in_background": true,
+      "focus_nudge_attempts": null,
+      "focus_nudge_limit": null,
+      "focus_nudge_status": null,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "PlayMode",
+      "summary": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 26.6153503,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "AdmissionsChargeOnceAndChallengeHasOneDailyAttempt",
+          "fullName": "LegionIntegrationTests.AdmissionsChargeOnceAndChallengeHasOneDailyAttempt",
+          "state": "Passed",
+          "durationSeconds": 1.4571562,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ChoiceGuardProtectsFirstPointTwoSecondsAndWaitsForRelease",
+          "fullName": "LegionIntegrationTests.ChoiceGuardProtectsFirstPointTwoSecondsAndWaitsForRelease",
+          "state": "Passed",
+          "durationSeconds": 1.1951235,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "CommandDeckShowsOnlyUnlockedPortraitCardsInOneRow",
+          "fullName": "LegionIntegrationTests.CommandDeckShowsOnlyUnlockedPortraitCardsInOneRow",
+          "state": "Passed",
+          "durationSeconds": 2.786794,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "CommandResearchGachaAndSlotExpansionUseResourcesAndGates",
+          "fullName": "LegionIntegrationTests.CommandResearchGachaAndSlotExpansionUseResourcesAndGates",
+          "state": "Passed",
+          "durationSeconds": 1.0982358,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "CommerceRewardsAreRandomIdempotentAndTenDrawsAreDiscounted",
+          "fullName": "LegionIntegrationTests.CommerceRewardsAreRandomIdempotentAndTenDrawsAreDiscounted",
+          "state": "Passed",
+          "durationSeconds": 1.1519551,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ConsecutiveAdsRetainProgressAndIgnoreDuplicateCallbacks",
+          "fullName": "LegionIntegrationTests.ConsecutiveAdsRetainProgressAndIgnoreDuplicateCallbacks",
+          "state": "Passed",
+          "durationSeconds": 1.0129922,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "DesktopF1ActuallyGrantsResourcesThroughInput",
+          "fullName": "LegionIntegrationTests.DesktopF1ActuallyGrantsResourcesThroughInput",
+          "state": "Passed",
+          "durationSeconds": 0.9474003,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "DesktopF2ResetsProgressAndSafelyLeavesPausedBattle",
+          "fullName": "LegionIntegrationTests.DesktopF2ResetsProgressAndSafelyLeavesPausedBattle",
+          "state": "Passed",
+          "durationSeconds": 1.7703864,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "DesktopF2WaitsUntilSceneTransitionFinishes",
+          "fullName": "LegionIntegrationTests.DesktopF2WaitsUntilSceneTransitionFinishes",
+          "state": "Passed",
+          "durationSeconds": 1.3889335,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "DeveloperNCompletesNewestStageAndUnlocksTheNext",
+          "fullName": "LegionIntegrationTests.DeveloperNCompletesNewestStageAndUnlocksTheNext",
+          "state": "Passed",
+          "durationSeconds": 1.3865342,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EnhancementGrowthIsDailyGatedAndCommandGrowthCannotExceedTwentyPercent",
+          "fullName": "LegionIntegrationTests.EnhancementGrowthIsDailyGatedAndCommandGrowthCannotExceedTwentyPercent",
+          "state": "Passed",
+          "durationSeconds": 0.9922585,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ExpeditionRequiresConfirmationAndSupplyOwnsSettings",
+          "fullName": "LegionIntegrationTests.ExpeditionRequiresConfirmationAndSupplyOwnsSettings",
+          "state": "Passed",
+          "durationSeconds": 1.0499654,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "HourlyShopAndAdRefreshCannotBeDuplicatedOrRolledBack",
+          "fullName": "LegionIntegrationTests.HourlyShopAndAdRefreshCannotBeDuplicatedOrRolledBack",
+          "state": "Passed",
+          "durationSeconds": 1.0545829,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "InfiniteTerrainRecyclesAndHealingCreatesGreenFeedback",
+          "fullName": "LegionIntegrationTests.InfiniteTerrainRecyclesAndHealingCreatesGreenFeedback",
+          "state": "Passed",
+          "durationSeconds": 1.3887295,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SceneEntryAimAndManualPauseReleaseTheirOwners",
+          "fullName": "LegionIntegrationTests.SceneEntryAimAndManualPauseReleaseTheirOwners",
+          "state": "Passed",
+          "durationSeconds": 1.6627343,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SettingsOwnTheirPauseAndCameraSliderClosesCleanly",
+          "fullName": "LegionIntegrationTests.SettingsOwnTheirPauseAndCameraSliderClosesCleanly",
+          "state": "Passed",
+          "durationSeconds": 0.9396224,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SettlementsAndDailySweepAreIdempotentWithFractionCarry",
+          "fullName": "LegionIntegrationTests.SettlementsAndDailySweepAreIdempotentWithFractionCarry",
+          "state": "Passed",
+          "durationSeconds": 1.1331134,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SweepsAllowThreeFreeAndSevenVoucherAttemptsWithoutBlindBoxes",
+          "fullName": "LegionIntegrationTests.SweepsAllowThreeFreeAndSevenVoucherAttemptsWithoutBlindBoxes",
+          "state": "Passed",
+          "durationSeconds": 1.1640422,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "TasksChestsAndDiamondFirstClearsCannotBeClaimedTwice",
+          "fullName": "LegionIntegrationTests.TasksChestsAndDiamondFirstClearsCannotBeClaimedTwice",
+          "state": "Passed",
+          "durationSeconds": 1.0448158,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "VictoryOpensResultOnceAndSceneExitUnpauses",
+          "fullName": "LegionIntegrationTests.VictoryOpensResultOnceAndSceneExitUnpauses",
+          "state": "Passed",
+          "durationSeconds": 1.8898727,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    "expedition-final.png",
+    "tasks-daily-weekly.png",
+    "supply-top.png",
+    "supply-shop-settings.png",
+    "ten-draw-rewards.png",
+    "research-new.png",
+    "enhancement-growth.png",
+    "infinite-terrain-final.png",
+    "choice-global-final.png",
+    "victory-final.png",
+    "failure-final.png"
+  ],
+  "build": {
+    "job_id": "build-27949b2f5b",
+    "result": "succeeded",
+    "platform": "StandaloneWindows64",
+    "output_path": "Builds/Windows/LegionSurvivors.exe",
+    "started_at": "2026-10-20T00:15:16.7375546Z",
+    "duration_seconds": 20.1853978,
+    "completed_at": "2026-10-20T00:15:36.9229524Z",
+    "total_size_mb": 131.94,
+    "errors": 0,
+    "warnings": 0
+  },
+  "smoke": {
+    "platform": "Windows D3D11",
+    "aliveAfterSeconds": 8,
+    "errorsOrExceptions": 0,
+    "log": "player-gpu.log"
+  },
+  "version": "0.3",
+  "uniqueTestsPassed": 88
+}

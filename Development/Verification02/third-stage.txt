@@ -1,0 +1,4 @@
+stage3;seed=20261020;unitLevel=1;tech=0;choice=0;outcome=Victory;time=586.25;allies=21
+stage3;seed=20261021;unitLevel=1;tech=0;choice=2;outcome=Defeat;time=236.7;allies=0
+stage3;seed=20261022;unitLevel=1;tech=0;choice=0;outcome=Defeat;time=433.95;allies=0
+stage3;seed=20261020;unitLevel=3;tech=1;choice=0;outcome=Victory;time=581.9;allies=21

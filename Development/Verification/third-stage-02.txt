@@ -1,0 +1,5 @@
+stage3;seed=20261020;outcome=Defeat;time=254.4;allies=0
+stage3;seed=20261021;outcome=Defeat;time=326.95;allies=0
+stage3;seed=20261022;outcome=Defeat;time=189;allies=0
+growthLv=5;stars=2;tech=3;outcome=Defeat;time=600;allies=0
+growthLv=10;stars=2;tech=3;outcome=Victory;time=578.35;allies=21

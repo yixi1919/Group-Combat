@@ -1,0 +1,27 @@
+{
+  "version": "0.3.1",
+  "editMode": {
+    "passed": 69,
+    "failed": 0
+  },
+  "playMode": {
+    "passed": 21,
+    "failed": 0
+  },
+  "balanceHash": "b12a8f77589696ac05814444c66b407252b79ecd42d33a8c65ea70519138c5c5",
+  "shieldSpeed": 1.2,
+  "shieldChaseRadius": 0.75,
+  "screenshots": [
+    "stage-confirm.png",
+    "codex-wrap.png",
+    "rewards.png",
+    "settlement.png"
+  ],
+  "build": {
+    "target": "StandaloneWindows64",
+    "sizeMB": 131.95,
+    "errors": 0,
+    "warnings": 0,
+    "startupSmoke": "D3D11 8s alive; no exceptions or ERROR entries"
+  }
+}

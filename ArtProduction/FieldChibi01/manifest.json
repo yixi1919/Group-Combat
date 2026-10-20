@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "purpose": "in-world small crowd sprites",
+  "generator": "built-in image_gen",
+  "reference": "https://juicybeast.itch.io/right-click-to-necromance",
+  "targetNormalVisiblePixels": [
+    32,
+    48
+  ],
+  "assets": [
+    {
+      "id": "B01",
+      "name": "腐蚀母巢",
+      "recognitionCue": "紫身＋双毒囊",
+      "file": "Assets/Resources/Art/FieldChibi01/B01_CorrosiveHive.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/B01_CorrosiveHive",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 105,
+        "top": 179,
+        "width": 1052,
+        "height": 889
+      },
+      "transparentFraction": 0.6002,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 2.2,
+      "maxImportSize": 256,
+      "frames": 1
+    },
+    {
+      "id": "B02",
+      "name": "钢铁督军",
+      "recognitionCue": "方体＋粗炮",
+      "file": "Assets/Resources/Art/FieldChibi01/B02_IronWarlord.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/B02_IronWarlord",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 152,
+        "top": 185,
+        "width": 1006,
+        "height": 867
+      },
+      "transparentFraction": 0.6267,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 2.2,
+      "maxImportSize": 256,
+      "frames": 1
+    },
+    {
+      "id": "E01",
+      "name": "爬行虫",
+      "recognitionCue": "红色扁圆",
+      "file": "Assets/Resources/Art/FieldChibi01/E01_Crawler.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/E01_Crawler",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 229,
+        "top": 343,
+        "width": 812,
+        "height": 624
+      },
+      "transparentFraction": 0.7971,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "E02",
+      "name": "铁壳兵",
+      "recognitionCue": "灰色六角",
+      "file": "Assets/Resources/Art/FieldChibi01/E02_IronShell.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/E02_IronShell",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 184,
+        "top": 254,
+        "width": 939,
+        "height": 800
+      },
+      "transparentFraction": 0.7088,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "E03",
+      "name": "针刺虫",
+      "recognitionCue": "紫色长针",
+      "file": "Assets/Resources/Art/FieldChibi01/E03_Stinger.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/E03_Stinger",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 292,
+        "top": 171,
+        "width": 738,
+        "height": 927
+      },
+      "transparentFraction": 0.8102,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "E04",
+      "name": "毒爆虫",
+      "recognitionCue": "绿色大圆",
+      "file": "Assets/Resources/Art/FieldChibi01/E04_ToxicBomber.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/E04_ToxicBomber",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 245,
+        "top": 216,
+        "width": 758,
+        "height": 808
+      },
+      "transparentFraction": 0.7003,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "E05",
+      "name": "护盾蜂",
+      "recognitionCue": "红色V形翼",
+      "file": "Assets/Resources/Art/FieldChibi01/E05_ShieldDrone.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/E05_ShieldDrone",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 179,
+        "top": 159,
+        "width": 897,
+        "height": 872
+      },
+      "transparentFraction": 0.7531,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U01",
+      "name": "盾卫",
+      "recognitionCue": "大方盾",
+      "file": "Assets/Resources/Art/FieldChibi01/U01_ShieldGuard.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U01_ShieldGuard",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 310,
+        "top": 192,
+        "width": 715,
+        "height": 859
+      },
+      "transparentFraction": 0.7026,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U02",
+      "name": "步枪手",
+      "recognitionCue": "短枪",
+      "file": "Assets/Resources/Art/FieldChibi01/U02_Rifleman.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U02_Rifleman",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 307,
+        "top": 215,
+        "width": 656,
+        "height": 798
+      },
+      "transparentFraction": 0.7591,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U03",
+      "name": "破甲手",
+      "recognitionCue": "长粗枪",
+      "file": "Assets/Resources/Art/FieldChibi01/U03_ArmorBreaker.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U03_ArmorBreaker",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 201,
+        "top": 207,
+        "width": 888,
+        "height": 842
+      },
+      "transparentFraction": 0.7339,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U04",
+      "name": "榴弹机兵",
+      "recognitionCue": "圆机体＋粗炮",
+      "file": "Assets/Resources/Art/FieldChibi01/U04_GrenadeMech.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U04_GrenadeMech",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 231,
+        "top": 171,
+        "width": 821,
+        "height": 875
+      },
+      "transparentFraction": 0.6602,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U05",
+      "name": "医疗兵",
+      "recognitionCue": "白帽＋药包",
+      "file": "Assets/Resources/Art/FieldChibi01/U05_Medic.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U05_Medic",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 315,
+        "top": 217,
+        "width": 639,
+        "height": 831
+      },
+      "transparentFraction": 0.7477,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    },
+    {
+      "id": "U06",
+      "name": "工程兵",
+      "recognitionCue": "方头＋扳手",
+      "file": "Assets/Resources/Art/FieldChibi01/U06_Engineer.png",
+      "prefabKey": "Art/FieldChibi01/Prefabs/U06_Engineer",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "visibleBounds": {
+        "left": 248,
+        "top": 183,
+        "width": 850,
+        "height": 835
+      },
+      "transparentFraction": 0.6958,
+      "edgeOpaquePixels": 0,
+      "visibleWorldHeight": 1,
+      "maxImportSize": 128,
+      "frames": 1
+    }
+  ]
+}

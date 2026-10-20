@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f93fd1d564c12e458ef971c5dca74db, type: 3}
+  m_Name: U04
+  m_EditorClassIdentifier: 
+  id: U04
+  displayName: "\u69B4\u5F39\u673A\u5175"
+  prefabKey: Legion/Units/U04_GrenadeMech
+  spriteKey: Art/FieldScifi02/U04_GrenadeMech
+  description: "\u4F18\u5148\u5BC6\u96C6\u70B9\uFF1B\u534A\u5F841.6\u7C73\uFF0C\u4F24\u5BB3\u4E0D\u8870\u51CF"
+  kind: 3
+  damageType: 3
+  heavy: 1
+  mechanical: 1
+  hp: 112.5
+  attack: 16.5
+  interval: 2.2
+  range: 5
+  speed: 2.2
+  armor: 20
+  healing: 0
+  population: 1
+  aoeLimit: 5

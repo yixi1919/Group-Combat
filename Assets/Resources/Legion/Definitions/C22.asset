@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C22
+  m_EditorClassIdentifier: 
+  id: C22
+  displayName: "\u51BB\u7ED3\u8109\u51B2"
+  requiredUnit: 
+  description: "\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2"
+  category: 2
+  rare: 1
+  weight: 6
+  maxStacks: 99
+  requiredCount: 0
+  effects:
+  - effectId: C22
+    targetTag: enemies
+    multiplierGroup: run_additive
+    undoRule: expire_or_consume
+    visibleText: "\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2"
+    operation: 4
+    value: 3
+    duration: 3
+    maxStacks: 99

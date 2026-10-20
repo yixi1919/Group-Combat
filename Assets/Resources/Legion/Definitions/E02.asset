@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E02
+  m_EditorClassIdentifier: 
+  id: E02
+  displayName: "\u94C1\u58F3\u5175"
+  prefabKey: Legion/Units/E02_IronShell
+  spriteKey: Art/FieldScifi02/E02_IronShell
+  description: "\u7F13\u6162\u63A8\u7EBF\uFF1B\u4F18\u5148\u6700\u8FD1\u5355\u4F4D"
+  kind: 7
+  damageType: 1
+  heavy: 1
+  mechanical: 1
+  hp: 180
+  attack: 13
+  interval: 1.6
+  range: 0.8
+  speed: 2.25
+  armor: 30
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 3
+  experience: 2.5

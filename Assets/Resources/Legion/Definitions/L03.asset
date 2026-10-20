@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: L03
+  m_EditorClassIdentifier: 
+  id: L03
+  displayName: "\u6C38\u7EED\u540E\u52E4"
+  requiredUnit: 
+  description: "\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B"
+  category: 3
+  rare: 1
+  weight: 1
+  maxStacks: 1
+  requiredCount: 0
+  effects:
+  - effectId: L03
+    targetTag: all_allies
+    multiplierGroup: run_additive
+    undoRule: run_end
+    visibleText: "\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B"
+    operation: 0
+    value: 0.6
+    duration: 0
+    maxStacks: 1

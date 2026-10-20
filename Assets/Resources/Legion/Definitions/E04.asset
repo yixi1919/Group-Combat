@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E04
+  m_EditorClassIdentifier: 
+  id: E04
+  displayName: "\u6BD2\u7206\u866B"
+  prefabKey: Legion/Units/E04_ToxicBomber
+  spriteKey: Art/FieldScifi02/E04_ToxicBomber
+  description: "1.2\u7C73\u63A5\u654C\u540E0.9\u79D2\u9884\u8B66\u81EA\u7206\uFF1B\u534A\u5F841.8\u7C73\uFF1B\u4E3B\u52A8\u51FB\u6740\u4E0D\u7206"
+  kind: 9
+  damageType: 3
+  heavy: 0
+  mechanical: 0
+  hp: 45
+  attack: 38
+  interval: 1
+  range: 0.8
+  speed: 4.65
+  armor: 0
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 3
+  experience: 2

@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-19",
+  "assetCount": 13,
+  "prefabCount": 13,
+  "packedAtlasSprites": 13,
+  "atlasBinding": "passed for all 13 sprites after final pack",
+  "alphaAndEdgeChecks": "passed for all 13 sprites",
+  "reviewSizesPixels": [32, 48, 64],
+  "contactSheetReviewed": true,
+  "unityCaptureReviewed": true,
+  "unityCapturePixels": [390, 844],
+  "previewSmallUnits": 120,
+  "previewBosses": 2,
+  "compilation": "completed",
+  "consoleErrors": 0,
+  "consoleNote": "Historical no-SRP render-request warning from the previous version remains; this capture used the built-in Camera.Render path successfully.",
+  "meanOldSaturation": 0.6959,
+  "meanNewSaturation": 0.1918,
+  "saturationMethod": "See palette-validation.json; this measures color, not recognition accuracy.",
+  "notMeasured": ["Android performance", "dynamic combat readability", "human recognition accuracy"]
+}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f93fd1d564c12e458ef971c5dca74db, type: 3}
+  m_Name: U03
+  m_EditorClassIdentifier: 
+  id: U03
+  displayName: "\u7834\u7532\u624B"
+  prefabKey: Legion/Units/U03_ArmorBreaker
+  spriteKey: Art/FieldScifi02/U03_ArmorBreaker
+  description: "\u4F18\u5148\u91CD\u7532\uFF1B\u5F39\u9053\u547D\u4E2D\u5355\u4F53\uFF0C\u4E0D\u7A7F\u900F"
+  kind: 2
+  damageType: 2
+  heavy: 0
+  mechanical: 0
+  hp: 63.75
+  attack: 24
+  interval: 1.8
+  range: 6
+  speed: 2.5
+  armor: 5
+  healing: 0
+  population: 1
+  aoeLimit: 1

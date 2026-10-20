@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C12
+  m_EditorClassIdentifier: 
+  id: C12
+  displayName: "\u7206\u7834\u534A\u5F84"
+  requiredUnit: U04
+  description: "\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002"
+  category: 1
+  rare: 1
+  weight: 6
+  maxStacks: 2
+  requiredCount: 1
+  effects:
+  - effectId: C12
+    targetTag: U04
+    multiplierGroup: radius_add
+    undoRule: run_end
+    visibleText: "\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002"
+    operation: 0
+    value: 0.25
+    duration: 0
+    maxStacks: 2

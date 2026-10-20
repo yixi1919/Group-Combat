@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E05
+  m_EditorClassIdentifier: 
+  id: E05
+  displayName: "\u62A4\u76FE\u8702"
+  prefabKey: Legion/Units/E05_ShieldDrone
+  spriteKey: Art/FieldScifi02/E05_ShieldDrone
+  description: "\u5730\u9762\u60AC\u6D6E\u5355\u4F4D\uFF1B\u7ED9\u534A\u5F843\u7C73\u654C\u4EBA20%\u51CF\u4F24\uFF0C\u4E0D\u53E0\u52A0\uFF1B\u5148\u51FB\u6740\u53EF\u7834\u9635"
+  kind: 10
+  damageType: 1
+  heavy: 1
+  mechanical: 1
+  hp: 95
+  attack: 5
+  interval: 1.6
+  range: 0.8
+  speed: 3.75
+  armor: 15
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 4
+  experience: 3

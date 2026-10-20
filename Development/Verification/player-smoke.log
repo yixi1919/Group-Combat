@@ -1,0 +1,45 @@
+Mono path[0] = 'D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Builds/Windows/LegionSurvivors_Data/Managed'
+Mono config path = 'D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Builds/Windows/MonoBleedingEdge/etc'
+Found 1 interfaces on host : 0) 192.168.0.101
+Player connection [15176]  Target information:
+
+Player connection [15176]  * "[IP] 192.168.0.101 [Port] 55000 [Flags] 2 [Guid] 470990182 [EditorId] 2383538989 [Version] 1048832 [Id] WindowsPlayer(2,yixiPC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] 军团幸存者" 
+
+Player connection [15176] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Loading player data from D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Builds/Windows/LegionSurvivors_Data/data.unity3d
+Initialize engine version: 2022.3.51f1c1 (e9648b0586b8)
+[Subsystems] Discovering subsystems at path D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Builds/Windows/LegionSurvivors_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; threaded=0; jobified=0
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.167 seconds
+- Finished resetting the current domain, in  0.001 seconds
+ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.342100 ms
+ERROR: Shader TextMeshPro/Mobile/Distance Field shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'TextMeshPro/Distance Field' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+ERROR: Shader TextMeshPro/Distance Field shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'TextMeshPro/Distance Field' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 0.234800 ms
+Unloading 14 unused Assets / (0 B). Loaded Objects now: 1566.
+Memory consumption went from 38.5 MB to 38.5 MB.
+Total: 0.939000 ms (FindLiveObjects: 0.064500 ms CreateObjectMapping: 0.019900 ms MarkObjects: 0.836500 ms  DeleteObjects: 0.017800 ms)
+
+ERROR: Shader TextMeshPro/Sprite shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader GUI/Text Shader shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)

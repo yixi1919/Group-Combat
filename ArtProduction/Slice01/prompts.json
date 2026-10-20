@@ -1,0 +1,75 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "U01_ShieldGuard",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A human frontline shield guard, squat armored infantry, navy steel armor with cyan team tabs, large broad rectangular riot shield held in front on left and short baton on right. Shield is dominant silhouette, enclosed helmet, two feet visible, strong heavy armor shoulders.",
+      "transparent_background": true
+    },
+    {
+      "name": "U02_Rifleman",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A human rifle infantry, compact navy armor with cyan shoulder tabs, slim readable silhouette, a clearly visible conventional long rifle held diagonally forward in two hands, closed helmet, backpack and two feet, lighter armor than shield guard.",
+      "transparent_background": true
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A human anti-armor specialist, navy light armor cyan team tabs, long oversized heavy anti-material rifle with large rectangular muzzle and amber battery, weapon longer and thicker than normal rifle, single soldier helmet and two feet.",
+      "transparent_background": true
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A friendly heavy grenade-launching robot, broad squat navy armored biped, cyan team lights, oversized short thick drum grenade cannon, mechanical legs and heavy rounded shoulders, no human face, clear robotic silhouette.",
+      "transparent_background": true
+    },
+    {
+      "name": "U05_Medic",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A human combat medic, compact white and navy lightweight armor cyan team tabs, large white backpack marked with a simple teal plus shape, holding a small medical emitter with teal bulb, helmet and two feet, no gun, clear white silhouette.",
+      "transparent_background": true
+    },
+    {
+      "name": "U06_Engineer",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A friendly small repair robot engineer, navy yellow utility armor cyan team light, mechanical articulated legs, large oversized wrench held forward and square toolkit backpack, angular robot head, no human face, recognizable repair silhouette.",
+      "transparent_background": true
+    },
+    {
+      "name": "E01_Crawler",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An alien crawling insect enemy, low wide six-legged rust-red beetle, charcoal dark shell and orange mandibles, biological joints, unarmored abdomen, sharp silhouette. Red-orange accents, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "E02_IronShell",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An enemy heavy mechanical walking iron-shell beetle robot, squat broad segmented dark gunmetal armor, four thick piston legs, big angular metal shell with rusty red plates and orange slit sensor, visibly manufactured armored mechanical enemy, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "E03_Stinger",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An alien ranged needle insect, lean purple chitin body, four angular legs, prominent long forward needle snout and raised thorn sac on back, warm orange eye accents, biological organic, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An alien suicide toxic beetle, small round swollen lime-green translucent poison abdomen, charcoal shell head, four short red-brown legs, bright amber warning nodules, organic biological, strong round silhouette, no explosion or effects surrounding.",
+      "transparent_background": true
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An enemy mechanical shield bee drone, hovering low ground unit, dark gunmetal hexagonal body and two short rigid wing-like metal panels, red-orange sensor, violet energy core, mechanically manufactured, no translucent full-body bubble, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "B01_CorrosiveHive",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. A massive alien corrosive brood hive boss, broad heavy organic rust purple carapace, six short powerful insect legs, asymmetric lime acid sacs, large armored crown plates, forward mandibles, distinct giant nest-beetle silhouette, no little minions, no scenery, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "B02_IronWarlord",
+      "prompt": "Use case: stylized-concept. Asset type: production-ready single 2D game sprite for Unity mobile portrait top-down squad survivor game. Original cohesive chunky hand-painted cartoon sci-fi, thick dark contour, simple broad color blocks, restrained highlights, readable at 64px. Camera fixed overhead three-quarter 65 degrees downward, orthographic, facing screen bottom, entire subject centered, occupies 75 percent canvas, generous transparent padding, no ground, no baked shadow, no cast shadow, no text, no lettering, no watermark, no UI, no frame, one subject only, no duplicated views. Real transparent RGBA background. An enemy giant iron warlord boss, massive squat biped mechanical siege robot, dark gunmetal armored body with rusty red broad shoulder plates, orange visor, heavy cannon arm and powerful rectangular armored legs, no human face, distinct broad silhouette, no scenery, no cyan.",
+      "transparent_background": true
+    },
+    {
+      "name": "ENV_Outskirts",
+      "prompt": "Use case: stylized-concept. Production 2D Unity mobile top-down game ground texture, first chapter abandoned sci-fi outskirts. A flat orthographic directly overhead square patch of dusty desaturated blue-gray compact earth with very sparse tiny worn cracked concrete fragments and subtle fine sand, broadly uniform value, low contrast quiet empty playable surface. Chunky hand-painted cartoon sci-fi illustration matching navy armored soldiers. Completely flat, no perspective, no horizon, no objects, no walls, no obstacles, no characters, no grass clumps, no shadows, no light pools, no vignette, no text, no symbols, no grid. Seamless tileable opposite edges matching perfectly. Opaque background. Gameplay colored danger telegraphs need strong visibility over this muted background.",
+      "transparent_background": false
+    }
+  ]
+}

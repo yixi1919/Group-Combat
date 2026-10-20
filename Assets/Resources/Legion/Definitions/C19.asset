@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C19
+  m_EditorClassIdentifier: 
+  id: C19
+  displayName: "\u5174\u594B\u5242"
+  requiredUnit: 
+  description: "\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2"
+  category: 2
+  rare: 0
+  weight: 9
+  maxStacks: 99
+  requiredCount: 0
+  effects:
+  - effectId: C19
+    targetTag: biological_allies
+    multiplierGroup: attack_speed_add
+    undoRule: expire_or_consume
+    visibleText: "\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2"
+    operation: 4
+    value: 0.4
+    duration: 6
+    maxStacks: 99
+  - effectId: C19_secondary
+    targetTag: biological_allies
+    multiplierGroup: current_hp_nonlethal
+    undoRule: expire_or_consume
+    visibleText: "\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2"
+    operation: 4
+    value: -0.1
+    duration: 6
+    maxStacks: 99

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C14
+  m_EditorClassIdentifier: 
+  id: C14
+  displayName: "\u7EF4\u4FEE\u534F\u8BAE"
+  requiredUnit: U06
+  description: "\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002"
+  category: 1
+  rare: 0
+  weight: 8
+  maxStacks: 3
+  requiredCount: 1
+  effects:
+  - effectId: C14
+    targetTag: U06
+    multiplierGroup: run_additive
+    undoRule: run_end
+    visibleText: "\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002"
+    operation: 0
+    value: 0.2
+    duration: 0
+    maxStacks: 3

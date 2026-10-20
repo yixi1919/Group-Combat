@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "balanceVersion": "0.1",
+  "generator": "built-in image_gen",
+  "sourceDocuments": [
+    "../军团幸存者_详细游戏策划案.docx",
+    "../军团幸存者_数值平衡与配置表.xlsx"
+  ],
+  "assets": [
+    {
+      "id": "B01",
+      "name": "腐蚀母巢",
+      "file": "Assets/Resources/Art/Slice01/B01_CorrosiveHive.png",
+      "key": "Art/Slice01/B01_CorrosiveHive",
+      "prefabKey": "Art/Slice01/Prefabs/B01_CorrosiveHive",
+      "width": 1214,
+      "height": 1295,
+      "transparentFraction": 0.4387,
+      "visibleBounds": [
+        34,
+        15,
+        1188,
+        1264
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "B02",
+      "name": "钢铁督军",
+      "file": "Assets/Resources/Art/Slice01/B02_IronWarlord_v2.png",
+      "key": "Art/Slice01/B02_IronWarlord_v2",
+      "prefabKey": "Art/Slice01/Prefabs/B02_IronWarlord_v2",
+      "width": 1241,
+      "height": 1268,
+      "transparentFraction": 0.5281,
+      "visibleBounds": [
+        61,
+        134,
+        1148,
+        1213
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "E01",
+      "name": "爬行虫",
+      "file": "Assets/Resources/Art/Slice01/E01_Crawler.png",
+      "key": "Art/Slice01/E01_Crawler",
+      "prefabKey": "Art/Slice01/Prefabs/E01_Crawler",
+      "width": 1224,
+      "height": 1285,
+      "transparentFraction": 0.5564,
+      "visibleBounds": [
+        24,
+        25,
+        1203,
+        1247
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "E02",
+      "name": "铁壳兵",
+      "file": "Assets/Resources/Art/Slice01/E02_IronShell.png",
+      "key": "Art/Slice01/E02_IronShell",
+      "prefabKey": "Art/Slice01/Prefabs/E02_IronShell",
+      "width": 1230,
+      "height": 1278,
+      "transparentFraction": 0.4696,
+      "visibleBounds": [
+        21,
+        34,
+        1209,
+        1195
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "E03",
+      "name": "针刺虫",
+      "file": "Assets/Resources/Art/Slice01/E03_Stinger.png",
+      "key": "Art/Slice01/E03_Stinger",
+      "prefabKey": "Art/Slice01/Prefabs/E03_Stinger",
+      "width": 1199,
+      "height": 1312,
+      "transparentFraction": 0.7403,
+      "visibleBounds": [
+        149,
+        20,
+        1107,
+        1292
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "E04",
+      "name": "毒爆虫",
+      "file": "Assets/Resources/Art/Slice01/E04_ToxicBomber.png",
+      "key": "Art/Slice01/E04_ToxicBomber",
+      "prefabKey": "Art/Slice01/Prefabs/E04_ToxicBomber",
+      "width": 1223,
+      "height": 1286,
+      "transparentFraction": 0.5947,
+      "visibleBounds": [
+        179,
+        73,
+        1044,
+        1189
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "E05",
+      "name": "护盾蜂",
+      "file": "Assets/Resources/Art/Slice01/E05_ShieldDrone.png",
+      "key": "Art/Slice01/E05_ShieldDrone",
+      "prefabKey": "Art/Slice01/Prefabs/E05_ShieldDrone",
+      "width": 1230,
+      "height": 1278,
+      "transparentFraction": 0.6499,
+      "visibleBounds": [
+        24,
+        114,
+        1206,
+        1117
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "ENV",
+      "name": "荒原地面",
+      "file": "Assets/Resources/Art/Slice01/ENV_Outskirts.png",
+      "key": "Art/Slice01/ENV_Outskirts",
+      "prefabKey": "Art/Slice01/Prefabs/ENV_Outskirts",
+      "width": 1254,
+      "height": 1254,
+      "transparentFraction": 0,
+      "visibleBounds": [
+        0,
+        0,
+        1253,
+        1253
+      ],
+      "edgeOpaquePixels": 5012,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U01",
+      "name": "盾卫",
+      "file": "Assets/Resources/Art/Slice01/U01_ShieldGuard.png",
+      "key": "Art/Slice01/U01_ShieldGuard",
+      "prefabKey": "Art/Slice01/Prefabs/U01_ShieldGuard",
+      "width": 1145,
+      "height": 1374,
+      "transparentFraction": 0.4075,
+      "visibleBounds": [
+        28,
+        28,
+        1123,
+        1348
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U02",
+      "name": "步枪手",
+      "file": "Assets/Resources/Art/Slice01/U02_Rifleman.png",
+      "key": "Art/Slice01/U02_Rifleman",
+      "prefabKey": "Art/Slice01/Prefabs/U02_Rifleman",
+      "width": 1145,
+      "height": 1374,
+      "transparentFraction": 0.7133,
+      "visibleBounds": [
+        245,
+        58,
+        885,
+        1288
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U03",
+      "name": "破甲手",
+      "file": "Assets/Resources/Art/Slice01/U03_ArmorBreaker.png",
+      "key": "Art/Slice01/U03_ArmorBreaker",
+      "prefabKey": "Art/Slice01/Prefabs/U03_ArmorBreaker",
+      "width": 1145,
+      "height": 1374,
+      "transparentFraction": 0.6259,
+      "visibleBounds": [
+        26,
+        55,
+        1131,
+        1284
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U04",
+      "name": "榴弹机兵",
+      "file": "Assets/Resources/Art/Slice01/U04_GrenadeMech.png",
+      "key": "Art/Slice01/U04_GrenadeMech",
+      "prefabKey": "Art/Slice01/Prefabs/U04_GrenadeMech",
+      "width": 1211,
+      "height": 1299,
+      "transparentFraction": 0.4081,
+      "visibleBounds": [
+        36,
+        24,
+        1184,
+        1278
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U05",
+      "name": "医疗兵",
+      "file": "Assets/Resources/Art/Slice01/U05_Medic.png",
+      "key": "Art/Slice01/U05_Medic",
+      "prefabKey": "Art/Slice01/Prefabs/U05_Medic",
+      "width": 1179,
+      "height": 1334,
+      "transparentFraction": 0.6135,
+      "visibleBounds": [
+        130,
+        42,
+        1046,
+        1274
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    },
+    {
+      "id": "U06",
+      "name": "工程兵",
+      "file": "Assets/Resources/Art/Slice01/U06_Engineer.png",
+      "key": "Art/Slice01/U06_Engineer",
+      "prefabKey": "Art/Slice01/Prefabs/U06_Engineer",
+      "width": 1216,
+      "height": 1293,
+      "transparentFraction": 0.6068,
+      "visibleBounds": [
+        112,
+        73,
+        1183,
+        1225
+      ],
+      "edgeOpaquePixels": 0,
+      "animation": "single static frame"
+    }
+  ]
+}

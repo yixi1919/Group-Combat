@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e687154f861f1f4dbb12b775e77dd1e, type: 3}
+  m_Name: stages
+  m_EditorClassIdentifier: 
+  headers:
+  - id
+  - name
+  - index
+  - multiplier
+  - coins
+  - fragments
+  - mechanic
+  - enemyHealthScale
+  - enemyDamageScale
+  - bossHealthScale
+  - budgetScale
+  - enemyDamageTakenMultiplier
+  rows:
+  - cells:
+    - S0101
+    - "\u8FB9\u5883\u5E9F\u589F 1"
+    - 0
+    - 1
+    - 100
+    - 3
+    - "\u5F00\u653E\u6218\u573A"
+    - 0.18
+    - 0.08
+    - 0.12
+    - 1
+    - 1.5
+  - cells:
+    - S0102
+    - "\u8FB9\u5883\u5E9F\u589F 2"
+    - 1
+    - 1.045
+    - 103
+    - 3
+    - "\u5BBD\u9614\u901A\u9053"
+    - 0.12
+    - 0.08
+    - 0.08
+    - 1
+    - 1.2
+  - cells:
+    - S0103
+    - "\u8FB9\u5883\u5E9F\u589F 3"
+    - 2
+    - 1.09
+    - 105
+    - 3
+    - "\u9488\u523A\u866B\u589E\u63F4"
+    - 0.65
+    - 0.45
+    - 0.45
+    - 0.75
+    - 1
+  - cells:
+    - S0104
+    - "\u8FB9\u5883\u5E9F\u589F 4"
+    - 3
+    - 1.135
+    - 108
+    - 3
+    - "\u6BD2\u7206\u866B\u589E\u63F4"
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - cells:
+    - S0105
+    - "\u8FB9\u5883\u5E9F\u589F 5"
+    - 4
+    - 1.18
+    - 110
+    - 3
+    - "\u62A4\u76FE\u8702\u96C6\u7FA4"
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - cells:
+    - S0106
+    - "\u8FB9\u5883\u5E9F\u589F 6"
+    - 5
+    - 1.225
+    - 113
+    - 3
+    - "\u53CC\u5411\u5305\u56F4"
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - cells:
+    - S0107
+    - "\u8FB9\u5883\u5E9F\u589F 7"
+    - 6
+    - 1.27
+    - 115
+    - 3
+    - "\u6218\u5730\u8865\u7ED9"
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - cells:
+    - S0108
+    - "\u8FB9\u5883\u5E9F\u589F 8"
+    - 7
+    - 1.315
+    - 118
+    - 3
+    - "\u8FB9\u5883\u51B3\u6218"
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1

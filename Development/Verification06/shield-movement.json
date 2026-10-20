@@ -1,0 +1,8 @@
+{
+  "normalSpeed": 2.4,
+  "chaseSpeed": 1.2,
+  "chaseRadius": 0.75,
+  "editModeUniqueTestsPassed": 70,
+  "expansionRerunPassed": 21,
+  "balanceHash": "9137fb42680e85ee1cc53c40b1809ceee44b7851642a6be38cb3d50ff85280c6"
+}

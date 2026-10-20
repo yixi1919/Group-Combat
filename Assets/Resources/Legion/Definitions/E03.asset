@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E03
+  m_EditorClassIdentifier: 
+  id: E03
+  displayName: "\u9488\u523A\u866B"
+  prefabKey: Legion/Units/E03_Stinger
+  spriteKey: Art/FieldScifi02/E03_Stinger
+  description: "\u8DDD\u519B\u56E24\u7C73\u505C\u5C04\uFF1B\u53D7\u8D34\u8EAB\u540E\u9000\u81F35\u7C73"
+  kind: 8
+  damageType: 2
+  heavy: 0
+  mechanical: 0
+  hp: 65
+  attack: 9
+  interval: 1.5
+  range: 4
+  speed: 2.7
+  armor: 0
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 2
+  experience: 1.5

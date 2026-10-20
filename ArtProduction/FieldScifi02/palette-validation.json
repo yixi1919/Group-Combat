@@ -1,0 +1,73 @@
+{
+  "method": "Mean HSV saturation of source pixels with alpha > 128 and value > 64/255; each unit has equal weight. This measures color, not recognizability.",
+  "units": [
+    {
+      "unit": "B01_CorrosiveHive",
+      "oldMeanSaturation": 0.7316,
+      "newMeanSaturation": 0.1367
+    },
+    {
+      "unit": "B02_IronWarlord",
+      "oldMeanSaturation": 0.7896,
+      "newMeanSaturation": 0.255
+    },
+    {
+      "unit": "E01_Crawler",
+      "oldMeanSaturation": 0.7867,
+      "newMeanSaturation": 0.3384
+    },
+    {
+      "unit": "E02_IronShell",
+      "oldMeanSaturation": 0.3635,
+      "newMeanSaturation": 0.1785
+    },
+    {
+      "unit": "E03_Stinger",
+      "oldMeanSaturation": 0.6962,
+      "newMeanSaturation": 0.1155
+    },
+    {
+      "unit": "E04_ToxicBomber",
+      "oldMeanSaturation": 0.7588,
+      "newMeanSaturation": 0.2041
+    },
+    {
+      "unit": "E05_ShieldDrone",
+      "oldMeanSaturation": 0.6433,
+      "newMeanSaturation": 0.2222
+    },
+    {
+      "unit": "U01_ShieldGuard",
+      "oldMeanSaturation": 0.7846,
+      "newMeanSaturation": 0.2593
+    },
+    {
+      "unit": "U02_Rifleman",
+      "oldMeanSaturation": 0.8209,
+      "newMeanSaturation": 0.21
+    },
+    {
+      "unit": "U03_ArmorBreaker",
+      "oldMeanSaturation": 0.9653,
+      "newMeanSaturation": 0.1717
+    },
+    {
+      "unit": "U04_GrenadeMech",
+      "oldMeanSaturation": 0.596,
+      "newMeanSaturation": 0.1396
+    },
+    {
+      "unit": "U05_Medic",
+      "oldMeanSaturation": 0.1857,
+      "newMeanSaturation": 0.073
+    },
+    {
+      "unit": "U06_Engineer",
+      "oldMeanSaturation": 0.9251,
+      "newMeanSaturation": 0.1898
+    }
+  ],
+  "meanOld": 0.6959,
+  "meanNew": 0.1918,
+  "relativeReduction": 0.7244
+}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47052abc1fa19a94cb3ace79ecaed46a, type: 3}
+  m_Name: B02
+  m_EditorClassIdentifier: 
+  id: B02
+  displayName: "\u94A2\u94C1\u7763\u519B"
+  prefabKey: Legion/Units/B02_IronWarlord
+  spriteKey: Art/FieldScifi02/B02_IronWarlord
+  description: "\u51B2\u950B\uFF1A1.5\u79D2\u77E9\u5F62\u7BAD\u5934\u9884\u8B66\uFF0C22\u7A7F\u7532\u4F24\u5BB3\uFF1B10\u79D2CD\uFF1B\u70AE\u51FB\uFF1A3\u4E2A\u534A\u5F841.6\u7C73\u7EA2\u5708\uFF0C1.4\u79D2\u540E18\u7206\u7834\u4F24\u5BB3\uFF1B12\u79D2CD\uFF1B50%\u8840\u540E\u6BCF18\u79D2\u53EC\u5524\u94C1\u58F32\u53EA\uFF1B\u4E0D\u4EA7\u7ECF\u9A8C"
+  kind: 12
+  damageType: 1
+  heavy: 1
+  mechanical: 1
+  hp: 5200
+  attack: 25
+  interval: 1
+  range: 1.2
+  speed: 1.3
+  armor: 35
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  threat: 0
+  experience: 50
+  spawnTime: 540
+  entranceWarning: 2
+  acidRange: 6
+  acidAngle: 60
+  chargeLength: 8
+  chargeWidth: 1.8

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d463a8125c747724a894fa6774812daf, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: 
+  chapters:
+  - chapterId: chapter-1
+    displayNameKey: "\u8352\u539F\u9632\u7EBF"
+    sceneName: GamePlay
+    levels:
+    - levelId: S0101
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 1"
+      unlockedByDefault: 1
+    - levelId: S0102
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 2"
+      unlockedByDefault: 0
+    - levelId: S0103
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 3"
+      unlockedByDefault: 0
+    - levelId: S0104
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 4"
+      unlockedByDefault: 0
+    - levelId: S0105
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 5"
+      unlockedByDefault: 0
+    - levelId: S0106
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 6"
+      unlockedByDefault: 0
+    - levelId: S0107
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 7"
+      unlockedByDefault: 0
+    - levelId: S0108
+      displayNameKey: "\u8FB9\u5883\u5E9F\u589F 8"
+      unlockedByDefault: 0

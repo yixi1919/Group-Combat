@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f93fd1d564c12e458ef971c5dca74db, type: 3}
+  m_Name: U02
+  m_EditorClassIdentifier: 
+  id: U02
+  displayName: "\u6B65\u67AA\u624B"
+  prefabKey: Legion/Units/U02_Rifleman
+  spriteKey: Art/FieldScifi02/U02_Rifleman
+  description: "\u4F18\u5148\u4F4E\u8840\u76EE\u6807\uFF1B\u79FB\u52A8\u4E2D\u653B\u51FB\u524D\u6447\u53EF\u4E2D\u65AD"
+  kind: 1
+  damageType: 1
+  heavy: 0
+  mechanical: 0
+  hp: 71.25
+  attack: 9
+  interval: 0.7
+  range: 5.5
+  speed: 2.8
+  armor: 5
+  healing: 0
+  population: 1
+  aoeLimit: 1

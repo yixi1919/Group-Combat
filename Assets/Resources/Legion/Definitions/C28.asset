@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C28
+  m_EditorClassIdentifier: 
+  id: C28
+  displayName: "\u8F68\u9053\u8F70\u70B8"
+  requiredUnit: 
+  description: "\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002"
+  category: 2
+  rare: 0
+  weight: 8
+  maxStacks: 99
+  requiredCount: 0
+  effects:
+  - effectId: C28
+    targetTag: enemies
+    multiplierGroup: run_additive
+    undoRule: expire_or_consume
+    visibleText: "\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002"
+    operation: 2
+    value: 180
+    duration: 0
+    maxStacks: 99

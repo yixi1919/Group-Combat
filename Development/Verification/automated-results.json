@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-19",
+  "runs": [
+    {
+      "result": {
+        "success": true,
+        "message": "Test job status retrieved.",
+        "error": null,
+        "data": {
+          "job_id": "90429fef4e4e48e689abcd10b0141680",
+          "status": "succeeded",
+          "mode": "EditMode",
+          "started_unix_ms": 1792404397155,
+          "finished_unix_ms": 1792404403723,
+          "last_update_unix_ms": 1792404403723,
+          "progress": {
+            "completed": 31,
+            "total": 31,
+            "current_test_full_name": null,
+            "current_test_started_unix_ms": null,
+            "last_finished_test_full_name": "LegionRulesTests.RealWorldTerminalFrameResolvesDeathsBeforeOutcome",
+            "last_finished_unix_ms": 1792404403482,
+            "stuck_suspected": false,
+            "editor_is_focused": false,
+            "run_in_background": true,
+            "focus_nudge_attempts": null,
+            "focus_nudge_limit": null,
+            "focus_nudge_status": null,
+            "blocked_reason": null,
+            "failures_so_far": [],
+            "failures_capped": false
+          },
+          "error": null,
+          "result": null
+        },
+        "hint": null
+      }
+    },
+    {
+      "result": {
+        "success": true,
+        "message": "Test job status retrieved.",
+        "error": null,
+        "data": {
+          "job_id": "7555499d04744d04a73b633cbfb151c0",
+          "status": "succeeded",
+          "mode": "PlayMode",
+          "started_unix_ms": 1792404435099,
+          "finished_unix_ms": 1792404439982,
+          "last_update_unix_ms": 1792404439982,
+          "progress": {
+            "completed": 3,
+            "total": 3,
+            "current_test_full_name": null,
+            "current_test_started_unix_ms": null,
+            "last_finished_test_full_name": "LegionIntegrationTests.VictoryOpensResultOnceAndSceneExitUnpauses",
+            "last_finished_unix_ms": 1792404439910,
+            "stuck_suspected": false,
+            "editor_is_focused": false,
+            "run_in_background": true,
+            "focus_nudge_attempts": null,
+            "focus_nudge_limit": null,
+            "focus_nudge_status": null,
+            "blocked_reason": null,
+            "failures_so_far": [],
+            "failures_capped": false
+          },
+          "error": null,
+          "result": null
+        },
+        "hint": null
+      }
+    },
+    {
+      "success": false,
+      "code": "No job found with ID: build-1c83559867",
+      "error": "No job found with ID: build-1c83559867"
+    }
+  ]
+}

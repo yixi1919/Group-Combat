@@ -1,0 +1,13 @@
+{
+  "keys": {
+    "F1": "GrantDeveloperResources",
+    "F2": "ClearDeveloperResources",
+    "F3": "ResetDeveloperProgress",
+    "N": "CompleteLatestDeveloperStage"
+  },
+  "tests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "playerSaveModified": false
+}

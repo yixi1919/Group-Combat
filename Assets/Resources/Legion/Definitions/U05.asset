@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f93fd1d564c12e458ef971c5dca74db, type: 3}
+  m_Name: U05
+  m_EditorClassIdentifier: 
+  id: U05
+  displayName: "\u533B\u7597\u5175"
+  prefabKey: Legion/Units/U05_Medic
+  spriteKey: Art/FieldScifi02/U05_Medic
+  description: "\u4F18\u5148\u751F\u7269\u7F3A\u8840\u6BD4\u4F8B\uFF1B18HP\u6BCF\u79D2\u5355\u4F53\u6CBB\u7597"
+  kind: 4
+  damageType: 0
+  heavy: 0
+  mechanical: 0
+  hp: 60
+  attack: 0
+  interval: 1
+  range: 4.5
+  speed: 2.9
+  armor: 0
+  healing: 13.5
+  population: 1
+  aoeLimit: 1

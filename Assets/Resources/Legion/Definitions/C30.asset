@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C30
+  m_EditorClassIdentifier: 
+  id: C30
+  displayName: "\u6218\u672F\u9A7B\u624E"
+  requiredUnit: 
+  description: "\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002"
+  category: 2
+  rare: 1
+  weight: 12
+  maxStacks: 99
+  requiredCount: 0
+  effects:
+  - effectId: C30
+    targetTag: all_allies
+    multiplierGroup: run_additive
+    undoRule: expire_or_consume
+    visibleText: "\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002"
+    operation: 4
+    value: 0.7
+    duration: 10
+    maxStacks: 99

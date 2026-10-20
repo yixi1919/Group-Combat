@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc909f3a53b405842819e201316551d2, type: 3}
+  m_Name: W17
+  m_EditorClassIdentifier: 
+  id: W17
+  start: 480
+  end: 510
+  budget: 157.44
+  ratios:
+  - 0.4
+  - 0.2
+  - 0.15
+  - 0.15
+  - 0.1

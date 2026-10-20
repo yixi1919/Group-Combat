@@ -1,0 +1,7 @@
+{
+  "finalAsset": "Assets/Resources/Art/Slice01/B02_IronWarlord_v2.png",
+  "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-c85815d9-8ab7-437a-9486-3c816c38532e.png",
+  "prompt": "Edit target: attached local B02 Iron Warlord sprite. Change only framing and transparent padding: show the EXACT same whole robot, same overhead three-quarter angle, same colors, same pose, same style, same armor and weapons. Zoom out subject to occupy only 75 percent of canvas height and width. Extend any currently clipped exhaust tips or arm edges naturally, all extremities entirely visible. Leave at least 10 percent genuinely transparent empty padding on EVERY side, especially TOP and RIGHT. No ground, no shadow, no new elements, no text. Preserve real RGBA transparency.",
+  "reason": "Original touched the top and right canvas edges; v2 adds transparent padding.",
+  "originalDraft": "ArtProduction/Slice01/SourceDrafts/B02_IronWarlord.png"
+}

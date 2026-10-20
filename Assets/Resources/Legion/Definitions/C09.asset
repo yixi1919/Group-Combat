@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C09
+  m_EditorClassIdentifier: 
+  id: C09
+  displayName: "\u76FE\u9635"
+  requiredUnit: U01
+  description: "\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002"
+  category: 1
+  rare: 1
+  weight: 6
+  maxStacks: 3
+  requiredCount: 1
+  effects:
+  - effectId: C09
+    targetTag: U01
+    multiplierGroup: armor_add
+    undoRule: run_end
+    visibleText: "\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002"
+    operation: 0
+    value: 10
+    duration: 0
+    maxStacks: 3
+  - effectId: C09_secondary
+    targetTag: U01
+    multiplierGroup: speed_add
+    undoRule: run_end
+    visibleText: "\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002"
+    operation: 0
+    value: -0.03
+    duration: 0
+    maxStacks: 3

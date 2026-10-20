@@ -1,0 +1,54 @@
+[
+  {
+    "name": "U01_ShieldGuard",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-6b3bbf59-bc89-4b5a-8681-346e290556fe.png"
+  },
+  {
+    "name": "U02_Rifleman",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-798c2238-d0b9-4897-b785-314e283c0a5e.png"
+  },
+  {
+    "name": "U03_ArmorBreaker",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-43a693b1-13a8-4d7d-8ae0-8848a861311f.png"
+  },
+  {
+    "name": "U04_GrenadeMech",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-ffd89964-1a0a-4ccf-adf6-419f0e4666d3.png"
+  },
+  {
+    "name": "U05_Medic",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-28da11e0-beb0-4708-b372-c7b2fb4a2131.png"
+  },
+  {
+    "name": "U06_Engineer",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-2decbfe9-a807-4962-a5c4-1ea1a5412c2c.png"
+  },
+  {
+    "name": "E01_Crawler",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-de4b0241-e560-459f-9142-d10050fe47b7.png"
+  },
+  {
+    "name": "E02_IronShell",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-94b168d4-5b03-4626-b438-094da434875b.png"
+  },
+  {
+    "name": "E03_Stinger",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-509593a8-fb0a-42a0-909d-c530f9829c3d.png"
+  },
+  {
+    "name": "E04_ToxicBomber",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-b4412c36-8f23-48c2-ae5f-09cdc85d2af2.png"
+  },
+  {
+    "name": "E05_ShieldDrone",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-5d973262-87c6-46d8-8703-26184619fd0d.png"
+  },
+  {
+    "name": "B02_IronWarlord",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-50293d48-ff2c-4a77-af7b-455d8cce35eb.png"
+  },
+  {
+    "name": "B01_CorrosiveHive",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-04de654d-6460-4c31-891d-35414bb382d8.png"
+  }
+]
