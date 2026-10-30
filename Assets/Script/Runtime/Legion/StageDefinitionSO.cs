@@ -8,5 +8,6 @@ namespace Legion
         public float multiplier;
         public float enemyHealthScale=1,enemyDamageScale=1,bossHealthScale=1,budgetScale=1;
         public float enemyDamageTakenMultiplier=1;
+        [Min(.01f)] public float enemyStrength=1;
     }
 }

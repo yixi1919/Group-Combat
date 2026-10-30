@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: C21
   m_EditorClassIdentifier: 
   id: C21
-  displayName: "\u7EF4\u4FEE\u5305"
+  displayName: "\u7D27\u6025\u7EF4\u4FEE"
   requiredUnit: 
-  description: "\u8303\u56F43\u7C73\u673A\u68B0\u56DE\u590D\u6700\u5927HP\u768430%"
+  description: "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u673A\u68B0\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
   category: 2
   rare: 0
   weight: 9
@@ -26,8 +26,8 @@ MonoBehaviour:
     targetTag: mechanical_allies
     multiplierGroup: run_additive
     undoRule: expire_or_consume
-    visibleText: "\u8303\u56F43\u7C73\u673A\u68B0\u56DE\u590D\u6700\u5927HP\u768430%"
+    visibleText: "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u673A\u68B0\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
     operation: 2
-    value: 0.3
+    value: 0.15
     duration: 0
     maxStacks: 99

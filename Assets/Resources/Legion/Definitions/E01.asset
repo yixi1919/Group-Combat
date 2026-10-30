@@ -30,5 +30,6 @@ MonoBehaviour:
   healing: 0
   population: 0
   aoeLimit: 1
+  visualScale: 1
   threat: 1
   experience: 1

@@ -7,7 +7,7 @@ namespace Legion
         public const float ProtectionSeconds=.2f;
         private float readyAt;private bool awaitingRelease=true,started;private CanvasGroup group;
         public bool Ready=>started&&!awaitingRelease&&Time.unscaledTime>=readyAt;
-        private void Awake(){group=gameObject.AddComponent<CanvasGroup>();group.interactable=false;group.blocksRaycasts=true;}
+        private void Awake(){group=UiSceneComponent.Get<CanvasGroup>(gameObject);group.interactable=false;group.blocksRaycasts=true;}
         private void Update()
         {
             if(!started){started=true;readyAt=Time.unscaledTime+ProtectionSeconds;}

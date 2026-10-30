@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const file='Development/Balance/军团数值平衡表.xlsx';
+const w=await SpreadsheetFile.importXlsx(await FileBlob.load(file));
+const card=w.worksheets.getItem('卡牌'),effect=w.worksheets.getItem('卡牌效果');
+const cardRows=card.getRange('A1:I60').values;const effectRows=effect.getRange('A1:J100').values;
+let r=cardRows.findLastIndex(row=>row.some(x=>x!==null&&x!==''))+2;
+let e=effectRows.findLastIndex(row=>row.some(x=>x!==null&&x!==''))+2;
+card.getRange(`A${r}:I${r}`).values=[['C41','铁拳','Command',false,65,99,'',0,'全军对重甲敌人的攻击伤害额外提高20%，持续12秒。']];
+effect.getRange(`A${e}:J${e}`).values=[['C41','C41_HeavyDamage','Ally','Status',.2,12,1,'HeavyAttack','Expire','对重甲攻击伤害+20%，持续12秒']];
+for(const [sheet,range] of [[card,`A${r}:I${r}`],[effect,`A${e}:J${e}`]])sheet.getRange(range).format={fill:'#F0F4F8',font:{name:'Arial',size:11,color:'#25364A'},rowHeight:42,wrapText:true};
+const meta=w.worksheets.getItem('元数据');const rows=meta.getRange('A1:B12').values;const version=rows.findIndex(row=>row[0]==='balanceVersion');meta.getRange(`B${version+1}`).values=[['0.7.0']];
+w.recalculate();
+console.log((await w.inspect({kind:'table',range:`卡牌!A${r}:I${r}`,include:'values',tableMaxRows:2,tableMaxCols:9})).ndjson);
+const image=await w.render({sheetName:'卡牌',range:`A${r-1}:I${r}`,scale:1.5});await fs.writeFile('ArtProduction/Combat16/card-workbook-preview.png',new Uint8Array(await image.arrayBuffer()));
+await (await SpreadsheetFile.exportXlsx(w)).save(file);
+console.log(JSON.stringify({cardRow:r,effectRow:e}));

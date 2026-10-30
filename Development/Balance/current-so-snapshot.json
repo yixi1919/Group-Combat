@@ -1,0 +1,1704 @@
+{
+    "schemaVersion": 1,
+    "balanceVersion": "0.4.0",
+    "sourceHash": "f93a87c7b8ef20b5b78cc739c396f2071cb09e52f883ced0b6ed35719c6db864",
+    "units": [
+        {
+            "id": "U01",
+            "name": "盾卫",
+            "prefabKey": "Legion/Units/U01_ShieldGuard",
+            "spriteKey": "Art/FieldScifi02/U01_ShieldGuard",
+            "description": "优先拦截最近敌人；受击不追出军团半径",
+            "kind": 0,
+            "damageType": 1,
+            "population": 1,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": true,
+            "mechanical": false,
+            "hp": 165.0,
+            "attack": 7.5,
+            "interval": 1.100000023841858,
+            "range": 0.8999999761581421,
+            "speed": 3.299999952316284,
+            "armor": 35.0,
+            "healing": 0.0,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "U02",
+            "name": "步枪手",
+            "prefabKey": "Legion/Units/U02_Rifleman",
+            "spriteKey": "Art/FieldScifi02/U02_Rifleman",
+            "description": "优先低血目标；移动中攻击前摇可中断",
+            "kind": 1,
+            "damageType": 1,
+            "population": 1,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 71.25,
+            "attack": 9.0,
+            "interval": 0.699999988079071,
+            "range": 5.5,
+            "speed": 2.5999999046325685,
+            "armor": 5.0,
+            "healing": 0.0,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "U03",
+            "name": "破甲手",
+            "prefabKey": "Legion/Units/U03_ArmorBreaker",
+            "spriteKey": "Art/FieldScifi02/U03_ArmorBreaker",
+            "description": "优先重甲；弹道命中单体，不穿透",
+            "kind": 2,
+            "damageType": 2,
+            "population": 1,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 63.75,
+            "attack": 24.0,
+            "interval": 1.7999999523162842,
+            "range": 6.0,
+            "speed": 2.5,
+            "armor": 5.0,
+            "healing": 0.0,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "U04",
+            "name": "榴弹机兵",
+            "prefabKey": "Legion/Units/U04_GrenadeMech",
+            "spriteKey": "Art/FieldScifi02/U04_GrenadeMech",
+            "description": "优先密集点；半径1.6米，伤害不衰减",
+            "kind": 3,
+            "damageType": 3,
+            "population": 1,
+            "aoeLimit": 5,
+            "threat": 0,
+            "heavy": true,
+            "mechanical": true,
+            "hp": 112.5,
+            "attack": 16.5,
+            "interval": 2.200000047683716,
+            "range": 5.0,
+            "speed": 2.25,
+            "armor": 20.0,
+            "healing": 0.0,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "U05",
+            "name": "医疗兵",
+            "prefabKey": "Legion/Units/U05_Medic",
+            "spriteKey": "Art/FieldScifi02/U05_Medic",
+            "description": "优先生物缺血比例；18HP每秒单体治疗",
+            "kind": 4,
+            "damageType": 0,
+            "population": 1,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 60.0,
+            "attack": 0.0,
+            "interval": 1.0,
+            "range": 4.5,
+            "speed": 2.700000047683716,
+            "armor": 0.0,
+            "healing": 13.5,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "U06",
+            "name": "工程兵",
+            "prefabKey": "Legion/Units/U06_Engineer",
+            "spriteKey": "Art/FieldScifi02/U06_Engineer",
+            "description": "机械缺血时维修优先；否则攻击；不同时输出维修",
+            "kind": 5,
+            "damageType": 1,
+            "population": 1,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": false,
+            "mechanical": true,
+            "hp": 78.75,
+            "attack": 6.0,
+            "interval": 1.0,
+            "range": 4.5,
+            "speed": 2.3499999046325685,
+            "armor": 10.0,
+            "healing": 10.5,
+            "xp": 0.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "E01",
+            "name": "爬行虫",
+            "prefabKey": "Legion/Units/E01_Crawler",
+            "spriteKey": "Art/FieldScifi02/E01_Crawler",
+            "description": "近战包围；接敌后攻击",
+            "kind": 6,
+            "damageType": 1,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 1,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 55.0,
+            "attack": 7.0,
+            "interval": 1.2000000476837159,
+            "range": 0.800000011920929,
+            "speed": 3.299999952316284,
+            "armor": 0.0,
+            "healing": 0.0,
+            "xp": 1.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "E02",
+            "name": "铁壳兵",
+            "prefabKey": "Legion/Units/E02_IronShell",
+            "spriteKey": "Art/FieldScifi02/E02_IronShell",
+            "description": "缓慢推线；优先最近单位",
+            "kind": 7,
+            "damageType": 1,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 3,
+            "heavy": true,
+            "mechanical": true,
+            "hp": 180.0,
+            "attack": 13.0,
+            "interval": 1.600000023841858,
+            "range": 0.800000011920929,
+            "speed": 2.25,
+            "armor": 30.0,
+            "healing": 0.0,
+            "xp": 2.5,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "E03",
+            "name": "针刺虫",
+            "prefabKey": "Legion/Units/E03_Stinger",
+            "spriteKey": "Art/FieldScifi02/E03_Stinger",
+            "description": "距军团4米停射；受贴身后退至5米",
+            "kind": 8,
+            "damageType": 2,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 2,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 65.0,
+            "attack": 9.0,
+            "interval": 1.5,
+            "range": 4.0,
+            "speed": 2.700000047683716,
+            "armor": 0.0,
+            "healing": 0.0,
+            "xp": 1.5,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "E04",
+            "name": "毒爆虫",
+            "prefabKey": "Legion/Units/E04_ToxicBomber",
+            "spriteKey": "Art/FieldScifi02/E04_ToxicBomber",
+            "description": "1.2米接敌后0.9秒预警自爆；半径1.8米；主动击杀不爆",
+            "kind": 9,
+            "damageType": 3,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 3,
+            "heavy": false,
+            "mechanical": false,
+            "hp": 45.0,
+            "attack": 38.0,
+            "interval": 1.0,
+            "range": 0.800000011920929,
+            "speed": 4.650000095367432,
+            "armor": 0.0,
+            "healing": 0.0,
+            "xp": 2.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "E05",
+            "name": "护盾蜂",
+            "prefabKey": "Legion/Units/E05_ShieldDrone",
+            "spriteKey": "Art/FieldScifi02/E05_ShieldDrone",
+            "description": "地面悬浮单位；给半径3米敌人20%减伤，不叠加；先击杀可破阵",
+            "kind": 10,
+            "damageType": 1,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 4,
+            "heavy": true,
+            "mechanical": true,
+            "hp": 95.0,
+            "attack": 5.0,
+            "interval": 1.600000023841858,
+            "range": 0.800000011920929,
+            "speed": 3.75,
+            "armor": 15.0,
+            "healing": 0.0,
+            "xp": 3.0,
+            "spawnTime": 0.0
+        },
+        {
+            "id": "B01",
+            "name": "腐蚀母巢",
+            "prefabKey": "Legion/Units/B01_CorrosiveHive",
+            "spriteKey": "Art/FieldScifi02/B01_CorrosiveHive",
+            "description": "酸液扇形：1.2秒预警后60度扇形18爆破伤害；8秒CD；召唤4只爬虫，每20秒；计入召唤上限12只，不给经验；50%血后毒池2处，延迟1.5秒；每秒4伤，持续5秒",
+            "kind": 11,
+            "damageType": 1,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": true,
+            "mechanical": false,
+            "hp": 2400.0,
+            "attack": 15.0,
+            "interval": 1.0,
+            "range": 1.2000000476837159,
+            "speed": 0.800000011920929,
+            "armor": 20.0,
+            "healing": 0.0,
+            "xp": 30.0,
+            "spawnTime": 240.0
+        },
+        {
+            "id": "B02",
+            "name": "钢铁督军",
+            "prefabKey": "Legion/Units/B02_IronWarlord",
+            "spriteKey": "Art/FieldScifi02/B02_IronWarlord",
+            "description": "冲锋：1.5秒矩形箭头预警，22穿甲伤害；10秒CD；炮击：3个半径1.6米红圈，1.4秒后18爆破伤害；12秒CD；50%血后每18秒召唤铁壳2只；不产经验",
+            "kind": 12,
+            "damageType": 1,
+            "population": 0,
+            "aoeLimit": 1,
+            "threat": 0,
+            "heavy": true,
+            "mechanical": true,
+            "hp": 5200.0,
+            "attack": 25.0,
+            "interval": 1.0,
+            "range": 1.2000000476837159,
+            "speed": 1.2999999523162842,
+            "armor": 35.0,
+            "healing": 0.0,
+            "xp": 50.0,
+            "spawnTime": 540.0
+        }
+    ],
+    "cards": [
+        {
+            "id": "C01",
+            "name": "招募盾卫",
+            "requiredUnit": "U01",
+            "description": "新增1个盾卫；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C01",
+                    "targetTag": "U01",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个盾卫；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C02",
+            "name": "招募步枪手",
+            "requiredUnit": "U02",
+            "description": "新增1个步枪手；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C02",
+                    "targetTag": "U02",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个步枪手；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C03",
+            "name": "招募破甲手",
+            "requiredUnit": "U03",
+            "description": "新增1个破甲手；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C03",
+                    "targetTag": "U03",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个破甲手；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C04",
+            "name": "招募榴弹机兵",
+            "requiredUnit": "U04",
+            "description": "新增1个榴弹机兵；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C04",
+                    "targetTag": "U04",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个榴弹机兵；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C05",
+            "name": "招募医疗兵",
+            "requiredUnit": "U05",
+            "description": "新增1个医疗兵；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C05",
+                    "targetTag": "U05",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个医疗兵；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C06",
+            "name": "招募工程兵",
+            "requiredUnit": "U06",
+            "description": "新增1个工程兵；人口+1。",
+            "category": 0,
+            "weight": 10,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C06",
+                    "targetTag": "U06",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新增1个工程兵；人口+1。",
+                    "operation": 3,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C08",
+            "name": "战地护甲",
+            "requiredUnit": "",
+            "description": "提高全军最大生命，补足新增生命差。",
+            "category": 1,
+            "weight": 10,
+            "maxStacks": 5,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C08",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "health_add",
+                    "undoRule": "run_end",
+                    "visibleText": "提高全军最大生命，补足新增生命差。",
+                    "operation": 0,
+                    "value": 0.15000000596046449,
+                    "duration": 0.0,
+                    "maxStacks": 5
+                }
+            ]
+        },
+        {
+            "id": "C09",
+            "name": "盾阵",
+            "requiredUnit": "U01",
+            "description": "提高盾卫甲值，略微降低移速。",
+            "category": 1,
+            "weight": 6,
+            "maxStacks": 3,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C09",
+                    "targetTag": "U01",
+                    "multiplierGroup": "armor_add",
+                    "undoRule": "run_end",
+                    "visibleText": "提高盾卫甲值，略微降低移速。",
+                    "operation": 0,
+                    "value": 10.0,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                },
+                {
+                    "effectId": "C09_secondary",
+                    "targetTag": "U01",
+                    "multiplierGroup": "speed_add",
+                    "undoRule": "run_end",
+                    "visibleText": "提高盾卫甲值，略微降低移速。",
+                    "operation": 0,
+                    "value": -0.029999999329447748,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                }
+            ]
+        },
+        {
+            "id": "C10",
+            "name": "步枪专精",
+            "requiredUnit": "U02",
+            "description": "提高步枪手攻速。",
+            "category": 1,
+            "weight": 8,
+            "maxStacks": 3,
+            "requiredCount": 1,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C10",
+                    "targetTag": "U02",
+                    "multiplierGroup": "attack_speed_add",
+                    "undoRule": "run_end",
+                    "visibleText": "提高步枪手攻速。",
+                    "operation": 0,
+                    "value": 0.15000000596046449,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                }
+            ]
+        },
+        {
+            "id": "C11",
+            "name": "穿甲校准",
+            "requiredUnit": "U03",
+            "description": "提高破甲手对重甲伤害。",
+            "category": 1,
+            "weight": 6,
+            "maxStacks": 3,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C11",
+                    "targetTag": "U03",
+                    "multiplierGroup": "heavy_tag_add",
+                    "undoRule": "run_end",
+                    "visibleText": "提高破甲手对重甲伤害。",
+                    "operation": 0,
+                    "value": 0.15000000596046449,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                }
+            ]
+        },
+        {
+            "id": "C12",
+            "name": "爆破半径",
+            "requiredUnit": "U04",
+            "description": "扩大榴弹爆破半径。",
+            "category": 1,
+            "weight": 6,
+            "maxStacks": 2,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C12",
+                    "targetTag": "U04",
+                    "multiplierGroup": "radius_add",
+                    "undoRule": "run_end",
+                    "visibleText": "扩大榴弹爆破半径。",
+                    "operation": 0,
+                    "value": 0.25,
+                    "duration": 0.0,
+                    "maxStacks": 2
+                }
+            ]
+        },
+        {
+            "id": "C13",
+            "name": "医疗训练",
+            "requiredUnit": "U05",
+            "description": "提高医疗兵治疗量。",
+            "category": 1,
+            "weight": 8,
+            "maxStacks": 3,
+            "requiredCount": 1,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C13",
+                    "targetTag": "U05",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "提高医疗兵治疗量。",
+                    "operation": 0,
+                    "value": 0.20000000298023225,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                }
+            ]
+        },
+        {
+            "id": "C14",
+            "name": "维修协议",
+            "requiredUnit": "U06",
+            "description": "提高工程师维修量。",
+            "category": 1,
+            "weight": 8,
+            "maxStacks": 3,
+            "requiredCount": 1,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C14",
+                    "targetTag": "U06",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "提高工程师维修量。",
+                    "operation": 0,
+                    "value": 0.20000000298023225,
+                    "duration": 0.0,
+                    "maxStacks": 3
+                }
+            ]
+        },
+        {
+            "id": "C15",
+            "name": "扩编许可",
+            "requiredUnit": "",
+            "description": "普通/稀有/传奇增加1/2/3人口；研究每10级增加1点初始人口上限。",
+            "category": 1,
+            "weight": 12,
+            "maxStacks": 48,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C15",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "普通/稀有/传奇增加1/2/3人口；研究每10级增加1点初始人口上限。",
+                    "operation": 0,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 48
+                }
+            ]
+        },
+        {
+            "id": "C16",
+            "name": "前线连携",
+            "requiredUnit": "U01",
+            "description": "盾卫至少2名时，提升附近步枪手火力。",
+            "category": 1,
+            "weight": 5,
+            "maxStacks": 1,
+            "requiredCount": 2,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C16",
+                    "targetTag": "U01",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "盾卫至少2名时，提升附近步枪手火力。",
+                    "operation": 0,
+                    "value": 0.15000000596046449,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C17",
+            "name": "后勤连携",
+            "requiredUnit": "U05",
+            "description": "同时拥有医疗兵与工程师时，提高两者治疗距离。",
+            "category": 1,
+            "weight": 5,
+            "maxStacks": 1,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C17",
+                    "targetTag": "U05",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "同时拥有医疗兵与工程师时，提高两者治疗距离。",
+                    "operation": 0,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C18",
+            "name": "紧急征召",
+            "requiredUnit": "",
+            "description": "新招募单位获得临时护盾。",
+            "category": 1,
+            "weight": 5,
+            "maxStacks": 1,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C18",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "新招募单位获得临时护盾。",
+                    "operation": 0,
+                    "value": 0.20000000298023225,
+                    "duration": 8.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C19",
+            "name": "兴奋剂",
+            "requiredUnit": "",
+            "description": "范围3米生物扣当前HP的10%且不致死；攻速+40%持续6秒",
+            "category": 2,
+            "weight": 9,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C19",
+                    "targetTag": "biological_allies",
+                    "multiplierGroup": "attack_speed_add",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米生物扣当前HP的10%且不致死；攻速+40%持续6秒",
+                    "operation": 4,
+                    "value": 0.4000000059604645,
+                    "duration": 6.0,
+                    "maxStacks": 99
+                },
+                {
+                    "effectId": "C19_secondary",
+                    "targetTag": "biological_allies",
+                    "multiplierGroup": "current_hp_nonlethal",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米生物扣当前HP的10%且不致死；攻速+40%持续6秒",
+                    "operation": 4,
+                    "value": -0.10000000149011612,
+                    "duration": 6.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C20",
+            "name": "急救",
+            "requiredUnit": "",
+            "description": "范围3米生物回复最大HP的25%",
+            "category": 2,
+            "weight": 9,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C20",
+                    "targetTag": "biological_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米生物回复最大HP的25%",
+                    "operation": 2,
+                    "value": 0.25,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C21",
+            "name": "维修包",
+            "requiredUnit": "",
+            "description": "范围3米机械回复最大HP的30%",
+            "category": 2,
+            "weight": 9,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C21",
+                    "targetTag": "mechanical_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米机械回复最大HP的30%",
+                    "operation": 2,
+                    "value": 0.30000001192092898,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C22",
+            "name": "冻结脉冲",
+            "requiredUnit": "",
+            "description": "范围3米普通敌人冻结3秒，Boss减速30%持续1秒",
+            "category": 2,
+            "weight": 6,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C22",
+                    "targetTag": "enemies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米普通敌人冻结3秒，Boss减速30%持续1秒",
+                    "operation": 4,
+                    "value": 3.0,
+                    "duration": 3.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C23",
+            "name": "破甲弹幕",
+            "requiredUnit": "",
+            "description": "范围3米敌人甲值降低20持续6秒，最低0",
+            "category": 2,
+            "weight": 6,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C23",
+                    "targetTag": "enemies",
+                    "multiplierGroup": "armor_subtract",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米敌人甲值降低20持续6秒，最低0",
+                    "operation": 4,
+                    "value": 20.0,
+                    "duration": 6.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C24",
+            "name": "烟幕",
+            "requiredUnit": "",
+            "description": "范围3米友军受到远程伤害-40%持续5秒",
+            "category": 2,
+            "weight": 8,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C24",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "ranged_reduction",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围3米友军受到远程伤害-40%持续5秒",
+                    "operation": 4,
+                    "value": 0.4000000059604645,
+                    "duration": 5.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C25",
+            "name": "集结旗",
+            "requiredUnit": "",
+            "description": "军团移速+30%持续5秒，脱离包围",
+            "category": 2,
+            "weight": 8,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C25",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "speed_add",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "军团移速+30%持续5秒，脱离包围",
+                    "operation": 4,
+                    "value": 0.30000001192092898,
+                    "duration": 5.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C26",
+            "name": "战地融合",
+            "requiredUnit": "",
+            "description": "范围内2个同兵种一阶合成二阶（1.5倍火力）；4个二阶合成三阶（2倍火力，共消耗8个初始兵）。融合后只占1人口。",
+            "category": 2,
+            "weight": 36,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C26",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "范围内2个同兵种一阶合成二阶（1.5倍火力）；4个二阶合成三阶（2倍火力，共消耗8个初始兵）。融合后只占1人口。",
+                    "operation": 2,
+                    "value": 1.5,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C27",
+            "name": "诱饵装置",
+            "requiredUnit": "",
+            "description": "目标点创建诱饵，吸引普通敌人4秒，Boss不转向",
+            "category": 2,
+            "weight": 8,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C27",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "目标点创建诱饵，吸引普通敌人4秒，Boss不转向",
+                    "operation": 4,
+                    "value": 1.0,
+                    "duration": 4.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C28",
+            "name": "轨道轰炸",
+            "requiredUnit": "",
+            "description": "半径3米造成180点爆破伤害；局外满级伤害与范围最多提高20%。",
+            "category": 2,
+            "weight": 8,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": false,
+            "effects": [
+                {
+                    "effectId": "C28",
+                    "targetTag": "enemies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "半径3米造成180点爆破伤害；局外满级伤害与范围最多提高20%。",
+                    "operation": 2,
+                    "value": 180.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "L01",
+            "name": "移动堡垒",
+            "requiredUnit": "U01",
+            "description": "盾卫受伤-25%，军团移速-8%；独立减伤乘区",
+            "category": 3,
+            "weight": 1,
+            "maxStacks": 1,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "L01",
+                    "targetTag": "U01",
+                    "multiplierGroup": "independent_reduction",
+                    "undoRule": "run_end",
+                    "visibleText": "盾卫受伤-25%，军团移速-8%；独立减伤乘区",
+                    "operation": 0,
+                    "value": 0.25,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                },
+                {
+                    "effectId": "L01_secondary",
+                    "targetTag": "U01",
+                    "multiplierGroup": "speed_add",
+                    "undoRule": "run_end",
+                    "visibleText": "盾卫受伤-25%，军团移速-8%；独立减伤乘区",
+                    "operation": 0,
+                    "value": -0.07999999821186066,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "L02",
+            "name": "弹药链",
+            "requiredUnit": "",
+            "description": "步枪与破甲攻击时20%概率额外一次50%伤害；额外攻击不递归",
+            "category": 3,
+            "weight": 1,
+            "maxStacks": 1,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "L02",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "步枪与破甲攻击时20%概率额外一次50%伤害；额外攻击不递归",
+                    "operation": 0,
+                    "value": 0.5,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                },
+                {
+                    "effectId": "L02_secondary",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "proc_chance",
+                    "undoRule": "run_end",
+                    "visibleText": "步枪与破甲攻击时20%概率额外一次50%伤害；额外攻击不递归",
+                    "operation": 0,
+                    "value": 0.20000000298023225,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "L03",
+            "name": "永续后勤",
+            "requiredUnit": "",
+            "description": "治疗与维修对低于35%HP目标效果+60%，不复活",
+            "category": 3,
+            "weight": 1,
+            "maxStacks": 1,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "L03",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "治疗与维修对低于35%HP目标效果+60%，不复活",
+                    "operation": 0,
+                    "value": 0.6000000238418579,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "L04",
+            "name": "地毯爆破",
+            "requiredUnit": "U04",
+            "description": "榴弹有效命中上限+3，半径+0.4米；友军无伤",
+            "category": 3,
+            "weight": 1,
+            "maxStacks": 1,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "L04",
+                    "targetTag": "U04",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "榴弹有效命中上限+3，半径+0.4米；友军无伤",
+                    "operation": 0,
+                    "value": 3.0,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                },
+                {
+                    "effectId": "L04_secondary",
+                    "targetTag": "U04",
+                    "multiplierGroup": "radius_add",
+                    "undoRule": "run_end",
+                    "visibleText": "榴弹有效命中上限+3，半径+0.4米；友军无伤",
+                    "operation": 0,
+                    "value": 0.4000000059604645,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C29",
+            "name": "防爆装甲",
+            "requiredUnit": "",
+            "description": "降低全军受到的爆炸伤害。",
+            "category": 1,
+            "weight": 12,
+            "maxStacks": 5,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C29",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "降低全军受到的爆炸伤害。",
+                    "operation": 0,
+                    "value": 0.20000000298023225,
+                    "duration": 0.0,
+                    "maxStacks": 5
+                }
+            ]
+        },
+        {
+            "id": "C30",
+            "name": "战术驻扎",
+            "requiredUnit": "",
+            "description": "全军驻扎10秒：减伤70%，移速降至30%。",
+            "category": 2,
+            "weight": 12,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C30",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "全军驻扎10秒：减伤70%，移速降至30%。",
+                    "operation": 4,
+                    "value": 0.699999988079071,
+                    "duration": 10.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C31",
+            "name": "殉爆核心",
+            "requiredUnit": "U01",
+            "description": "盾卫阵亡时自爆，对周围敌人造成爆破伤害。",
+            "category": 1,
+            "weight": 12,
+            "maxStacks": 5,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C31",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "run_end",
+                    "visibleText": "盾卫阵亡时自爆，对周围敌人造成爆破伤害。",
+                    "operation": 0,
+                    "value": 80.0,
+                    "duration": 0.0,
+                    "maxStacks": 5
+                }
+            ]
+        },
+        {
+            "id": "C32",
+            "name": "快速招募",
+            "requiredUnit": "",
+            "description": "立即获得队伍中数量最少的兵种1名；并列时随机，在已有兵种中选择。",
+            "category": 2,
+            "weight": 12,
+            "maxStacks": 99,
+            "requiredCount": 0,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C32",
+                    "targetTag": "all_allies",
+                    "multiplierGroup": "run_additive",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "立即获得队伍中数量最少的兵种1名；并列时随机，在已有兵种中选择。",
+                    "operation": 4,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 99
+                }
+            ]
+        },
+        {
+            "id": "C33",
+            "name": "防护力场",
+            "requiredUnit": "U01",
+            "description": "盾卫周围0.8米内的其他队友受到伤害降低10%；多个力场不叠加，每局限选1次。固定效果。",
+            "category": 1,
+            "weight": 12,
+            "maxStacks": 1,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C33",
+                    "targetTag": "nearby_allies",
+                    "multiplierGroup": "protection_field_unique",
+                    "undoRule": "run_end",
+                    "visibleText": "盾卫周围0.8米内的其他队友受到伤害降低10%；多个力场不叠加，每局限选1次。固定效果。",
+                    "operation": 0,
+                    "value": 0.10000000149011612,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C34",
+            "name": "诱饵",
+            "requiredUnit": "U01",
+            "description": "普通远程敌人优先瞄准盾卫；投影诱饵的吸引优先级更高，Boss技能不受影响。每局限选1次。",
+            "category": 1,
+            "weight": 12,
+            "maxStacks": 1,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C34",
+                    "targetTag": "ranged_enemies",
+                    "multiplierGroup": "bait_unique",
+                    "undoRule": "run_end",
+                    "visibleText": "普通远程敌人优先瞄准盾卫；投影诱饵的吸引优先级更高，Boss技能不受影响。每局限选1次。",
+                    "operation": 0,
+                    "value": 1.0,
+                    "duration": 0.0,
+                    "maxStacks": 1
+                }
+            ]
+        },
+        {
+            "id": "C35",
+            "name": "集中攻击",
+            "requiredUnit": "U03",
+            "description": "全队破甲手（狙击手）射程提高50%，持续8秒；优先攻击毒爆虫、护盾蜂等危险目标。",
+            "category": 2,
+            "weight": 12,
+            "maxStacks": 99,
+            "requiredCount": 1,
+            "rare": true,
+            "effects": [
+                {
+                    "effectId": "C35",
+                    "targetTag": "armor_breakers",
+                    "multiplierGroup": "focus_fire",
+                    "undoRule": "expire_or_consume",
+                    "visibleText": "全队破甲手（狙击手）射程提高50%，持续8秒；优先攻击毒爆虫、护盾蜂等危险目标。",
+                    "operation": 4,
+                    "value": 0.5,
+                    "duration": 8.0,
+                    "maxStacks": 99
+                }
+            ]
+        }
+    ],
+    "waves": [
+        {
+            "id": "W01",
+            "start": 0.0,
+            "end": 30.0,
+            "budget": 57.599998474121097,
+            "ratios": [
+                0.800000011920929,
+                0.05000000074505806,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.0
+            ]
+        },
+        {
+            "id": "W02",
+            "start": 30.0,
+            "end": 60.0,
+            "budget": 70.4000015258789,
+            "ratios": [
+                0.800000011920929,
+                0.05000000074505806,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.0
+            ]
+        },
+        {
+            "id": "W03",
+            "start": 60.0,
+            "end": 90.0,
+            "budget": 83.19999694824219,
+            "ratios": [
+                0.800000011920929,
+                0.05000000074505806,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.0
+            ]
+        },
+        {
+            "id": "W04",
+            "start": 90.0,
+            "end": 120.0,
+            "budget": 96.0,
+            "ratios": [
+                0.800000011920929,
+                0.05000000074505806,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.0
+            ]
+        },
+        {
+            "id": "W05",
+            "start": 120.0,
+            "end": 150.0,
+            "budget": 108.80000305175781,
+            "ratios": [
+                0.800000011920929,
+                0.05000000074505806,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.0
+            ]
+        },
+        {
+            "id": "W06",
+            "start": 150.0,
+            "end": 180.0,
+            "budget": 121.5999984741211,
+            "ratios": [
+                0.6000000238418579,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612,
+                0.0
+            ]
+        },
+        {
+            "id": "W07",
+            "start": 180.0,
+            "end": 210.0,
+            "budget": 134.39999389648438,
+            "ratios": [
+                0.6000000238418579,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612,
+                0.0
+            ]
+        },
+        {
+            "id": "W08",
+            "start": 210.0,
+            "end": 240.0,
+            "budget": 147.1999969482422,
+            "ratios": [
+                0.6000000238418579,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612,
+                0.0
+            ]
+        },
+        {
+            "id": "W09",
+            "start": 240.0,
+            "end": 270.0,
+            "budget": 160.0,
+            "ratios": [
+                0.6000000238418579,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612,
+                0.0
+            ]
+        },
+        {
+            "id": "W10",
+            "start": 270.0,
+            "end": 300.0,
+            "budget": 172.8000030517578,
+            "ratios": [
+                0.6000000238418579,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612,
+                0.0
+            ]
+        },
+        {
+            "id": "W11",
+            "start": 300.0,
+            "end": 330.0,
+            "budget": 111.36000061035156,
+            "ratios": [
+                0.44999998807907107,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.05000000074505806
+            ]
+        },
+        {
+            "id": "W12",
+            "start": 330.0,
+            "end": 360.0,
+            "budget": 119.04000091552735,
+            "ratios": [
+                0.44999998807907107,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.05000000074505806
+            ]
+        },
+        {
+            "id": "W13",
+            "start": 360.0,
+            "end": 390.0,
+            "budget": 126.72000122070313,
+            "ratios": [
+                0.44999998807907107,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.05000000074505806
+            ]
+        },
+        {
+            "id": "W14",
+            "start": 390.0,
+            "end": 420.0,
+            "budget": 134.39999389648438,
+            "ratios": [
+                0.44999998807907107,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.05000000074505806
+            ]
+        },
+        {
+            "id": "W15",
+            "start": 420.0,
+            "end": 450.0,
+            "budget": 142.0800018310547,
+            "ratios": [
+                0.44999998807907107,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.05000000074505806
+            ]
+        },
+        {
+            "id": "W16",
+            "start": 450.0,
+            "end": 480.0,
+            "budget": 149.75999450683595,
+            "ratios": [
+                0.4000000059604645,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612
+            ]
+        },
+        {
+            "id": "W17",
+            "start": 480.0,
+            "end": 510.0,
+            "budget": 157.44000244140626,
+            "ratios": [
+                0.4000000059604645,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612
+            ]
+        },
+        {
+            "id": "W18",
+            "start": 510.0,
+            "end": 540.0,
+            "budget": 165.1199951171875,
+            "ratios": [
+                0.4000000059604645,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612
+            ]
+        },
+        {
+            "id": "W19",
+            "start": 540.0,
+            "end": 570.0,
+            "budget": 172.8000030517578,
+            "ratios": [
+                0.4000000059604645,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612
+            ]
+        },
+        {
+            "id": "W20",
+            "start": 570.0,
+            "end": 600.0,
+            "budget": 180.47999572753907,
+            "ratios": [
+                0.4000000059604645,
+                0.20000000298023225,
+                0.15000000596046449,
+                0.15000000596046449,
+                0.10000000149011612
+            ]
+        }
+    ],
+    "stages": [
+        {
+            "id": "S0101",
+            "name": "边境废墟 1",
+            "mechanic": "开放战场",
+            "index": 0,
+            "coins": 100,
+            "fragments": 3,
+            "multiplier": 1.0,
+            "enemyHealthScale": 0.18000000715255738,
+            "enemyDamageScale": 0.07999999821186066,
+            "bossHealthScale": 0.11999999731779099,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.5
+        },
+        {
+            "id": "S0102",
+            "name": "边境废墟 2",
+            "mechanic": "宽阔通道",
+            "index": 1,
+            "coins": 103,
+            "fragments": 3,
+            "multiplier": 1.0449999570846558,
+            "enemyHealthScale": 0.11999999731779099,
+            "enemyDamageScale": 0.07999999821186066,
+            "bossHealthScale": 0.07999999821186066,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.2000000476837159
+        },
+        {
+            "id": "S0103",
+            "name": "边境废墟 3",
+            "mechanic": "针刺虫增援",
+            "index": 2,
+            "coins": 105,
+            "fragments": 3,
+            "multiplier": 1.090000033378601,
+            "enemyHealthScale": 0.6499999761581421,
+            "enemyDamageScale": 0.44999998807907107,
+            "bossHealthScale": 0.44999998807907107,
+            "budgetScale": 0.75,
+            "enemyDamageTakenMultiplier": 1.0
+        },
+        {
+            "id": "S0104",
+            "name": "边境废墟 4",
+            "mechanic": "毒爆虫增援",
+            "index": 3,
+            "coins": 108,
+            "fragments": 3,
+            "multiplier": 1.1349999904632569,
+            "enemyHealthScale": 1.0,
+            "enemyDamageScale": 1.0,
+            "bossHealthScale": 1.0,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.0
+        },
+        {
+            "id": "S0105",
+            "name": "边境废墟 5",
+            "mechanic": "护盾蜂集群",
+            "index": 4,
+            "coins": 110,
+            "fragments": 3,
+            "multiplier": 1.1799999475479127,
+            "enemyHealthScale": 1.0,
+            "enemyDamageScale": 1.0,
+            "bossHealthScale": 1.0,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.0
+        },
+        {
+            "id": "S0106",
+            "name": "边境废墟 6",
+            "mechanic": "双向包围",
+            "index": 5,
+            "coins": 113,
+            "fragments": 3,
+            "multiplier": 1.225000023841858,
+            "enemyHealthScale": 1.0,
+            "enemyDamageScale": 1.0,
+            "bossHealthScale": 1.0,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.0
+        },
+        {
+            "id": "S0107",
+            "name": "边境废墟 7",
+            "mechanic": "战地补给",
+            "index": 6,
+            "coins": 115,
+            "fragments": 3,
+            "multiplier": 1.2699999809265137,
+            "enemyHealthScale": 1.0,
+            "enemyDamageScale": 1.0,
+            "bossHealthScale": 1.0,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.0
+        },
+        {
+            "id": "S0108",
+            "name": "边境废墟 8",
+            "mechanic": "边境决战",
+            "index": 7,
+            "coins": 118,
+            "fragments": 3,
+            "multiplier": 1.315000057220459,
+            "enemyHealthScale": 1.0,
+            "enemyDamageScale": 1.0,
+            "bossHealthScale": 1.0,
+            "budgetScale": 1.0,
+            "enemyDamageTakenMultiplier": 1.0
+        }
+    ],
+    "levelCosts": [
+        60,
+        153,
+        264,
+        390,
+        527,
+        674,
+        830,
+        994,
+        1165,
+        1343,
+        1528,
+        1718,
+        1914,
+        2116,
+        2322,
+        2533,
+        2750,
+        2970,
+        3195,
+        3424,
+        3657,
+        3894,
+        4135,
+        4380,
+        4628,
+        4879,
+        5134,
+        5393,
+        5654,
+        0
+    ],
+    "starFragments": [
+        0,
+        20,
+        40,
+        80,
+        140
+    ],
+    "starCoins": [
+        0,
+        500,
+        1000,
+        2000,
+        4000
+    ],
+    "starMultipliers": [
+        1.0,
+        1.0800000429153443,
+        1.159999966621399,
+        1.2400000095367432,
+        1.3200000524520875
+    ]
+}

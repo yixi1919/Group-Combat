@@ -1,0 +1,43 @@
+{
+  "oldBalanceValuesPreserved": true,
+  "chapter1TimesBudgetsPreserved": true,
+  "canonicalCopyMatches": true,
+  "otherChapterFiles": [
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter02.xlsx",
+      "sha256": "d0a268567b34b055240ab80f7bacd48cb9546c16b9c1152fa93ec1e92fe1372a"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter03.xlsx",
+      "sha256": "d5dd5e2a90629da3efb6fdb5c02c9632ae86f138cfc376f1155affe5f14bf0a2"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter04.xlsx",
+      "sha256": "e591ebdbf2acc2ee38df63d635d436dae3081818b6150cae808803d63be1fe22"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter05.xlsx",
+      "sha256": "266b3cecb9de3f39332c992eb4483326f862b45205b8345465bf195d5ac91e1b"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter06.xlsx",
+      "sha256": "04b38a53707fbfdc1c5058b19db8e475b24414155861126de5cde41e97131664"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter07.xlsx",
+      "sha256": "7599a78acb60a24bc7e25edfc038d14fdf3f7c177345534dc96e85b5a5d9fbbd"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter08.xlsx",
+      "sha256": "5092c020f292ab17ee085416e7b6ee71c9fdb8a10377ac9106b9560698573752"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter09.xlsx",
+      "sha256": "5d950302c88ec98c77eb1b17b1289a12cf138a585cb990e91d27c99f8c07c66b"
+    },
+    {
+      "path": "Assets\\Resources\\SpawnChapters\\Chapter10.xlsx",
+      "sha256": "b9b5db8acccb2b4ee447947f3aac020b9a977185e57d9596f69f15795c31ef81"
+    }
+  ]
+}

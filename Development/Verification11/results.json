@@ -1,0 +1,39 @@
+{
+  "workbook": "Development/Balance/军团数值平衡表.xlsx",
+  "tests": {
+    "editmode": {
+      "result": "Passed",
+      "total": "127",
+      "passed": "127",
+      "failed": "0"
+    },
+    "playmode": {
+      "result": "Passed",
+      "total": "25",
+      "passed": "25",
+      "failed": "0"
+    },
+    "xlsxDecoder": {
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "draftUnit": "E06",
+  "draftSOExists": false,
+  "artPrefabExists": true,
+  "imageTool": "built-in image_gen",
+  "preview": "siege-beast-preview.png",
+  "totalPassed": 161,
+  "workbookHashMatchesImportedSO": true,
+  "validation": {
+    "valid": true,
+    "units": 13,
+    "cards": 38,
+    "waves": 20,
+    "drafts": [
+      "E06"
+    ],
+    "source": "D:\\0unity\\00进行中\\手游 军团幸存者\\手游 军团幸存者\\Development\\Balance\\军团数值平衡表.xlsx",
+    "hash": "0ee7aa5bcb39bf4bba6098d7e2675c5983eb3c3593029c7110a10f04af8658eb"
+  }
+}

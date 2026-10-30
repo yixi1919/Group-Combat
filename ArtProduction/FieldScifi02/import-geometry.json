@@ -2,81 +2,108 @@
   "entries": [
     {
       "name": "B01_CorrosiveHive",
-      "pixelsPerUnit": 290.9090909090909,
-      "pivotX": 0.5003987240829346,
-      "pivotY": 0.24481658692185004
+      "pixelsPerUnit": 974.976525821596,
+      "pivotX": 0.47208931419457734,
+      "pivotY": 0.055023923444976086,
+      "bodyScale": 1
     },
     {
       "name": "B02_IronWarlord",
-      "pixelsPerUnit": 358.6363636363636,
-      "pivotX": 0.5283094098883573,
-      "pivotY": 0.16746411483253587
+      "pixelsPerUnit": 843.4263959390862,
+      "pivotX": 0.483652312599681,
+      "pivotY": 0.03349282296650713,
+      "bodyScale": 1
     },
     {
       "name": "E01_Crawler",
-      "pixelsPerUnit": 563,
-      "pivotX": 0.5143540669856459,
-      "pivotY": 0.25677830940988833
+      "pixelsPerUnit": 1593.764705882353,
+      "pivotX": 0.53125,
+      "pivotY": 0.13840728052584672,
+      "bodyScale": 1
     },
     {
       "name": "E02_IronShell",
-      "pixelsPerUnit": 623,
-      "pivotX": 0.5191387559808612,
-      "pivotY": 0.22408293460925044
+      "pixelsPerUnit": 1278.231884057971,
+      "pivotX": 0.3785807291666667,
+      "pivotY": 0.18357487922705318,
+      "bodyScale": 1
     },
     {
       "name": "E03_Stinger",
-      "pixelsPerUnit": 835,
-      "pivotX": 0.5239234449760766,
-      "pivotY": 0.14274322169059006
+      "pixelsPerUnit": 1459.746107784431,
+      "pivotX": 0.38064046579330424,
+      "pivotY": 0.08995633187772922,
+      "bodyScale": 1
     },
     {
       "name": "E04_ToxicBomber",
-      "pixelsPerUnit": 689,
-      "pivotX": 0.5119617224880383,
-      "pivotY": 0.2113237639553429
+      "pixelsPerUnit": 1427.1540697674418,
+      "pivotX": 0.474609375,
+      "pivotY": 0.1162109375,
+      "bodyScale": 1
     },
     {
       "name": "E05_ShieldDrone",
-      "pixelsPerUnit": 836,
-      "pivotX": 0.5027910685805422,
-      "pivotY": 0.15709728867623607
+      "pixelsPerUnit": 1491.2838323353292,
+      "pivotX": 0.5058224163027657,
+      "pivotY": 0.06271683706822151,
+      "bodyScale": 1
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "pixelsPerUnit": 1176.8986301369862,
+      "pivotX": 0.4710286458333333,
+      "pivotY": 0.10728644049657543,
+      "bodyScale": 1
     },
     {
       "name": "U01_ShieldGuard",
-      "pixelsPerUnit": 793,
-      "pivotX": 0.5390749601275917,
-      "pivotY": 0.17783094098883567
+      "pixelsPerUnit": 1582.1643489254106,
+      "pivotX": 0.5055511498810468,
+      "pivotY": 0.11446536162136822,
+      "bodyScale": 1
     },
     {
       "name": "U02_Rifleman",
-      "pixelsPerUnit": 656,
-      "pivotX": 0.5219298245614035,
-      "pivotY": 0.2296650717703349
+      "pixelsPerUnit": 1702.678899082569,
+      "pivotX": 0.4794207317073171,
+      "pivotY": 0.12647389644275409,
+      "bodyScale": 1
     },
     {
       "name": "U03_ArmorBreaker",
-      "pixelsPerUnit": 729,
-      "pivotX": 0.5307017543859649,
-      "pivotY": 0.17543859649122806
+      "pixelsPerUnit": 1446.9230769230771,
+      "pivotX": 0.3567708333333333,
+      "pivotY": 0.0849609375,
+      "bodyScale": 1
     },
     {
       "name": "U04_GrenadeMech",
-      "pixelsPerUnit": 644,
-      "pivotX": 0.5366826156299841,
-      "pivotY": 0.2416267942583732
+      "pixelsPerUnit": 2119.2990654205605,
+      "pivotX": 0.42492138364779874,
+      "pivotY": 0.06497570295093213,
+      "bodyScale": 1
     },
     {
       "name": "U05_Medic",
-      "pixelsPerUnit": 698,
-      "pivotX": 0.49800637958532695,
-      "pivotY": 0.18580542264752786
+      "pixelsPerUnit": 1973.6556671449066,
+      "pivotX": 0.5027910685805422,
+      "pivotY": 0.05901116427432196,
+      "bodyScale": 1
     },
     {
       "name": "U06_Engineer",
-      "pixelsPerUnit": 678,
-      "pivotX": 0.5745614035087719,
-      "pivotY": 0.215311004784689
+      "pixelsPerUnit": 1904.1536189069423,
+      "pivotX": 0.4800637958532695,
+      "pivotY": 0.09607778005507928,
+      "bodyScale": 1
+    },
+    {
+      "name": "U07_Blade",
+      "pixelsPerUnit": 2042.0642201834864,
+      "pivotX": 0.49242424242424243,
+      "pivotY": 0.08452950558213712,
+      "bodyScale": 1
     }
   ]
 }

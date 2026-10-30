@@ -1,0 +1,140 @@
+{
+  "units": [
+    {
+      "name": "E01_Crawler",
+      "visibleHeight": 0.4473684210526316,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E01_Crawler.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E01_Crawler.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            200,
+            168,
+            1348,
+            881
+          ],
+          "previousGuid": "000cedb09f5bec94382c3c50a68ad6b2",
+          "sha256": "038293987986359d9ec92e8bc1a77710b5c78e5f4ccd77f0309eb4ad43b5fde7",
+          "blackFraction": 0.3048448355720241,
+          "accentFraction": 0.4775132520199681
+        }
+      }
+    },
+    {
+      "name": "E02_IronShell",
+      "visibleHeight": 0.49521531100478466,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E02_IronShell.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E02_IronShell.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            205,
+            202,
+            1341,
+            835
+          ],
+          "previousGuid": "fd691ba3d7bcb9443b677035cecf2cba",
+          "sha256": "32b8678b91ea21905ee681a51f946715d596d3f3ff785144c7f6ef92bce8d75c",
+          "blackFraction": 0.30710532173307137,
+          "accentFraction": 0.055295603449110144
+        }
+      }
+    },
+    {
+      "name": "E03_Stinger",
+      "visibleHeight": 0.6658692185007975,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E03_Stinger.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E03_Stinger.png",
+          "width": 1374,
+          "height": 1145,
+          "opaqueBounds": [
+            162,
+            70,
+            1276,
+            1042
+          ],
+          "previousGuid": "7cf0d91a23c04b04caec0100710566b6",
+          "sha256": "e2339d46e0eed4403e5bc516a508fa2d0bc34d237eaef470eab43bedd4faba99",
+          "blackFraction": 0.32868344699549396,
+          "accentFraction": 0.3527600779930776
+        }
+      }
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "visibleHeight": 0.5486443381180224,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E04_ToxicBomber.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E04_ToxicBomber.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            322,
+            122,
+            1209,
+            905
+          ],
+          "previousGuid": "5cee0d9f17abc8c48a4c26ad508d810b",
+          "sha256": "9ee5adb4f47a99822376c4cc8be0d0c1610a46ac8218aefdf32520d5bc04eeb6",
+          "blackFraction": 0.29982201859863067,
+          "accentFraction": 0.5336120857035801
+        }
+      }
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "visibleHeight": 0.6658692185007975,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E05_ShieldDrone.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E05_ShieldDrone.png",
+          "width": 1374,
+          "height": 1145,
+          "opaqueBounds": [
+            300,
+            79,
+            1100,
+            1072
+          ],
+          "previousGuid": "813f48ed57371874191476aa1b6d2e77",
+          "sha256": "9e45f3cb959894583a01f63b701f62ff6908630810604efcb8c110a6ee8adaa8",
+          "blackFraction": 0.287066316531304,
+          "accentFraction": 0.443146668941328
+        }
+      }
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "visibleHeight": 0.7128906250000001,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyMicro13/Final/Field/E06_SiegeBeast.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E06_SiegeBeast.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            160,
+            83,
+            1378,
+            922
+          ],
+          "previousGuid": "947dd1f9a2fdcdc408cb4882ea7f680a",
+          "sha256": "1197f07acb0918cfef700968b1d6729128957f6f0a392d2489524b37e53684e1",
+          "blackFraction": 0.2375449621066388,
+          "accentFraction": 0.3222889910778081
+        }
+      }
+    }
+  ],
+  "transparent": true,
+  "pixelEdits": false,
+  "unchangedBalance": true,
+  "unchangedEnemies": true
+}

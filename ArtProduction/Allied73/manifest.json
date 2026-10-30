@@ -1,0 +1,121 @@
+[
+  {
+    "name": "U01_Slash",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U02_Bullet",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U03_Piercer",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U04_Grenade",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U05_Beam",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U06_Beam",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U07_Slash",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U01_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U02_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U03_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U04_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U05_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U06_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U07_Impact",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U05_Cross",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U06_Spark",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  },
+  {
+    "name": "U04_Blast",
+    "frames": 8,
+    "cell": 256,
+    "style": "bright core / dark hue outline",
+    "source": "Projectile71 SVG"
+  }
+]

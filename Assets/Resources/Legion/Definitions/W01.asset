@@ -17,8 +17,33 @@ MonoBehaviour:
   end: 30
   budget: 57.6
   ratios:
-  - 0.8
-  - 0.05
-  - 0.1
-  - 0.05
+  - 0.53333336
+  - 0.033333335
+  - 0.06666667
+  - 0.033333335
   - 0
+  - 0.33333334
+  - 0
+  - 0
+  - 0
+  - 0
+  enemyIds:
+  - E01
+  - E02
+  - E03
+  - E04
+  - E05
+  - E06
+  - E07
+  - E08
+  - E09
+  - E10
+  hordeIds: []
+  eliteIds: []
+  summonIds: []
+  hordeRatios: []
+  eliteRatios: []
+  summonRatios: []
+  hordeCount: 0
+  lanternLimit: 0
+  mushroomLimit: 0

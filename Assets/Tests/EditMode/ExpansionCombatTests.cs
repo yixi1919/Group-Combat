@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Linq;
 using System.Reflection;
 using Legion;
@@ -40,11 +40,11 @@ public sealed class ExpansionCombatTests
     }
     [Test]public void FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported()
     {
-        var c=Config();Assert.That(c.Unit("E01").speed,Is.EqualTo(3.3f).Within(.001));Assert.That(c.Unit("B02").speed,Is.EqualTo(1.3f));Assert.That(c.Data.stages[0].enemyDamageTakenMultiplier,Is.EqualTo(1.5f));Assert.That(c.Data.stages[1].enemyDamageTakenMultiplier,Is.EqualTo(1.2f));Assert.That(c.Data.waves[0].budget,Is.EqualTo(57.6f).Within(.001));Assert.That(c.Data.waves[19].budget,Is.EqualTo(180.48f).Within(.001));
+        var c=Config();Assert.That(c.Unit("E01").speed,Is.EqualTo(3.3f).Within(.001));Assert.That(c.Unit("B02").speed,Is.EqualTo(1.3f));Assert.That(c.Data.stages[0].enemyDamageTakenMultiplier,Is.EqualTo(1f));Assert.That(c.Data.stages[1].enemyDamageTakenMultiplier,Is.EqualTo(1f));Assert.That(c.Data.waves[0].budget,Is.EqualTo(57.6f).Within(.001));Assert.That(c.Data.waves[19].budget,Is.EqualTo(180.48f).Within(.001));
     }
     [Test]public void KilledBomberDamagesBothSidesAndFallsOffWithDistance()
     {
-        var w=World();var near=w.Entities[0];var far=w.Entities[1];near.position=near.previousPosition=new Vector2(.3f,0);far.position=far.previousPosition=new Vector2(1.5f,0);
+        var w=World();var near=w.Entities[0];var far=w.Entities[1];near.position=near.previousPosition=new Vector2(.3f,0);far.position=far.previousPosition=new Vector2(.75f,0);
         var bomber=w.Spawn(w.Config.Unit("E04"),Vector2.zero);var enemy=w.Spawn(w.Config.Unit("E02"),new Vector2(0,.5f));Freeze(w);float nh=near.hp,fh=far.hp,eh=enemy.hp;int detonations=0;w.Exploded+=(point,radius)=>detonations++;
         w.QueueDamage(bomber,near,10000,DamageKind.Piercing);w.Tick();Assert.Greater(nh-near.hp,fh-far.hp);Assert.Less(far.hp,fh);Assert.Less(enemy.hp,eh);Assert.That(detonations,Is.EqualTo(1));w.Tick();Assert.That(detonations,Is.EqualTo(1));
     }
@@ -73,7 +73,7 @@ public sealed class ExpansionCombatTests
     }
     [Test]public void EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent()
     {
-        var w=World();Assert.IsNull(w.Config.Card("C07"));Assert.That(w.Build.Value("C08",0),Is.EqualTo(.075f).Within(.001));w.Profile.enhancementLevels[7]=61;Assert.That(w.Build.Value("C08",0),Is.EqualTo(.225f).Within(.001));w.Profile.commandLevels[1]=5;w.Cards.Commands[0]=w.Config.Card("C20");var unit=w.Entities[0];unit.hp=50;Assert.True(w.CastCommand(0,Vector2.zero));Assert.That(unit.hp,Is.EqualTo(99.5f).Within(.001));
+        var w=World();Assert.IsNull(w.Config.Card("C07"));Assert.That(w.Build.Value("C08",0),Is.EqualTo(.075f).Within(.001));w.Profile.enhancementLevels[7]=100;Assert.That(w.Build.Value("C08",0),Is.EqualTo(.225f).Within(.001));w.Profile.commandLevels[1]=5;w.Cards.Commands[0]=w.Config.Card("C20");var unit=w.Entities[0];unit.hp=50;Assert.True(w.CastCommand(0,Vector2.zero));Assert.That(unit.hp,Is.EqualTo(79.7f).Within(.001));
     }
     [TestCase(0,2.4f)][TestCase(2,1.2f)]public void FirstTwoBossWarningsLastTwiceAsLong(int stage,float expected)
     {
@@ -92,9 +92,9 @@ public sealed class ExpansionCombatTests
     {
         var w=World();w.Profile.commandLevels[8]=5;w.Cards.Commands[0]=w.Config.Card("C27");Assert.True(w.CastCommand(0,Vector2.one*2));var decoy=w.Entities.Single(x=>x.Alive&&x.isDecoy);Assert.That(decoy.expiry,Is.EqualTo(4.8f).Within(.001));for(int i=0;i<5;i++)w.Tick();Assert.That(decoy.maxHp,Is.EqualTo(12000).Within(.001));Assert.That(decoy.hp,Is.EqualTo(12000).Within(.001));Assert.That(w.AllyCount,Is.EqualTo(6));
     }
-    [Test]public void UpgradedRallySpeedOnlyIncreasesByTwentyPercent()
+    [Test]public void RallyUsesDestinationAndExactDoubleSpeed()
     {
-        var w=World();w.Profile.commandLevels[6]=5;w.Cards.Commands[0]=w.Config.Card("C25");Assert.True(w.CastCommand(0,Vector2.zero));w.SetMoveInput(Vector2.right);for(int i=0;i<10;i++)w.Tick();Assert.That(w.AnchorVelocity.magnitude,Is.EqualTo(2.2f*1.36f).Within(.001));
+        var w=World();w.Profile.commandLevels[6]=5;w.Cards.Commands[0]=w.Config.Card("C25");Assert.True(w.CastCommand(0,Vector2.right*8));for(int i=0;i<10;i++)w.Tick();Assert.That(w.AnchorVelocity.magnitude,Is.EqualTo(4.4f).Within(.001));
     }
     [Test]public void QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles()
     {
@@ -107,3 +107,4 @@ public sealed class ExpansionCombatTests
         finally{if(System.IO.Directory.Exists(folder))System.IO.Directory.Delete(folder,true);}
     }
 }
+

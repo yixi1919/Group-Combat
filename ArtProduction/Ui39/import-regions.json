@@ -1,0 +1,204 @@
+{
+  "items": [
+    {
+      "name": "Background",
+      "x": 0,
+      "y": 0,
+      "w": 887,
+      "h": 1774,
+      "border": 0,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "BackgroundExpedition",
+      "x": 0,
+      "y": 0,
+      "w": 887,
+      "h": 1774,
+      "border": 0,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "BackgroundSupply",
+      "x": 0,
+      "y": 0,
+      "w": 887,
+      "h": 1774,
+      "border": 0,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "BackgroundTasks",
+      "x": 0,
+      "y": 0,
+      "w": 887,
+      "h": 1774,
+      "border": 0,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "ButtonBlue",
+      "x": 105,
+      "y": 131,
+      "w": 1997,
+      "h": 451,
+      "border": 45,
+      "borderX": 235,
+      "borderY": 135
+    },
+    {
+      "name": "ButtonDisabled",
+      "x": 30,
+      "y": 146,
+      "w": 2132,
+      "h": 439,
+      "border": 44,
+      "borderX": 228,
+      "borderY": 132
+    },
+    {
+      "name": "ButtonGold",
+      "x": 90,
+      "y": 129,
+      "w": 2012,
+      "h": 466,
+      "border": 47,
+      "borderX": 242,
+      "borderY": 140
+    },
+    {
+      "name": "ButtonGreen",
+      "x": 56,
+      "y": 115,
+      "w": 2079,
+      "h": 490,
+      "border": 49,
+      "borderX": 255,
+      "borderY": 147
+    },
+    {
+      "name": "CardCommon",
+      "x": 22,
+      "y": 70,
+      "w": 1645,
+      "h": 780,
+      "border": 78,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "CardLegendary",
+      "x": 41,
+      "y": 71,
+      "w": 1609,
+      "h": 788,
+      "border": 79,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "CardRare",
+      "x": 22,
+      "y": 55,
+      "w": 1647,
+      "h": 820,
+      "border": 82,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "Divider",
+      "x": 33,
+      "y": 277,
+      "w": 2107,
+      "h": 180,
+      "border": 18,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "HudBar",
+      "x": 39,
+      "y": 215,
+      "w": 1905,
+      "h": 363,
+      "border": 36,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "Inset",
+      "x": 75,
+      "y": 93,
+      "w": 1470,
+      "h": 785,
+      "border": 78,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "Panel",
+      "x": 75,
+      "y": 93,
+      "w": 1470,
+      "h": 785,
+      "border": 78,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "ProgressFill",
+      "x": 110,
+      "y": 294,
+      "w": 1895,
+      "h": 156,
+      "border": 16,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "ProgressTrack",
+      "x": 93,
+      "y": 295,
+      "w": 1935,
+      "h": 152,
+      "border": 15,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "SliderHandle",
+      "x": 250,
+      "y": 218,
+      "w": 788,
+      "h": 787,
+      "border": 79,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "TabIdle",
+      "x": 84,
+      "y": 91,
+      "w": 1169,
+      "h": 990,
+      "border": 99,
+      "borderX": 0,
+      "borderY": 0
+    },
+    {
+      "name": "TabSelected",
+      "x": 40,
+      "y": 41,
+      "w": 1257,
+      "h": 1094,
+      "border": 109,
+      "borderX": 0,
+      "borderY": 0
+    }
+  ]
+}

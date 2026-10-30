@@ -1,0 +1,142 @@
+[
+  {
+    "name": "01_Wasteland",
+    "label": "荒原防线",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 荒原防线. Subject: muted warm sandy tan hard-packed desert earth, 3 or 4 broad soft ochre soil patches and a few tiny flat stones. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-b67043b0-4bc4-41bf-8ca0-0bf5ec4d6af7.png"
+  },
+  {
+    "name": "01_Wasteland",
+    "label": "荒原防线",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: one squat group of 3 rounded sandstone boulders, tan with ochre shadow. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-f2d9cbcf-1e8e-482f-ae55-01505ee3934a.png"
+  },
+  {
+    "name": "02_RustFrontier",
+    "label": "锈蚀边境",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 锈蚀边境. Subject: muted rusty terracotta dry clay, few broad worn orange-brown patches and occasional small dark flat scraps. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-a0997aab-1b03-4a89-a262-ed7c174cac38.png"
+  },
+  {
+    "name": "02_RustFrontier",
+    "label": "锈蚀边境",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: a squat discarded orange industrial scrap crate with one bent dark metal plate. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-9f5ddddc-791a-4da6-8da3-b2a8afe04579.png"
+  },
+  {
+    "name": "03_RuinedCity",
+    "label": "废城回声",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 废城回声. Subject: muted cool slate grey abandoned asphalt, a few simple broken broad concrete paving shapes, sparse hairline cracks. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-c04f516c-0b00-48a9-81c9-311bdf8ffd7d.png"
+  },
+  {
+    "name": "03_RuinedCity",
+    "label": "废城回声",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: a low blocky pile of broken grey concrete slabs, one simple short exposed dark pipe. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-53058f3c-5a03-4961-a502-806fd6243253.png"
+  },
+  {
+    "name": "04_ToxicMarsh",
+    "label": "剧毒沼泽",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 剧毒沼泽. Subject: muted grey olive muddy ground with a few broad darker green damp patches and tiny flat lime moss islands, NO water pools. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-db02d55d-f641-428f-8b38-e3f34ee80ed6.png"
+  },
+  {
+    "name": "04_ToxicMarsh",
+    "label": "剧毒沼泽",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: a low rounded dark olive swamp rock with a few broad bright green moss patches. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-501f234c-5c75-41da-856e-028067e21015.png"
+  },
+  {
+    "name": "05_SteelBase",
+    "label": "钢铁壁垒",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 钢铁壁垒. Subject: muted desaturated blue-grey steel floor, very large simple square panels and sparse recessed seams, NO bright markings. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-6b45629a-a66c-426e-8662-8235e88afbd8.png"
+  },
+  {
+    "name": "05_SteelBase",
+    "label": "钢铁壁垒",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: one low chunky blue-grey sci-fi storage barricade with a small yellow caution stripe. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-48da5611-419e-4d15-84b7-972838512982.png"
+  },
+  {
+    "name": "06_DeepMine",
+    "label": "深层矿区",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 深层矿区. Subject: muted dark mauve-brown cave floor, broad purple-grey rock patches, a few small flat muted violet mineral shapes. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-60632c69-00ec-4662-ae17-ff789b82b905.png"
+  },
+  {
+    "name": "06_DeepMine",
+    "label": "深层矿区",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: a squat cluster of 3 large rounded dark rock blocks with one simple purple crystal on top. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-92932569-c179-4889-bb2b-36b82f51b5d2.png"
+  },
+  {
+    "name": "07_Frozen",
+    "label": "冰封禁地",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 冰封禁地. Subject: muted light icy blue-grey packed snow, a few broad soft white snow patches and pale cyan frosted stone flecks, NO dark holes. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-dd243fe9-1707-4352-ad77-fdb06e25dd04.png"
+  },
+  {
+    "name": "07_Frozen",
+    "label": "冰封禁地",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: three low rounded pale blue ice boulders with simple snow caps. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-be93dcfe-6ff4-4796-9ad9-117627b647fe.png"
+  },
+  {
+    "name": "08_Molten",
+    "label": "灼热熔原",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 灼热熔原. Subject: muted dark warm umber volcanic basalt ground, broad brown-grey plates, very sparse thin dim burnt-orange cracks, NO bright glowing lava rivers. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-85fe5865-5633-4041-ba1b-8e2736ba3b67.png"
+  },
+  {
+    "name": "08_Molten",
+    "label": "灼热熔原",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: three low rounded dark charcoal volcanic rocks with one small dim orange fissure. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-b0480971-416a-4a1c-b705-80a8eb8c9246.png"
+  },
+  {
+    "name": "09_Hive",
+    "label": "虫巢腹地",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 虫巢腹地. Subject: muted dusty mauve and grey-purple organic mat, broad smooth simple overlapping organic cell patches and occasional dull green spot, NO veins or gore. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-65ac7499-8107-4bff-8d8d-fdb9aacb81bc.png"
+  },
+  {
+    "name": "09_Hive",
+    "label": "虫巢腹地",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: a low domed purple chitin mound with a few broad black carapace lines and one small lime pod. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-d338a1c3-448a-40b3-a7f1-49374446126d.png"
+  },
+  {
+    "name": "10_LastFront",
+    "label": "终焉战线",
+    "kind": "Ground",
+    "prompt": "One SQUARE 1:1 seamless top-down ground tile for a colorful casual mobile horde survival game, biome 终焉战线. Subject: muted deep blue-grey fortified plaza paving, very large worn navy-grey panels with a few broad dull violet stains, NO glowing neon. Strict orthographic overhead FLAT ground surface fills the entire canvas to all four edges. Extremely simple broad flat cartoon color shapes, low contrast, clean smooth cel shading with at most 2 tones, no texture noise, no detailed cracks, no ink outlines on ground, no horizon, no perspective, no vignette, no lighting gradient, no objects or characters, no text. OPPOSITE EDGES MUST TILE seamlessly. Uniform quiet subdued midtone throughout, keep saturated tiny soldiers very readable. This is a repeatable ground texture, NOT a landscape illustration. Opaque background. Square composition.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-0aeb30a9-2346-4ad4-8f4f-92e525115d7a.png"
+  },
+  {
+    "name": "10_LastFront",
+    "label": "终焉战线",
+    "kind": "Obstacle",
+    "prompt": "One simple environment obstacle sprite for a casual colorful mobile survival game: one squat rounded dark navy fortified bunker block with small violet inset panels. Very few large rounded blocks, thick black outline, clean flat cartoon colors, one shadow tone, minimal details, no scratched realistic texture. High 60-degree top-down game view with shallow front face and rectangular footprint. Complete single squat object centered with 15% transparent empty padding, no floor, no baked shadow outside, no words, no other objects, genuine transparent alpha background. Subdued materials so units remain focal point.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-c399db57-27f4-4ea0-a9c1-c9c98b1af436.png"
+  }
+]

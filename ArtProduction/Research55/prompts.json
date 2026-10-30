@@ -1,0 +1,142 @@
+[
+  {
+    "id": "research-skins",
+    "grid": 4,
+    "names": [
+      "ResearchCard",
+      "PortraitFrame",
+      "ButtonGold",
+      "ButtonGreen",
+      "ButtonDisabled",
+      "StatPill",
+      "LevelBadge",
+      "ShardTrack",
+      "ShardGreen",
+      "ShardGold",
+      "TitleRibbon",
+      "BackTab",
+      "RelicPanel",
+      "EffectPill",
+      "FixedTag",
+      "NavIdle"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Square 1536x1536 atlas exact 4 columns x4 rows grid. One standalone interface skin centered in each cell, 12% transparent margin, plain clean stretchable centers and rounded corners suited to Unity nine-slice. Read row-major: pale nearly-white LAVENDER wide research card with a dark purple BLACK outer border and thin lilac inner edge; square dark-navy portrait-frame with EMPTY flat navy interior; bright yellow rounded action button; bright green rounded action button; medium muted gray rounded disabled action button; dark navy small rounded stat pill; dark purple small rounded level badge; dark charcoal rounded horizontal progress-track; vivid green long progress-fill with black edge; golden yellow long progress-fill with black edge; wide gold title ribbon plaque; dark purple back arrow tab silhouette (empty no arrow glyph); lavender relic equipment panel with simple clipped top-left label extension; very light lavender rounded effect-strip pill; muted purple small fixed-effect tag; dark navy bottom navigation tile. Consistent thick BLACK line weight across every object. No preprinted icon or writing. Main ResearchCard should be wide landscape shape, not square; PortraitFrame square; other skins wide rectangles. Transparent outside skins."
+  },
+  {
+    "id": "unit-portraits",
+    "grid": 4,
+    "names": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06",
+      "U07",
+      "RelicCore"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Landscape 1536x768 exact 4 columns x2 rows grid, 8 framed square portrait cards with small transparent gutters. Each portrait occupies 88% cell, thick black rounded square frame, class-color flat backdrop, strong readable 3/4 view BUST with head/shoulders/weapon crop, no full body. Row-major: red shield guard with red round helmet cyan visor and huge red shield, red backdrop; blue rifleman round blue helmet black rifle cyan visor, blue backdrop; purple armor piercer with long precision rifle and dark purple helmet, purple backdrop; orange grenadier with bulky grenade launcher orange helmet cyan visor, orange backdrop; WHITE/GREEN medic green-cross white helmet and green medical satchel cyan visor, green backdrop; yellow engineer yellow hard helmet mechanical repair wrench cyan visor, amber backdrop; gold-black melee blade soldier gold visor stripe large blade, gold backdrop; glowing golden round reactor relic core, gold backdrop. Crisp cute cartoon art, expressive pose through silhouette, no visible human face, no logos or writing."
+  },
+  {
+    "id": "enhancement-a",
+    "grid": 4,
+    "names": [
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C29"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Portrait-ish 1536x1152 exact 4 columns x3 rows grid, 12 independent colorful square illustrated game ability cards each filling 85% cell inside thick BLACK rounded frame. Bright simple radial burst background, central large symbol, tiny details avoided. Row-major icons: BLUE SHIELD on cyan rays for squad health; layered blue shields formation for shield wall; black automatic RIFLE with yellow muzzle star on amber rays; PURPLE armor-piercing bullet smashing metal plate on purple rays; orange grenade EXPLOSION expanding outward; green MEDICAL CROSS plus heart and whitegreen medic helmet; yellow repair WRENCH plus gear; BLUE/RED THREE SOLDIER HEADS and red flag for population expansion; red guard protecting blue rifleman joined by a cyan link for frontline synergy; green medic and yellow engineer joined by yellow chain for support synergy; cyan new recruit soldier silhouette inside green protective shield; blue armor plate blocking orange blast for explosion resistance. Absolutely NO text, digits or letters."
+  },
+  {
+    "id": "enhancement-b",
+    "grid": 4,
+    "names": [
+      "C31",
+      "C33",
+      "C34",
+      "C37",
+      "C39",
+      "Puzzle",
+      "Coin",
+      "Diamond"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Landscape 1536x768 exact 4 columns x2 rows grid, 8 independent square illustrated game icons, 85% cell, thick black rounded frame with vivid class-color background. Row-major: red guard helmet exploding in orange-red flames for death explosion core; blue translucent protective DOME over red and blue small soldiers for protective field; red shieldguard decoy hologram with red target marks for taunt; furious red armored FIST with sharp orange lightning for berserk; three orange spread-projectiles with outward arrows and blast for scatter warhead; large GOLDEN YELLOW jigsaw PUZZLE fragment on purple backdrop; GOLD COIN with embossed generic star on dark navy backdrop; CYAN BLUE faceted DIAMOND on dark navy backdrop. Only central symbols, no text."
+  },
+  {
+    "id": "command-icons",
+    "grid": 4,
+    "names": [
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C30",
+      "C32",
+      "C35",
+      "C38",
+      "C41",
+      "CommandPuzzle"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Square 1536x1536 exact4columns4rows,16 separate thick black ROUND-CORNER SQUARE card illustrations each with 10% gutter, central large symbol and vivid radial-burst background. Row-major: GREEN medical SYRINGE on lime rays; red HEART and green medical cross on green rays; gray repair WRENCH and yellow gear on amber rays; large blue SNOWFLAKE with icy ripple; three purple armor-piercing projectiles bursting through armor; gray SMOKE cloud with small soldier silhouette and teal backdrop; folded green MAP with a red rally FLAG; three blue soldier silhouettes fusing into a larger gold soldier with cyan arrows; blue holographic decoy soldier inside red target reticle; orange missiles dropping into a huge explosion from above; shieldguard holding position behind a blue shield and map flag; cyan teleport portal with new BLUE soldier stepping through; red CROSSHAIR and yellow rifle flash for focus fire; GREEN healing beam linking a whitegreen medic to blue soldier; RED armored clenched FIST on orange rays; GOLD PUZZLE fragment with small white command-card star. No wording. All illustrations isolated in their own rounded square card frame."
+  },
+  {
+    "id": "stat-parts",
+    "grid": 4,
+    "names": [
+      "Heart",
+      "Bullet",
+      "Star",
+      "ShardRed",
+      "ShardBlue",
+      "ShardPurple",
+      "ShardOrange",
+      "ShardGreen",
+      "ShardYellow",
+      "ShardGold",
+      "Coins",
+      "Diamond"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. 1536x1152 exact4columns3rows grid,12 unframed separate inventory/UI symbols centered in equal cells, each occupies70%cell leaving generous transparent margins. Plain independent symbols without square background or container. Row-major: glossy-simple red HEART with black outline; one golden BULLET angled slightly; one large five-point GOLD STAR with black outline; red jigsaw puzzle fragment; bright BLUE jigsaw fragment; PURPLE jigsaw fragment; ORANGE jigsaw fragment; GREEN jigsaw fragment; YELLOW jigsaw fragment; GOLD jigsaw fragment; stack of GOLD COINS; CYAN faceted DIAMOND. Same thick clean black outline weight, flat vivid color, minimal simple highlight, no text."
+  },
+  {
+    "id": "research-headers",
+    "grid": 1,
+    "names": [
+      "UnitsHeader",
+      "EnhancementsHeader",
+      "CommandsHeader"
+    ],
+    "prompt": "PRODUCTION SPRITE ASSET SHEET for a colorful flat 2D Chinese commercial mobile squad game, premium polished illustration, simple rounded chibi helmeted soldiers with CYAN visors, bold clean BLACK outer outlines, clean flat colors, restrained two-tone shading, NOT photorealistic, NOT glossy plastic, no ornate metal bevel. Precisely separated grid cells, genuine transparent background outside individual assets. NO TEXT, no numbers, no letters, no labels, no watermarks. All shapes are independent usable game sprites, generous transparent gutters. Portrait sheet1536x1536 exact ONE column THREE equal-height rows, each row a separate very wide LANDSCAPE header illustration 1450wide x410high centered in its512high cell, transparent gutters. No UI text or buttons. Top row: quiet PURPLE futuristic cartoon research laboratory interior, hanging lamp, pipes, blueprint of helmet and rifle on wall, EMPTY center foreground and empty upper center for title overlay, no large character in this top banner. Middle row: RED shieldguard, BLUE rifleman, WHITE GREEN medic, PURPLE rifleman, ORANGE grenadier and YELLOW engineer standing shoulder-to-shoulder on low platform, faces cyan visors, purple ruined research outpost backdrop, upper half simple purple wall with open negative space for title. Bottom row: same chibi squad around a GOLD holographic tactical screen on a purple laboratory table, gold hologram with simple upward arrows and soldier silhouette but no letters or digits, upper quarter plain purple wall open for a title. Match clear rounded cartoon characters and thick black contour, avoid realistic lighting and textures."
+  },
+  {
+    "id": "research-background",
+    "grid": 1,
+    "names": [
+      "ResearchBackground"
+    ],
+    "prompt": "Production background texture for three portrait smartphone game research subpages, vertical9:20 aspect, flat colorful2D cartoon with clean thick black outlines matching chibi soldiers. A muted PURPLE/lavender military research workshop wall: faint large pipes and cables, a hanging lamp near top edge, subtle flat blueprint diagrams of round helmets and guns, a few big low-contrast geometric panels. Very low contrast center and bottom, wide clear areas suitable for overlaying UI cards. Top20percent can have some illustrated workshop detail, bottom80percent predominantly simple desaturated purple/lavender with gentle two-tone variation. NO characters, no buttons, no boxes containing text, NO words, NO letters, NO numbers, no logo, no watermark. High-quality clean mobile game background, not photorealistic, not 3D. Opaque full-bleed rectangular background."
+  },
+  {
+    "id": "research-card",
+    "grid": 1,
+    "names": [
+      "RoundCard"
+    ],
+    "prompt": "Production ready SINGLE empty UI rounded rectangle CARD BACKGROUND sprite for a flat cartoon commercial mobile game. Very wide landscape canvas aspect3.2:1 with genuine TRANSPARENT exterior. ONE pale almost-white lavender rounded rectangle panel occupying 94% of canvas. Smooth generously ROUNDED corners, perfectly continuous thick BLACK outer contour, thin muted dark-purple inner rim and subtle lighter lilac edge, simple flat clean lavender fill with almost imperceptible tonal variation. Plain completely EMPTY center suitable for placing game portraits, labels and buttons. No portrait, no icon, no words, no text, no markings. Absolutely NO clipped or chamfered corners, NO octagonal angles, NO sci-fi angular frame, NO elaborate 3D bevel, no metallic appearance. Looks like a clean soft round-corner white/lavender card with bold black stroke from a polished chibi mobile game. All sides and corners complete and visible with transparent padding; stretchable central area for Unity nine-slice."
+  }
+]

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b412000aea99214468ea1c418f271bb2, type: 3}
+  m_Name: C41
+  m_EditorClassIdentifier: 
+  id: C41
+  displayName: "\u94C1\u62F3"
+  requiredUnit: 
+  description: "\u5168\u519B\u5BF9\u91CD\u7532\u654C\u4EBA\u7684\u653B\u51FB\u4F24\u5BB3\u989D\u5916\u63D0\u9AD820%\uFF0C\u6301\u7EED12\u79D2\u3002"
+  category: 2
+  rare: 0
+  weight: 65
+  maxStacks: 99
+  requiredCount: 0
+  effects:
+  - effectId: C41_HeavyDamage
+    targetTag: all_allies
+    multiplierGroup: heavy_attack
+    undoRule: Expire
+    visibleText: "\u5BF9\u91CD\u7532\u653B\u51FB\u4F24\u5BB3+20%\uFF0C\u6301\u7EED12\u79D2"
+    operation: 4
+    value: 0.2
+    duration: 12
+    maxStacks: 1

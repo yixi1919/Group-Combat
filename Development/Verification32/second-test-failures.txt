@@ -1,0 +1,26 @@
+Shop16Tests.AimToggleSwitchEmptySlotAndRepeatedAdCallbacksWorkThroughController
+Unhandled log message: '[Error] Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.'. Use UnityEngine.TestTools.LogAssert.Expect
+UnityEngine.Object:Destroy (UnityEngine.Object)
+Legion.LegionGameController:CloseModal () (at Assets/Script/Runtime/Legion/LegionGameController.cs:146)
+Legion.LegionGameController:ShowChoices () (at Assets/Script/Runtime/Legion/LegionGameController.cs:149)
+Legion.LegionGameController/<>c__DisplayClass65_0:<RequestShopAd>b__0 (bool,string) (at Assets/Script/Runtime/Legion/LegionGameController.cs:227)
+Shop16Tests:AimToggleSwitchEmptySlotAndRepeatedAdCallbacksWorkThroughController () (at Assets/Tests/EditMode/Shop16Tests.cs:76)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+
+Shop16Tests
+One or more child tests had errors
+
+D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Game.Tests.dll
+One or more child tests had errors
+
+军团幸存者
+One or more child tests had errors
+

@@ -1,0 +1,42 @@
+[
+  {
+    "unit": "U01_ShieldGuard",
+    "armorPixels": 357867,
+    "median": 16.89,
+    "p95": 21.95,
+    "p99": 24.14,
+    "method": "HSV opaque base-color pixels; outputs include neutral armor/metal; shield and engineer use armor hue ranges; excludes vivid accents and dark outlines"
+  },
+  {
+    "unit": "U02_Rifleman",
+    "armorPixels": 275122,
+    "median": 1.1,
+    "p95": 2.7,
+    "p99": 4.17,
+    "method": "HSV opaque base-color pixels; outputs include neutral armor/metal; shield and engineer use armor hue ranges; excludes vivid accents and dark outlines"
+  },
+  {
+    "unit": "U03_ArmorBreaker",
+    "armorPixels": 371080,
+    "median": 1.16,
+    "p95": 2.94,
+    "p99": 4.41,
+    "method": "HSV opaque base-color pixels; outputs include neutral armor/metal; shield and engineer use armor hue ranges; excludes vivid accents and dark outlines"
+  },
+  {
+    "unit": "U04_GrenadeMech",
+    "armorPixels": 444859,
+    "median": 1.41,
+    "p95": 2.99,
+    "p99": 4.0,
+    "method": "HSV opaque base-color pixels; outputs include neutral armor/metal; shield and engineer use armor hue ranges; excludes vivid accents and dark outlines"
+  },
+  {
+    "unit": "U06_Engineer",
+    "armorPixels": 261619,
+    "median": 22.89,
+    "p95": 24.55,
+    "p99": 25.24,
+    "method": "HSV opaque base-color pixels; outputs include neutral armor/metal; shield and engineer use armor hue ranges; excludes vivid accents and dark outlines"
+  }
+]

@@ -15,7 +15,7 @@ MonoBehaviour:
   id: C25
   displayName: "\u96C6\u7ED3\u65D7"
   requiredUnit: 
-  description: "\u519B\u56E2\u79FB\u901F+30%\u6301\u7EED5\u79D2\uFF0C\u8131\u79BB\u5305\u56F4"
+  description: "\u6682\u505C\u65F6\u70B9\u51FB\u5730\u56FE\u76EE\u7684\u5730\uFF0C\u5168\u519B\u4EE52\u500D\u79FB\u901F\u96C6\u7ED3\uFF0C\u62B5\u8FBE\u540E\u505C\u6B62\uFF1B\u624B\u52A8\u79FB\u52A8\u53EF\u4E2D\u65AD\u3002"
   category: 2
   rare: 0
   weight: 8
@@ -24,10 +24,10 @@ MonoBehaviour:
   effects:
   - effectId: C25
     targetTag: all_allies
-    multiplierGroup: speed_add
-    undoRule: expire_or_consume
-    visibleText: "\u519B\u56E2\u79FB\u901F+30%\u6301\u7EED5\u79D2\uFF0C\u8131\u79BB\u5305\u56F4"
+    multiplierGroup: rally_destination
+    undoRule: arrive_or_manual_move
+    visibleText: "\u6682\u505C\u65F6\u70B9\u51FB\u5730\u56FE\u76EE\u7684\u5730\uFF0C\u5168\u519B\u4EE52\u500D\u79FB\u901F\u96C6\u7ED3\uFF0C\u62B5\u8FBE\u540E\u505C\u6B62\uFF1B\u624B\u52A8\u79FB\u52A8\u53EF\u4E2D\u65AD\u3002"
     operation: 4
-    value: 0.3
-    duration: 5
+    value: 2
+    duration: 0
     maxStacks: 99

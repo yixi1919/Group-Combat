@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="25" result="Passed" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-27 12:28:46Z" end-time="2026-10-27 12:30:41Z" duration="114.9469319">
+  <test-suite type="TestSuite" id="1000" name="军团幸存者" fullname="军团幸存者" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-27 12:28:46Z" end-time="2026-10-27 12:30:41Z" duration="114.946932" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1027" name="Legion.PlayTests.dll" fullname="D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Legion.PlayTests.dll" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-27 12:28:46Z" end-time="2026-10-27 12:30:41Z" duration="114.937726" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="22448" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="LegionIntegrationTests" fullname="LegionIntegrationTests" classname="LegionIntegrationTests" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-27 12:28:46Z" end-time="2026-10-27 12:30:41Z" duration="114.934351" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1010" name="AdmissionsChargeOnceAndChallengeHasOneDailyAttempt" fullname="LegionIntegrationTests.AdmissionsChargeOnceAndChallengeHasOneDailyAttempt" methodname="AdmissionsChargeOnceAndChallengeHasOneDailyAttempt" classname="LegionIntegrationTests" runstate="Runnable" seed="48876041" result="Passed" start-time="2026-10-27 12:28:46Z" end-time="2026-10-27 12:28:52Z" duration="5.396840" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1023" name="ChoiceGuardProtectsFirstPointTwoSecondsAndWaitsForRelease" fullname="LegionIntegrationTests.ChoiceGuardProtectsFirstPointTwoSecondsAndWaitsForRelease" methodname="ChoiceGuardProtectsFirstPointTwoSecondsAndWaitsForRelease" classname="LegionIntegrationTests" runstate="Runnable" seed="1382903874" result="Passed" start-time="2026-10-27 12:28:52Z" end-time="2026-10-27 12:28:55Z" duration="3.209418" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="CodexWrapsAndCompactPopupsBlockTheBackgroundWhileStaminaCountsDown" fullname="LegionIntegrationTests.CodexWrapsAndCompactPopupsBlockTheBackgroundWhileStaminaCountsDown" methodname="CodexWrapsAndCompactPopupsBlockTheBackgroundWhileStaminaCountsDown" classname="LegionIntegrationTests" runstate="Runnable" seed="1415833828" result="Passed" start-time="2026-10-27 12:28:55Z" end-time="2026-10-27 12:29:01Z" duration="5.570849" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1014" name="CommandDeckShowsOnlyUnlockedPortraitCardsInOneRow" fullname="LegionIntegrationTests.CommandDeckShowsOnlyUnlockedPortraitCardsInOneRow" methodname="CommandDeckShowsOnlyUnlockedPortraitCardsInOneRow" classname="LegionIntegrationTests" runstate="Runnable" seed="811278721" result="Passed" start-time="2026-10-27 12:29:01Z" end-time="2026-10-27 12:29:09Z" duration="8.224620" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1011" name="CommandResearchGachaAndSlotExpansionUseResourcesAndGates" fullname="LegionIntegrationTests.CommandResearchGachaAndSlotExpansionUseResourcesAndGates" methodname="CommandResearchGachaAndSlotExpansionUseResourcesAndGates" classname="LegionIntegrationTests" runstate="Runnable" seed="375400942" result="Passed" start-time="2026-10-27 12:29:09Z" end-time="2026-10-27 12:29:13Z" duration="4.008123" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1018" name="CommerceRewardsAreRandomIdempotentAndTenDrawsAreDiscounted" fullname="LegionIntegrationTests.CommerceRewardsAreRandomIdempotentAndTenDrawsAreDiscounted" methodname="CommerceRewardsAreRandomIdempotentAndTenDrawsAreDiscounted" classname="LegionIntegrationTests" runstate="Runnable" seed="303613520" result="Passed" start-time="2026-10-27 12:29:13Z" end-time="2026-10-27 12:29:17Z" duration="4.243038" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1022" name="ConsecutiveAdsRetainProgressAndIgnoreDuplicateCallbacks" fullname="LegionIntegrationTests.ConsecutiveAdsRetainProgressAndIgnoreDuplicateCallbacks" methodname="ConsecutiveAdsRetainProgressAndIgnoreDuplicateCallbacks" classname="LegionIntegrationTests" runstate="Runnable" seed="748728467" result="Passed" start-time="2026-10-27 12:29:17Z" end-time="2026-10-27 12:29:21Z" duration="3.507277" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="DesktopF1ActuallyGrantsResourcesThroughInput" fullname="LegionIntegrationTests.DesktopF1ActuallyGrantsResourcesThroughInput" methodname="DesktopF1ActuallyGrantsResourcesThroughInput" classname="LegionIntegrationTests" runstate="Runnable" seed="1423274968" result="Passed" start-time="2026-10-27 12:29:21Z" end-time="2026-10-27 12:29:24Z" duration="3.227831" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="DesktopF2ClearsResourcesWithoutResettingGrowthAndRestartsStaminaRecovery" fullname="LegionIntegrationTests.DesktopF2ClearsResourcesWithoutResettingGrowthAndRestartsStaminaRecovery" methodname="DesktopF2ClearsResourcesWithoutResettingGrowthAndRestartsStaminaRecovery" classname="LegionIntegrationTests" runstate="Runnable" seed="1419563147" result="Passed" start-time="2026-10-27 12:29:24Z" end-time="2026-10-27 12:29:27Z" duration="3.273833" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1017" name="DesktopF3ResetsProgressAndSafelyLeavesPausedBattle" fullname="LegionIntegrationTests.DesktopF3ResetsProgressAndSafelyLeavesPausedBattle" methodname="DesktopF3ResetsProgressAndSafelyLeavesPausedBattle" classname="LegionIntegrationTests" runstate="Runnable" seed="800625880" result="Passed" start-time="2026-10-27 12:29:27Z" end-time="2026-10-27 12:29:33Z" duration="5.595456" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1016" name="DesktopF3WaitsUntilSceneTransitionFinishes" fullname="LegionIntegrationTests.DesktopF3WaitsUntilSceneTransitionFinishes" methodname="DesktopF3WaitsUntilSceneTransitionFinishes" classname="LegionIntegrationTests" runstate="Runnable" seed="1954034985" result="Passed" start-time="2026-10-27 12:29:33Z" end-time="2026-10-27 12:29:37Z" duration="4.664916" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1025" name="DeveloperNCompletesNewestStageAndUnlocksTheNext" fullname="LegionIntegrationTests.DeveloperNCompletesNewestStageAndUnlocksTheNext" methodname="DeveloperNCompletesNewestStageAndUnlocksTheNext" classname="LegionIntegrationTests" runstate="Runnable" seed="240701531" result="Passed" start-time="2026-10-27 12:29:37Z" end-time="2026-10-27 12:29:42Z" duration="4.465057" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1021" name="EnhancementGrowthAllowsRepeatedUpgradesAndCommandGrowthCannotExceedTwentyPercent" fullname="LegionIntegrationTests.EnhancementGrowthAllowsRepeatedUpgradesAndCommandGrowthCannotExceedTwentyPercent" methodname="EnhancementGrowthAllowsRepeatedUpgradesAndCommandGrowthCannotExceedTwentyPercent" classname="LegionIntegrationTests" runstate="Runnable" seed="691704536" result="Passed" start-time="2026-10-27 12:29:42Z" end-time="2026-10-27 12:29:46Z" duration="3.698203" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1026" name="ExpeditionRequiresConfirmationAndSupplyOwnsSettings" fullname="LegionIntegrationTests.ExpeditionRequiresConfirmationAndSupplyOwnsSettings" methodname="ExpeditionRequiresConfirmationAndSupplyOwnsSettings" classname="LegionIntegrationTests" runstate="Runnable" seed="569032888" result="Passed" start-time="2026-10-27 12:29:46Z" end-time="2026-10-27 12:29:49Z" duration="3.583375" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="HourlyShopAndAdRefreshCannotBeDuplicatedOrRolledBack" fullname="LegionIntegrationTests.HourlyShopAndAdRefreshCannotBeDuplicatedOrRolledBack" methodname="HourlyShopAndAdRefreshCannotBeDuplicatedOrRolledBack" classname="LegionIntegrationTests" runstate="Runnable" seed="1461743627" result="Passed" start-time="2026-10-27 12:29:49Z" end-time="2026-10-27 12:29:53Z" duration="4.166990" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1024" name="InfiniteTerrainRecyclesAndHealingCreatesGreenFeedback" fullname="LegionIntegrationTests.InfiniteTerrainRecyclesAndHealingCreatesGreenFeedback" methodname="InfiniteTerrainRecyclesAndHealingCreatesGreenFeedback" classname="LegionIntegrationTests" runstate="Runnable" seed="256546636" result="Passed" start-time="2026-10-27 12:29:53Z" end-time="2026-10-27 12:29:58Z" duration="4.430673" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="NewFocusCommandCanBeUnlockedAndAppearsInResearchWithFixedBait" fullname="LegionIntegrationTests.NewFocusCommandCanBeUnlockedAndAppearsInResearchWithFixedBait" methodname="NewFocusCommandCanBeUnlockedAndAppearsInResearchWithFixedBait" classname="LegionIntegrationTests" runstate="Runnable" seed="1318968889" result="Passed" start-time="2026-10-27 12:29:58Z" end-time="2026-10-27 12:30:01Z" duration="3.392627" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="ProtectionFieldsRenderOnlyForLivingShieldUnitsAndStayFixedOutsideGrowth" fullname="LegionIntegrationTests.ProtectionFieldsRenderOnlyForLivingShieldUnitsAndStayFixedOutsideGrowth" methodname="ProtectionFieldsRenderOnlyForLivingShieldUnitsAndStayFixedOutsideGrowth" classname="LegionIntegrationTests" runstate="Runnable" seed="1533265445" result="Passed" start-time="2026-10-27 12:30:01Z" end-time="2026-10-27 12:30:05Z" duration="4.377344" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="RarityWarningsAndContinuousResearchShowActualCountsWithoutVisibleCap" fullname="LegionIntegrationTests.RarityWarningsAndContinuousResearchShowActualCountsWithoutVisibleCap" methodname="RarityWarningsAndContinuousResearchShowActualCountsWithoutVisibleCap" classname="LegionIntegrationTests" runstate="Runnable" seed="1351024396" result="Passed" start-time="2026-10-27 12:30:05Z" end-time="2026-10-27 12:30:13Z" duration="7.474211" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="SceneEntryAimAndManualPauseReleaseTheirOwners" fullname="LegionIntegrationTests.SceneEntryAimAndManualPauseReleaseTheirOwners" methodname="SceneEntryAimAndManualPauseReleaseTheirOwners" classname="LegionIntegrationTests" runstate="Runnable" seed="2084659673" result="Passed" start-time="2026-10-27 12:30:13Z" end-time="2026-10-27 12:30:18Z" duration="5.071316" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1012" name="SettingsOwnTheirPauseAndCameraSliderClosesCleanly" fullname="LegionIntegrationTests.SettingsOwnTheirPauseAndCameraSliderClosesCleanly" methodname="SettingsOwnTheirPauseAndCameraSliderClosesCleanly" classname="LegionIntegrationTests" runstate="Runnable" seed="1939769143" result="Passed" start-time="2026-10-27 12:30:18Z" end-time="2026-10-27 12:30:21Z" duration="3.378131" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1006" name="SettlementsAndDailySweepAreIdempotentWithFractionCarry" fullname="LegionIntegrationTests.SettlementsAndDailySweepAreIdempotentWithFractionCarry" methodname="SettlementsAndDailySweepAreIdempotentWithFractionCarry" classname="LegionIntegrationTests" runstate="Runnable" seed="1672465783" result="Passed" start-time="2026-10-27 12:30:21Z" end-time="2026-10-27 12:30:26Z" duration="4.799825" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1019" name="SweepsAllowThreeFreeAndSevenVoucherAttemptsWithoutBlindBoxes" fullname="LegionIntegrationTests.SweepsAllowThreeFreeAndSevenVoucherAttemptsWithoutBlindBoxes" methodname="SweepsAllowThreeFreeAndSevenVoucherAttemptsWithoutBlindBoxes" classname="LegionIntegrationTests" runstate="Runnable" seed="617852073" result="Passed" start-time="2026-10-27 12:30:26Z" end-time="2026-10-27 12:30:31Z" duration="5.266341" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1009" name="TasksChestsAndDiamondFirstClearsCannotBeClaimedTwice" fullname="LegionIntegrationTests.TasksChestsAndDiamondFirstClearsCannotBeClaimedTwice" methodname="TasksChestsAndDiamondFirstClearsCannotBeClaimedTwice" classname="LegionIntegrationTests" runstate="Runnable" seed="598261091" result="Passed" start-time="2026-10-27 12:30:31Z" end-time="2026-10-27 12:30:36Z" duration="4.188287" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="VictoryOpensResultOnceAndSceneExitUnpauses" fullname="LegionIntegrationTests.VictoryOpensResultOnceAndSceneExitUnpauses" methodname="VictoryOpensResultOnceAndSceneExitUnpauses" classname="LegionIntegrationTests" runstate="Runnable" seed="186092042" result="Passed" start-time="2026-10-27 12:30:36Z" end-time="2026-10-27 12:30:41Z" duration="5.692649" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

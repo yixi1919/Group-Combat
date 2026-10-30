@@ -1,0 +1,211 @@
+{
+  "startingCoins": 40,
+  "killCoins": 3,
+  "summonedKillCoins": 1,
+  "eliteKillCoins": 35,
+  "bossKillCoins": 100,
+  "prices": [
+    {
+      "id": "C01",
+      "coins": 24
+    },
+    {
+      "id": "C02",
+      "coins": 18
+    },
+    {
+      "id": "C03",
+      "coins": 30
+    },
+    {
+      "id": "C04",
+      "coins": 32
+    },
+    {
+      "id": "C05",
+      "coins": 28
+    },
+    {
+      "id": "C06",
+      "coins": 26
+    },
+    {
+      "id": "C08",
+      "coins": 22
+    },
+    {
+      "id": "C09",
+      "coins": 26
+    },
+    {
+      "id": "C10",
+      "coins": 30
+    },
+    {
+      "id": "C11",
+      "coins": 34
+    },
+    {
+      "id": "C12",
+      "coins": 22
+    },
+    {
+      "id": "C13",
+      "coins": 26
+    },
+    {
+      "id": "C14",
+      "coins": 30
+    },
+    {
+      "id": "C15",
+      "coins": 32
+    },
+    {
+      "id": "C16",
+      "coins": 22
+    },
+    {
+      "id": "C17",
+      "coins": 26
+    },
+    {
+      "id": "C18",
+      "coins": 30
+    },
+    {
+      "id": "C19",
+      "coins": 33
+    },
+    {
+      "id": "C20",
+      "coins": 18
+    },
+    {
+      "id": "C21",
+      "coins": 23
+    },
+    {
+      "id": "C22",
+      "coins": 28
+    },
+    {
+      "id": "C23",
+      "coins": 33
+    },
+    {
+      "id": "C24",
+      "coins": 38
+    },
+    {
+      "id": "C25",
+      "coins": 14
+    },
+    {
+      "id": "C26",
+      "coins": 12
+    },
+    {
+      "id": "C27",
+      "coins": 33
+    },
+    {
+      "id": "C28",
+      "coins": 18
+    },
+    {
+      "id": "L01",
+      "coins": 75
+    },
+    {
+      "id": "L02",
+      "coins": 75
+    },
+    {
+      "id": "L03",
+      "coins": 75
+    },
+    {
+      "id": "L04",
+      "coins": 75
+    },
+    {
+      "id": "C29",
+      "coins": 26
+    },
+    {
+      "id": "C30",
+      "coins": 28
+    },
+    {
+      "id": "C31",
+      "coins": 34
+    },
+    {
+      "id": "C32",
+      "coins": 24
+    },
+    {
+      "id": "C33",
+      "coins": 65
+    },
+    {
+      "id": "C34",
+      "coins": 55
+    },
+    {
+      "id": "C35",
+      "coins": 33
+    },
+    {
+      "id": "C36",
+      "coins": 25
+    },
+    {
+      "id": "C37",
+      "coins": 70
+    },
+    {
+      "id": "C38",
+      "coins": 28
+    },
+    {
+      "id": "C39",
+      "coins": 34
+    },
+    {
+      "id": "C40",
+      "coins": 60
+    },
+    {
+      "id": "F01",
+      "coins": 18
+    },
+    {
+      "id": "F02",
+      "coins": 12
+    },
+    {
+      "id": "F03",
+      "coins": 15
+    },
+    {
+      "id": "X01",
+      "coins": 75
+    },
+    {
+      "id": "X02",
+      "coins": 75
+    },
+    {
+      "id": "X03",
+      "coins": 75
+    },
+    {
+      "id": "C41",
+      "coins": 30
+    }
+  ],
+  "priceMultiplier": 1.44,
+  "itemPriceScale": 2
+}

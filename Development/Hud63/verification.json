@@ -1,0 +1,25 @@
+{
+  "homeSceneUnchanged": true,
+  "affordableColor": "#63ED80",
+  "unaffordableColor": "#FF474D",
+  "visibleSlotScenarios": [
+    3,
+    8
+  ],
+  "priceRenderSizes": [
+    "540x960",
+    "360x800",
+    "540x1170",
+    "768x1024"
+  ],
+  "hudRenderSizes": [
+    "540x960",
+    "360x800"
+  ],
+  "priceScale": "140%",
+  "playmode": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  }
+}

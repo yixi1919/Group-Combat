@@ -1,0 +1,16 @@
+LegionIntegrationTests.DeathBurstAIsBoundToActualSmallEnemyDeathsAndFreezesWithPause
+  Expected: String starting with "Burst"
+  But was:  "Ground"
+
+at LegionIntegrationTests+<DeathBurstAIsBoundToActualSmallEnemyDeathsAndFreezesWithPause>d__19.MoveNext () [0x00264] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\PlayMode\LegionIntegrationTests.cs:150
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+
+LegionIntegrationTests
+One or more child tests had errors
+
+D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Legion.PlayTests.dll
+One or more child tests had errors
+
+军团幸存者
+One or more child tests had errors
+

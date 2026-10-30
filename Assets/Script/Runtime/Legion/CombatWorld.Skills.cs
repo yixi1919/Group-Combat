@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using UnityEngine;
 namespace Legion
 {
@@ -9,7 +9,7 @@ namespace Legion
         {
             foreach(var h in Hazards)if(!h.active)
             {
-                h.active=true;h.executed=false;h.id=++nextHazardId;h.sourceSlot=source.slot;h.sourceGeneration=source.generation;h.kind=kind;h.geometry=geometry;h.start=GameTime;h.trigger=GameTime+warning*(source.IsBoss&&Stage.index<2?2:1);h.end=h.trigger+duration;h.groupId=group==0?h.id:group;Array.Clear(h.hits,0,h.hits.Length);
+                h.active=true;h.executed=false;h.fading=false;h.fadeStarted=h.fraction=0;h.id=++nextHazardId;h.sourceSlot=source.slot;h.sourceGeneration=source.generation;h.kind=kind;h.geometry=geometry;h.start=GameTime;h.trigger=GameTime+warning*(source.IsBoss&&Stage.index<2?2:1);h.end=h.trigger+duration;h.groupId=group==0?h.id:group;Array.Clear(h.hits,0,h.hits.Length);
                 TraceEvent("warning",source.definition.id+";"+kind+";x="+geometry.origin.x+";y="+geometry.origin.y);return h;
             }
             TraceEvent("capacity","hazard capacity; skill deferred");return null;
@@ -54,7 +54,8 @@ namespace Legion
             if(GameTime>=u.nextSummon&&(hive||u.hp<u.maxHp*0.5f))
             {
                 int existing=0;foreach(var child in Entities)if(child.Alive&&child.summonerId==u.entityId)existing++;
-                for(int i=0;i<(hive?4:2)&&existing<(hive?12:160);i++,existing++)Spawn(Config.Unit(hive?"E01":"E02"),u.position+new Vector2(i-1.5f,-1.5f),true,u.entityId);
+                for(int i=0;i<(hive?4:2)&&existing<(hive?12:160);i++,existing++)
+                {var summoned=PickScheduledEnemy();if(summoned!=null)SpawnScheduled(summoned,u.position+new Vector2(i-1.5f,-1.5f),true,u.entityId);}
                 u.nextSummon=GameTime+(hive?20:18);
             }
         }
@@ -62,17 +63,18 @@ namespace Legion
         {
             foreach(var h in Hazards)if(h.active)
             {
+                if(h.kind==HazardKind.Spore){SporeTick(h);continue;}
                 var source=Entities[h.sourceSlot];
                 if(!source.Alive||source.generation!=h.sourceGeneration){h.active=false;continue;}
                 if(source.frozenUntil>GameTime&&h.kind==HazardKind.Bomber){h.trigger+=dt;h.end+=dt;continue;}
                 if(GameTime<h.trigger)continue;
                 if(h.kind==HazardKind.Entrance){h.active=false;continue;}
-                if(h.kind==HazardKind.Bomber){source.deathExplosionTriggered=true;Detonate(source,source.attack*10,1.8f,true);source.summoned=true;source.hp=0;h.active=false;h.executed=true;continue;}
+                if(h.kind==HazardKind.Bomber){source.deathExplosionTriggered=true;Detonate(source,source.attack*10,BomberExplosionRadius,true);source.summoned=true;source.hp=0;h.active=false;h.executed=true;continue;}
                 if(h.kind==HazardKind.Charge)source.position=SafePosition(h.geometry.origin+h.geometry.direction.normalized*h.geometry.length*Mathf.Clamp01((GameTime-h.trigger)/0.6f));
                 foreach(var target in Entities)if(target.Alive&&!target.IsEnemy&&!target.isDecoy&&h.geometry.Contains(target.position))
                 {
                     if(h.kind==HazardKind.Poison)
-                    {if(GameTime-target.poisonLastHit<1)continue;target.poisonLastHit=GameTime;QueueDamage(target,source,4*Mathf.Sqrt(Stage.multiplier)*EnemyDamageScale,DamageKind.Explosive,false,true);}
+                    {if(GameTime-target.poisonLastHit<1)continue;target.poisonLastHit=GameTime;QueueDamage(target,source,4*Mathf.Sqrt(Stage.multiplier)*EnemyDamageScale*EnemyStrength,DamageKind.Explosive,false,true);}
                     else
                     {
                         if(h.hits[target.slot])continue;
@@ -80,7 +82,7 @@ namespace Legion
                         if(h.kind==HazardKind.Artillery&&target.lastAreaGroup==h.groupId)continue;
                         if(h.kind==HazardKind.Artillery)target.lastAreaGroup=h.groupId;
                         float amount=h.kind==HazardKind.Bomber?source.attack:h.kind==HazardKind.Charge?22:18;
-                        if(h.kind!=HazardKind.Bomber)amount*=Mathf.Sqrt(Stage.multiplier)*EnemyDamageScale;
+                        if(h.kind!=HazardKind.Bomber)amount*=Mathf.Sqrt(Stage.multiplier)*EnemyDamageScale*EnemyStrength;
                         QueueDamage(target,source,amount,h.kind==HazardKind.Charge?DamageKind.Piercing:DamageKind.Explosive,h.kind==HazardKind.Artillery,true);
                         if(h.kind==HazardKind.Charge||h.kind==HazardKind.Artillery||h.kind==HazardKind.Acid)KnockBack(target,h.kind==HazardKind.Charge?source.position:h.geometry.origin);
                     }

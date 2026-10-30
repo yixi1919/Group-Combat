@@ -1,0 +1,2 @@
+PASS: near/far, instant camera update, header hit exclusion, movement blocked while dragging
+PASS: near/far, instant camera update, header hit exclusion, movement blocked while dragging

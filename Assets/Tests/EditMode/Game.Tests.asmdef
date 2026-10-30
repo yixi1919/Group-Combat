@@ -1,7 +1,7 @@
 {
   "name": "Game.Tests",
   "rootNamespace": "",
-  "references": ["Game.Runtime"],
+  "references": ["Game.Runtime", "Unity.TextMeshPro", "Unity.ugui"],
   "includePlatforms": ["Editor"],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
@@ -13,3 +13,4 @@
   "optionalUnityReferences": ["TestAssemblies"],
   "noEngineReferences": false
 }
+

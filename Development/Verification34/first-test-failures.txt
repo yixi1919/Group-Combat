@@ -1,0 +1,15 @@
+LegionRulesTests.BomberExplodesOnContactWithoutWarningOrDoubleDetonation
+  Expected: greater than or equal to 1
+  But was:  0
+
+at LegionRulesTests.BomberExplodesOnContactWithoutWarningOrDoubleDetonation () [0x00159] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:40
+
+LegionRulesTests
+One or more child tests had errors
+
+D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Game.Tests.dll
+One or more child tests had errors
+
+军团幸存者
+One or more child tests had errors
+

@@ -1,7 +1,7 @@
 using UnityEngine;
 namespace Legion
 {
-    public enum SkillShape { Circle, Sector, Rectangle }
+    public enum SkillShape { Circle, Sector, Rectangle, Ellipse }
     public struct SkillGeometry
     {
         public SkillShape shape;
@@ -10,14 +10,17 @@ namespace Legion
         public bool Contains(Vector2 point)
         {
             var delta=point-origin;
+            if(shape==SkillShape.Ellipse)return radius>0&&width>0&&delta.x*delta.x/(radius*radius)+delta.y*delta.y/(width*width)<=1.00001f;
             if(shape==SkillShape.Circle) return delta.sqrMagnitude<=radius*radius+0.00001f;
             var forward=direction.sqrMagnitude>0?direction.normalized:Vector2.down;
+
             if(shape==SkillShape.Sector) return delta.sqrMagnitude<=radius*radius+0.00001f && (delta.sqrMagnitude<0.00001f || Vector2.Dot(delta.normalized,forward)>=Mathf.Cos(angle*0.5f*Mathf.Deg2Rad)-0.00001f);
             float along=Vector2.Dot(delta,forward),across=Vector2.Dot(delta,new Vector2(-forward.y,forward.x));
             return along>=0 && along<=length && Mathf.Abs(across)<=width*0.5f;
         }
         public int Outline(Vector3[] points, float progress=1f)
         {
+            if(shape==SkillShape.Ellipse){for(int i=0;i<=48;i++){float a=i*Mathf.PI/24;points[i]=origin+new Vector2(Mathf.Cos(a)*radius,Mathf.Sin(a)*width);}return 49;}
             var forward=direction.sqrMagnitude>0?direction.normalized:Vector2.down;
             if(shape==SkillShape.Rectangle)
             {
@@ -34,7 +37,7 @@ namespace Legion
             return index;
         }
     }
-    public enum HazardKind { Entrance, Acid, Poison, Charge, Artillery, Bomber }
+    public enum HazardKind { Entrance, Acid, Poison, Charge, Artillery, Bomber, Spore }
     public sealed class HazardRuntime
     {
         public bool active, executed;
@@ -42,6 +45,8 @@ namespace Legion
         public HazardKind kind;
         public SkillGeometry geometry;
         public float start, trigger, end;
+        public float fraction,fadeStarted;
+        public bool fading;
         public readonly bool[] hits;
         public HazardRuntime(int entityCapacity) { hits=new bool[entityCapacity]; }
     }
@@ -53,5 +58,7 @@ namespace Legion
         public float speed, attack, heavyBonus, radius, expires;
         public DamageKind kind;
         public UnitDefinitionSO sourceDefinition;
+        public bool linear;
+        public float spawned;
     }
 }

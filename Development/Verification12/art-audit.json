@@ -1,0 +1,155 @@
+{
+    "count": 15,
+    "units": [
+        {
+            "id": "U01",
+            "spriteGuid": "491b4666dd375fa4d93969bbc51598d9",
+            "prefabGuid": "235abde3e3d9ed647a9107aa3dcbdec9",
+            "textureWidth": 128,
+            "textureHeight": 102,
+            "bodyScale": 1.0,
+            "pivotX": 0.5331432819366455,
+            "pivotY": 0.10251479595899582
+        },
+        {
+            "id": "U02",
+            "spriteGuid": "9030c99137633af428f114390774c0f1",
+            "prefabGuid": "9a2a7e979152ed34c83d795d780808ea",
+            "textureWidth": 128,
+            "textureHeight": 128,
+            "bodyScale": 1.0,
+            "pivotX": 0.5386762619018555,
+            "pivotY": 0.14569036662578584
+        },
+        {
+            "id": "U03",
+            "spriteGuid": "4f82ea67e1c13994c9a4b1178d692942",
+            "prefabGuid": "5b9121b10d8fdc344a396fc8620e3397",
+            "textureWidth": 128,
+            "textureHeight": 85,
+            "bodyScale": 1.0,
+            "pivotX": 0.5608723759651184,
+            "pivotY": 0.0625
+        },
+        {
+            "id": "U04",
+            "spriteGuid": "e3730c356df226d45a9b50bf0a00f58e",
+            "prefabGuid": "5b766a46e48fce142b8e9f8b5b519899",
+            "textureWidth": 128,
+            "textureHeight": 117,
+            "bodyScale": 1.0,
+            "pivotX": 0.4916158616542816,
+            "pivotY": 0.07286835461854935
+        },
+        {
+            "id": "U05",
+            "spriteGuid": "c73d8be712de8f84b9f244656bfe648c",
+            "prefabGuid": "2289fd47e9e291c429f77f4199034299",
+            "textureWidth": 128,
+            "textureHeight": 128,
+            "bodyScale": 1.0,
+            "pivotX": 0.5019935965538025,
+            "pivotY": 0.1650717705488205
+        },
+        {
+            "id": "U06",
+            "spriteGuid": "18095958938e58248ad6941a74747df8",
+            "prefabGuid": "4e6bb966a46e9ff439730a6302b9e8aa",
+            "textureWidth": 128,
+            "textureHeight": 102,
+            "bodyScale": 1.0,
+            "pivotX": 0.5688302516937256,
+            "pivotY": 0.06470035016536713
+        },
+        {
+            "id": "E01",
+            "spriteGuid": "000cedb09f5bec94382c3c50a68ad6b2",
+            "prefabGuid": "455af99428f0c4249b4cdacababe59cd",
+            "textureWidth": 128,
+            "textureHeight": 85,
+            "bodyScale": 1.0,
+            "pivotX": 0.5009765625,
+            "pivotY": 0.1815013587474823
+        },
+        {
+            "id": "E02",
+            "spriteGuid": "fd691ba3d7bcb9443b677035cecf2cba",
+            "prefabGuid": "3541cfbd7f53ce64baa58f2fd096eee2",
+            "textureWidth": 128,
+            "textureHeight": 85,
+            "bodyScale": 1.0,
+            "pivotX": 0.5089049339294434,
+            "pivotY": 0.09937820583581925
+        },
+        {
+            "id": "E03",
+            "spriteGuid": "7cf0d91a23c04b04caec0100710566b6",
+            "prefabGuid": "7bf7e3dd305c1db4eb79b9ecbb5ed932",
+            "textureWidth": 128,
+            "textureHeight": 98,
+            "bodyScale": 1.0,
+            "pivotX": 0.518841564655304,
+            "pivotY": 0.059198543429374698
+        },
+        {
+            "id": "E04",
+            "spriteGuid": "5cee0d9f17abc8c48a4c26ad508d810b",
+            "prefabGuid": "ce885b062a639374caa3f0f4a545660c",
+            "textureWidth": 128,
+            "textureHeight": 102,
+            "bodyScale": 1.0,
+            "pivotX": 0.5274607539176941,
+            "pivotY": 0.10160427540540695
+        },
+        {
+            "id": "E05",
+            "spriteGuid": "813f48ed57371874191476aa1b6d2e77",
+            "prefabGuid": "53bb94d45e9e3cd4ebd95501b1d03bca",
+            "textureWidth": 128,
+            "textureHeight": 102,
+            "bodyScale": 1.0,
+            "pivotX": 0.5021398067474365,
+            "pivotY": 0.09881840646266937
+        },
+        {
+            "id": "B01",
+            "spriteGuid": "a46a1568dcfce604793874e777829287",
+            "prefabGuid": "1acbaf1725cd67a408866b005e065b5f",
+            "textureWidth": 256,
+            "textureHeight": 171,
+            "bodyScale": 1.0,
+            "pivotX": 0.5014050006866455,
+            "pivotY": 0.03515625
+        },
+        {
+            "id": "B02",
+            "spriteGuid": "4ec6611be93bc6b40938efc70a25b32a",
+            "prefabGuid": "96247c6a786a9194bb3297004db17589",
+            "textureWidth": 256,
+            "textureHeight": 171,
+            "bodyScale": 1.0,
+            "pivotX": 0.5026041865348816,
+            "pivotY": 0.03125
+        },
+        {
+            "id": "E06",
+            "spriteGuid": "947dd1f9a2fdcdc408cb4882ea7f680a",
+            "prefabGuid": "67214d7a0a4d8db4f9a41d6fdb0fd85a",
+            "textureWidth": 128,
+            "textureHeight": 85,
+            "bodyScale": 1.0,
+            "pivotX": 0.5467662811279297,
+            "pivotY": 0.0599655918776989
+        },
+        {
+            "id": "U07",
+            "spriteGuid": "72ae39623e7378046b199007491617c5",
+            "prefabGuid": "3cbcd3b62613c064cb7c450c0fb2aa3b",
+            "textureWidth": 128,
+            "textureHeight": 107,
+            "bodyScale": 1.0,
+            "pivotX": 0.5,
+            "pivotY": 0.0585152842104435
+        }
+    ]
+}

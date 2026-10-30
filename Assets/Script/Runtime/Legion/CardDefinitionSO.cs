@@ -21,6 +21,7 @@ namespace Legion
         public bool rare;
         public int weight, maxStacks, requiredCount;
         public CardEffectDefinition[] effects;
-        public bool FixedEnhancement=>id=="C33"||id=="C34";
+        public bool SupportsRarity(CardRarity rarity)=>category==CardCategory.Legendary||FixedEnhancement?rarity==CardRarity.Legendary:category==CardCategory.Recruit||category==CardCategory.Command?rarity!=CardRarity.Legendary:true;
+        public bool FixedEnhancement=>id=="C33"||id=="C34"||id=="C37"||id=="C42";
     }
 }

@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="121" result="Passed" total="121" passed="121" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:02:09Z" duration="60.2140695">
+  <test-suite type="TestSuite" id="1146" name="军团幸存者" fullname="军团幸存者" runstate="Runnable" testcasecount="121" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:02:09Z" duration="60.214070" total="121" passed="121" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1286" name="Game.Tests.dll" fullname="D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Game.Tests.dll" runstate="Runnable" testcasecount="121" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:02:09Z" duration="60.193139" total="121" passed="121" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1147" name="CoreDataTests" fullname="CoreDataTests" classname="CoreDataTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:01:08Z" duration="0.031629" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1148" name="NewSettingsHaveSafeDefaults" fullname="CoreDataTests.NewSettingsHaveSafeDefaults" methodname="NewSettingsHaveSafeDefaults" classname="CoreDataTests" runstate="Runnable" seed="475257307" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:01:08Z" duration="0.012403" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1149" name="PlayerSaveDataStartsAtCurrentSchemaVersion" fullname="CoreDataTests.PlayerSaveDataStartsAtCurrentSchemaVersion" methodname="PlayerSaveDataStartsAtCurrentSchemaVersion" classname="CoreDataTests" runstate="Runnable" seed="1339290607" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:01:08Z" duration="0.001063" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1150" name="DefenseCommandTests" fullname="DefenseCommandTests" classname="DefenseCommandTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:01:09Z" duration="0.092056" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1156" name="BaitRedirectsRangedEnemiesToShieldsAndStillRespectsProjectionDecoys" fullname="DefenseCommandTests.BaitRedirectsRangedEnemiesToShieldsAndStillRespectsProjectionDecoys" methodname="BaitRedirectsRangedEnemiesToShieldsAndStillRespectsProjectionDecoys" classname="DefenseCommandTests" runstate="Runnable" seed="1017899012" result="Passed" start-time="2026-10-21 07:01:08Z" end-time="2026-10-21 07:01:09Z" duration="0.059022" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1159" name="ExistingTwelveCommandSaveMigratesWithoutLosingGrowth" fullname="DefenseCommandTests.ExistingTwelveCommandSaveMigratesWithoutLosingGrowth" methodname="ExistingTwelveCommandSaveMigratesWithoutLosingGrowth" classname="DefenseCommandTests" runstate="Runnable" seed="1864464432" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002777" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1157" name="FocusFireExtendsSniperRangePrioritizesDangerAndExpires" fullname="DefenseCommandTests.FocusFireExtendsSniperRangePrioritizesDangerAndExpires" methodname="FocusFireExtendsSniperRangePrioritizesDangerAndExpires" classname="DefenseCommandTests" runstate="Runnable" seed="1075330936" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.003395" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1158" name="FocusFireWithoutSnipersDoesNotConsumeCardAndCapsGrowthAtTwentyPercent" fullname="DefenseCommandTests.FocusFireWithoutSnipersDoesNotConsumeCardAndCapsGrowthAtTwentyPercent" methodname="FocusFireWithoutSnipersDoesNotConsumeCardAndCapsGrowthAtTwentyPercent" classname="DefenseCommandTests" runstate="Runnable" seed="1282696870" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.004833" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1163" name="KilledAndNaturalBombersBothUseTenfoldBlastDamage" fullname="DefenseCommandTests.KilledAndNaturalBombersBothUseTenfoldBlastDamage" classname="DefenseCommandTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.006503" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1161" name="KilledAndNaturalBombersBothUseTenfoldBlastDamage(False)" fullname="DefenseCommandTests.KilledAndNaturalBombersBothUseTenfoldBlastDamage(False)" methodname="KilledAndNaturalBombersBothUseTenfoldBlastDamage" classname="DefenseCommandTests" runstate="Runnable" seed="102614325" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002988" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1162" name="KilledAndNaturalBombersBothUseTenfoldBlastDamage(True)" fullname="DefenseCommandTests.KilledAndNaturalBombersBothUseTenfoldBlastDamage(True)" methodname="KilledAndNaturalBombersBothUseTenfoldBlastDamage" classname="DefenseCommandTests" runstate="Runnable" seed="25617793" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000716" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-suite type="ParameterizedMethod" id="1155" name="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" fullname="DefenseCommandTests.ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" classname="DefenseCommandTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.009855" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1151" name="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(1.0f,0.0f)" fullname="DefenseCommandTests.ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(1.0f,0.0f)" methodname="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" classname="DefenseCommandTests" runstate="Runnable" seed="343967995" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.006277" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1152" name="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(-1.0f,0.0f)" fullname="DefenseCommandTests.ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(-1.0f,0.0f)" methodname="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" classname="DefenseCommandTests" runstate="Runnable" seed="1880052502" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000667" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1153" name="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(0.0f,1.0f)" fullname="DefenseCommandTests.ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(0.0f,1.0f)" methodname="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" classname="DefenseCommandTests" runstate="Runnable" seed="1663075925" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000543" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1154" name="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(0.0f,-1.0f)" fullname="DefenseCommandTests.ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing(0.0f,-1.0f)" methodname="ShieldAttacksEnemiesFromAnyDirectionWithoutAdvancing" classname="DefenseCommandTests" runstate="Runnable" seed="1674936879" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000485" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1160" name="SmallFootDisksAllowCloserPackingAndCompactFormation" fullname="DefenseCommandTests.SmallFootDisksAllowCloserPackingAndCompactFormation" methodname="SmallFootDisksAllowCloserPackingAndCompactFormation" classname="DefenseCommandTests" runstate="Runnable" seed="583803323" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001659" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1164" name="ExpansionCombatTests" fullname="ExpansionCombatTests" classname="ExpansionCombatTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.066229" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1172" name="BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage" fullname="ExpansionCombatTests.BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage" methodname="BlastResistanceReducesExplosionDamageWithoutReducingKineticDamage" classname="ExpansionCombatTests" runstate="Runnable" seed="1800942113" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001995" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1171" name="BomberChainReactionsDetonateEachCorpseOnlyOnce" fullname="ExpansionCombatTests.BomberChainReactionsDetonateEachCorpseOnlyOnce" methodname="BomberChainReactionsDetonateEachCorpseOnlyOnce" classname="ExpansionCombatTests" runstate="Runnable" seed="138141243" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001881" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1180" name="BossArtilleryKnocksUnitsIntoAnAirborneState" fullname="ExpansionCombatTests.BossArtilleryKnocksUnitsIntoAnAirborneState" methodname="BossArtilleryKnocksUnitsIntoAnAirborneState" classname="ExpansionCombatTests" runstate="Runnable" seed="286888555" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002623" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1176" name="EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent" fullname="ExpansionCombatTests.EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent" methodname="EnhancementAndCommandGrowthHaveSeparateCapsAndRemovedCardIsAbsent" classname="ExpansionCombatTests" runstate="Runnable" seed="119526620" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001834" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1169" name="FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported" fullname="ExpansionCombatTests.FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported" methodname="FasterSmallEnemiesAndDifferentEarlyLateMultipliersAreExported" classname="ExpansionCombatTests" runstate="Runnable" seed="2114328116" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000605" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1179" name="FirstTwoBossWarningsLastTwiceAsLong" fullname="ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong" classname="ExpansionCombatTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.004796" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1177" name="FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)" fullname="ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(0,2.4f)" methodname="FirstTwoBossWarningsLastTwiceAsLong" classname="ExpansionCombatTests" runstate="Runnable" seed="1035575569" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002972" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1178" name="FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)" fullname="ExpansionCombatTests.FirstTwoBossWarningsLastTwiceAsLong(2,1.2f)" methodname="FirstTwoBossWarningsLastTwiceAsLong" classname="ExpansionCombatTests" runstate="Runnable" seed="543875419" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000631" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1167" name="InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin" fullname="ExpansionCombatTests.InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin" methodname="InfiniteCoordinatesAndHashQueriesRemainAccurateFarFromOrigin" classname="ExpansionCombatTests" runstate="Runnable" seed="798689110" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000876" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1170" name="KilledBomberDamagesBothSidesAndFallsOffWithDistance" fullname="ExpansionCombatTests.KilledBomberDamagesBothSidesAndFallsOffWithDistance" methodname="KilledBomberDamagesBothSidesAndFallsOffWithDistance" classname="ExpansionCombatTests" runstate="Runnable" seed="1641004751" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001361" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1181" name="LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth" fullname="ExpansionCombatTests.LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth" methodname="LegacyFirstClearRepairsUnlockAndExpandsCommandArraysWithoutLosingGrowth" classname="ExpansionCombatTests" runstate="Runnable" seed="1703776017" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000584" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1168" name="MinuteHordesUseAnIndependentScheduleAndNeverAddFriends" fullname="ExpansionCombatTests.MinuteHordesUseAnIndependentScheduleAndNeverAddFriends" methodname="MinuteHordesUseAnIndependentScheduleAndNeverAddFriends" classname="ExpansionCombatTests" runstate="Runnable" seed="1629902726" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.003319" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1174" name="QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity" fullname="ExpansionCombatTests.QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity" methodname="QuickRecruitAddsTheLeastNumerousOwnedRoleAndRespectsCapacity" classname="ExpansionCombatTests" runstate="Runnable" seed="1545176156" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001194" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1184" name="QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles" fullname="ExpansionCombatTests.QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles" methodname="QuickRecruitTiesOnlyChooseAmongOwnedLeastNumerousRoles" classname="ExpansionCombatTests" runstate="Runnable" seed="1655244846" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000946" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1175" name="ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends" fullname="ExpansionCombatTests.ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends" methodname="ShieldDeathExplosionHurtsEnemiesButNotSurvivingFriends" classname="ExpansionCombatTests" runstate="Runnable" seed="664276994" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001381" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1166" name="ShieldIgnoresDistantEnemiesEvenDuringTargetLockAndReturnsToFormation" fullname="ExpansionCombatTests.ShieldIgnoresDistantEnemiesEvenDuringTargetLockAndReturnsToFormation" methodname="ShieldIgnoresDistantEnemiesEvenDuringTargetLockAndReturnsToFormation" classname="ExpansionCombatTests" runstate="Runnable" seed="2033619139" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001427" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1165" name="ShieldRejectsOutOfRangeLockedEnemyAndDoesNotChase" fullname="ExpansionCombatTests.ShieldRejectsOutOfRangeLockedEnemyAndDoesNotChase" methodname="ShieldRejectsOutOfRangeLockedEnemyAndDoesNotChase" classname="ExpansionCombatTests" runstate="Runnable" seed="1158345396" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002739" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1173" name="StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement" fullname="ExpansionCombatTests.StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement" methodname="StationingProvidesTenSecondsOfDefenseAndThirtyPercentMovement" classname="ExpansionCombatTests" runstate="Runnable" seed="2062741926" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002809" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1182" name="UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime" fullname="ExpansionCombatTests.UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime" methodname="UpgradedDecoyKeepsItsHealthAndTwentyPercentLongerLifetime" classname="ExpansionCombatTests" runstate="Runnable" seed="2028690074" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002034" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1183" name="UpgradedRallySpeedOnlyIncreasesByTwentyPercent" fullname="ExpansionCombatTests.UpgradedRallySpeedOnlyIncreasesByTwentyPercent" methodname="UpgradedRallySpeedOnlyIncreasesByTwentyPercent" classname="ExpansionCombatTests" runstate="Runnable" seed="1627682984" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.002232" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1185" name="VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip" fullname="ExpansionCombatTests.VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip" methodname="VictoryUnlockAndNewProgressSurviveAtomicSaveRoundTrip" classname="ExpansionCombatTests" runstate="Runnable" seed="1295230870" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.024460" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1186" name="LegionRulesTests" fullname="LegionRulesTests" classname="LegionRulesTests" runstate="Runnable" testcasecount="29" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:11Z" duration="2.381193" total="29" passed="29" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1209" name="ArtilleryOverlapHitsOncePerCast" fullname="LegionRulesTests.ArtilleryOverlapHitsOncePerCast" methodname="ArtilleryOverlapHitsOncePerCast" classname="LegionRulesTests" runstate="Runnable" seed="272904371" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001907" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1213" name="AtomicSaveRecoversBackupAndRejectsCorruptedChecksum" fullname="LegionRulesTests.AtomicSaveRecoversBackupAndRejectsCorruptedChecksum" methodname="AtomicSaveRecoversBackupAndRejectsCorruptedChecksum" classname="LegionRulesTests" runstate="Runnable" seed="399512957" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.021795" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1190" name="AttackSpeedAndMovementRespectCaps" fullname="LegionRulesTests.AttackSpeedAndMovementRespectCaps" methodname="AttackSpeedAndMovementRespectCaps" classname="LegionRulesTests" runstate="Runnable" seed="212739122" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000513" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1199" name="BomberKilledDuringWarningExplodesOnceWithFalloff" fullname="LegionRulesTests.BomberKilledDuringWarningExplodesOnceWithFalloff" methodname="BomberKilledDuringWarningExplodesOnceWithFalloff" classname="LegionRulesTests" runstate="Runnable" seed="1158158417" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001568" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1189" name="DamageUsesTagsArmorAndPositiveFloor" fullname="LegionRulesTests.DamageUsesTagsArmorAndPositiveFloor" methodname="DamageUsesTagsArmorAndPositiveFloor" classname="LegionRulesTests" runstate="Runnable" seed="568922220" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000432" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1201" name="EngineerAttacksOnlyWhenNoMechanicalRepairIsNeeded" fullname="LegionRulesTests.EngineerAttacksOnlyWhenNoMechanicalRepairIsNeeded" methodname="EngineerAttacksOnlyWhenNoMechanicalRepairIsNeeded" classname="LegionRulesTests" runstate="Runnable" seed="709315144" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.005120" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1187" name="ExportedConfigIsCompleteAndReferencedAssetsExist" fullname="LegionRulesTests.ExportedConfigIsCompleteAndReferencedAssetsExist" methodname="ExportedConfigIsCompleteAndReferencedAssetsExist" classname="LegionRulesTests" runstate="Runnable" seed="485428005" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.013509" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1211" name="FailedAdDoesNotConsumeAnyRoll" fullname="LegionRulesTests.FailedAdDoesNotConsumeAnyRoll" methodname="FailedAdDoesNotConsumeAnyRoll" classname="LegionRulesTests" runstate="Runnable" seed="1997899602" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001393" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1212" name="FailureRewardsRespectSixtySecondThreshold" fullname="LegionRulesTests.FailureRewardsRespectSixtySecondThreshold" methodname="FailureRewardsRespectSixtySecondThreshold" classname="LegionRulesTests" runstate="Runnable" seed="313126215" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000570" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1205" name="FullCommandSlotsCanDeclineWithoutLosingOldCommands" fullname="LegionRulesTests.FullCommandSlotsCanDeclineWithoutLosingOldCommands" methodname="FullCommandSlotsCanDeclineWithoutLosingOldCommands" classname="LegionRulesTests" runstate="Runnable" seed="1403127895" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.003824" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1193" name="FullPopulationFiltersRecruitAndPopulationCapStopsAtSixty" fullname="LegionRulesTests.FullPopulationFiltersRecruitAndPopulationCapStopsAtSixty" methodname="FullPopulationFiltersRecruitAndPopulationCapStopsAtSixty" classname="LegionRulesTests" runstate="Runnable" seed="1002526002" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001216" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1198" name="FusionFreesPopulationAndKeepsLowerParentHealthFraction" fullname="LegionRulesTests.FusionFreesPopulationAndKeepsLowerParentHealthFraction" methodname="FusionFreesPopulationAndKeepsLowerParentHealthFraction" classname="LegionRulesTests" runstate="Runnable" seed="1423046206" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.001016" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1208" name="GeometryMatchesCircleSectorAndRectangleEdges" fullname="LegionRulesTests.GeometryMatchesCircleSectorAndRectangleEdges" methodname="GeometryMatchesCircleSectorAndRectangleEdges" classname="LegionRulesTests" runstate="Runnable" seed="795988969" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:09Z" duration="0.000736" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1215" name="HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates" fullname="LegionRulesTests.HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates" methodname="HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates" classname="LegionRulesTests" runstate="Runnable" seed="1960119573" result="Passed" start-time="2026-10-21 07:01:09Z" end-time="2026-10-21 07:01:11Z" duration="2.253659" asserts="0">
+          <properties />
+          <output><![CDATA[seed=20261019 outcome=Victory time=553.95 kills=1503 peak=44 projectilePressure=0
+]]></output>
+        </test-case>
+        <test-case id="1196" name="IdenticalSeedsProduceIdenticalOffers" fullname="LegionRulesTests.IdenticalSeedsProduceIdenticalOffers" methodname="IdenticalSeedsProduceIdenticalOffers" classname="LegionRulesTests" runstate="Runnable" seed="777388569" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.008040" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1195" name="IndependentCardRngDoesNotChangeSpawnStream" fullname="LegionRulesTests.IndependentCardRngDoesNotChangeSpawnStream" methodname="IndependentCardRngDoesNotChangeSpawnStream" classname="LegionRulesTests" runstate="Runnable" seed="539090887" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.024965" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1202" name="InFlightShotStillHitsAfterItsSourceSlotIsReused" fullname="LegionRulesTests.InFlightShotStillHitsAfterItsSourceSlotIsReused" methodname="InFlightShotStillHitsAfterItsSourceSlotIsReused" classname="LegionRulesTests" runstate="Runnable" seed="1484359385" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.002394" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1188" name="InitialFormationUsesSixOfTwelvePopulation" fullname="LegionRulesTests.InitialFormationUsesSixOfTwelvePopulation" methodname="InitialFormationUsesSixOfTwelvePopulation" classname="LegionRulesTests" runstate="Runnable" seed="1273675765" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000853" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1203" name="LegendaryFallbackHasDistinctInstancesAndNoDuplicateRewardIds" fullname="LegionRulesTests.LegendaryFallbackHasDistinctInstancesAndNoDuplicateRewardIds" methodname="LegendaryFallbackHasDistinctInstancesAndNoDuplicateRewardIds" classname="LegionRulesTests" runstate="Runnable" seed="1463235771" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.003293" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1191" name="MaxHealthUpgradeOnlyFillsNewDeltaOnce" fullname="LegionRulesTests.MaxHealthUpgradeOnlyFillsNewDeltaOnce" methodname="MaxHealthUpgradeOnlyFillsNewDeltaOnce" classname="LegionRulesTests" runstate="Runnable" seed="243726082" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000913" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1197" name="MechanicalAndBiologicalCommandsHaveSeparateTargets" fullname="LegionRulesTests.MechanicalAndBiologicalCommandsHaveSeparateTargets" methodname="MechanicalAndBiologicalCommandsHaveSeparateTargets" classname="LegionRulesTests" runstate="Runnable" seed="855030961" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000824" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1204" name="MidBossLegendaryChoicePrecedesQueuedRegularLevels" fullname="LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels" methodname="MidBossLegendaryChoicePrecedesQueuedRegularLevels" classname="LegionRulesTests" runstate="Runnable" seed="1121077405" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.001182" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1194" name="MissingRequiredRoleAndCappedStacksAreFiltered" fullname="LegionRulesTests.MissingRequiredRoleAndCappedStacksAreFiltered" methodname="MissingRequiredRoleAndCappedStacksAreFiltered" classname="LegionRulesTests" runstate="Runnable" seed="713860964" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000526" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1192" name="NormalOffersHaveUniqueFamiliesAndRespectRarityCompatibility" fullname="LegionRulesTests.NormalOffersHaveUniqueFamiliesAndRespectRarityCompatibility" methodname="NormalOffersHaveUniqueFamiliesAndRespectRarityCompatibility" classname="LegionRulesTests" runstate="Runnable" seed="1827269713" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.015353" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1200" name="OldProjectileCannotDamageReusedSlot" fullname="LegionRulesTests.OldProjectileCannotDamageReusedSlot" methodname="OldProjectileCannotDamageReusedSlot" classname="LegionRulesTests" runstate="Runnable" seed="137673841" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.001307" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1206" name="OutcomeHonorsMutualKillAndSixHundredSecondBoundary" fullname="LegionRulesTests.OutcomeHonorsMutualKillAndSixHundredSecondBoundary" methodname="OutcomeHonorsMutualKillAndSixHundredSecondBoundary" classname="LegionRulesTests" runstate="Runnable" seed="287870598" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000511" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1210" name="PoolAndSpatialQueryDoNotSilentlyOverflow" fullname="LegionRulesTests.PoolAndSpatialQueryDoNotSilentlyOverflow" methodname="PoolAndSpatialQueryDoNotSilentlyOverflow" classname="LegionRulesTests" runstate="Runnable" seed="988823144" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.001763" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1214" name="ProfileRejectsInvalidProgressAndUnlocksSequentially" fullname="LegionRulesTests.ProfileRejectsInvalidProgressAndUnlocksSequentially" methodname="ProfileRejectsInvalidProgressAndUnlocksSequentially" classname="LegionRulesTests" runstate="Runnable" seed="380448223" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.000460" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1207" name="RealWorldTerminalFrameResolvesDeathsBeforeOutcome" fullname="LegionRulesTests.RealWorldTerminalFrameResolvesDeathsBeforeOutcome" methodname="RealWorldTerminalFrameResolvesDeathsBeforeOutcome" classname="LegionRulesTests" runstate="Runnable" seed="1962804345" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.001946" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1216" name="ProgressionRulesTests" fullname="ProgressionRulesTests" classname="ProgressionRulesTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:02:05Z" duration="53.607590" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1224" name="EighthCommandSlotCanCastUnlockedBombardment" fullname="ProgressionRulesTests.EighthCommandSlotCanCastUnlockedBombardment" methodname="EighthCommandSlotCanCastUnlockedBombardment" classname="ProgressionRulesTests" runstate="Runnable" seed="1857520434" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.001108" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1223" name="EightInitialUnitsFuseIntoThirdTierOnlyInsideCircle" fullname="ProgressionRulesTests.EightInitialUnitsFuseIntoThirdTierOnlyInsideCircle" methodname="EightInitialUnitsFuseIntoThirdTierOnlyInsideCircle" classname="ProgressionRulesTests" runstate="Runnable" seed="834776042" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:11Z" duration="0.002504" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1229" name="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" fullname="ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" classname="ProgressionRulesTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:02:01Z" duration="50.229982" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1225" name="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,123,0)" fullname="ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,123,0)" methodname="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" classname="ProgressionRulesTests" runstate="Runnable" seed="1130836360" result="Passed" start-time="2026-10-21 07:01:11Z" end-time="2026-10-21 07:01:13Z" duration="2.501827" asserts="0">
+            <properties />
+            <output><![CDATA[stage=1 seed=123 choice=0 outcome=Victory time=552.85 allies=16 kills=1548
+]]></output>
+          </test-case>
+          <test-case id="1226" name="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,234,2)" fullname="ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(0,234,2)" methodname="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" classname="ProgressionRulesTests" runstate="Runnable" seed="1447953187" result="Passed" start-time="2026-10-21 07:01:13Z" end-time="2026-10-21 07:01:16Z" duration="2.198420" asserts="0">
+            <properties />
+            <output><![CDATA[stage=1 seed=234 choice=2 outcome=Victory time=555.6 allies=16 kills=1536
+]]></output>
+          </test-case>
+          <test-case id="1227" name="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,345,0)" fullname="ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,345,0)" methodname="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" classname="ProgressionRulesTests" runstate="Runnable" seed="1091965275" result="Passed" start-time="2026-10-21 07:01:16Z" end-time="2026-10-21 07:01:38Z" duration="22.207134" asserts="0">
+            <properties />
+            <output><![CDATA[stage=2 seed=345 choice=0 outcome=Victory time=554.5 allies=13 kills=699
+]]></output>
+          </test-case>
+          <test-case id="1228" name="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,456,2)" fullname="ProgressionRulesTests.FirstTwoStagesClearWithNoGrowthNoMovementNoCommands(1,456,2)" methodname="FirstTwoStagesClearWithNoGrowthNoMovementNoCommands" classname="ProgressionRulesTests" runstate="Runnable" seed="214595411" result="Passed" start-time="2026-10-21 07:01:38Z" end-time="2026-10-21 07:02:01Z" duration="23.320144" asserts="0">
+            <properties />
+            <output><![CDATA[stage=2 seed=456 choice=2 outcome=Victory time=552.6 allies=12 kills=651
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-case id="1234" name="FormationSeatsAreUniqueAndIdleArmySettlesWithoutJitter" fullname="ProgressionRulesTests.FormationSeatsAreUniqueAndIdleArmySettlesWithoutJitter" methodname="FormationSeatsAreUniqueAndIdleArmySettlesWithoutJitter" classname="ProgressionRulesTests" runstate="Runnable" seed="360357111" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.051225" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1236" name="IncreasedEarlySpawnBudgetCanUseTwentySixBirthsPerBatch" fullname="ProgressionRulesTests.IncreasedEarlySpawnBudgetCanUseTwentySixBirthsPerBatch" methodname="IncreasedEarlySpawnBudgetCanUseTwentySixBirthsPerBatch" classname="ProgressionRulesTests" runstate="Runnable" seed="2102094564" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.001609" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1220" name="LegacyProfileMigratesOnceWithoutLosingProgress" fullname="ProgressionRulesTests.LegacyProfileMigratesOnceWithoutLosingProgress" methodname="LegacyProfileMigratesOnceWithoutLosingProgress" classname="ProgressionRulesTests" runstate="Runnable" seed="437654021" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.002148" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1221" name="LowPopulationKeepsRecruitmentOnOrdinarySlotsAndFiltersLockedCommands" fullname="ProgressionRulesTests.LowPopulationKeepsRecruitmentOnOrdinarySlotsAndFiltersLockedCommands" methodname="LowPopulationKeepsRecruitmentOnOrdinarySlotsAndFiltersLockedCommands" classname="ProgressionRulesTests" runstate="Runnable" seed="439391914" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.037614" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1219" name="NewDayResetsDailyButKeepsWeekAndMondayResetsWeek" fullname="ProgressionRulesTests.NewDayResetsDailyButKeepsWeekAndMondayResetsWeek" methodname="NewDayResetsDailyButKeepsWeekAndMondayResetsWeek" classname="ProgressionRulesTests" runstate="Runnable" seed="1099220989" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.005171" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1235" name="NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets" fullname="ProgressionRulesTests.NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets" methodname="NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets" classname="ProgressionRulesTests" runstate="Runnable" seed="1358419023" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:01Z" duration="0.001025" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1232" name="OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation" fullname="ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation" classname="ProgressionRulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:05Z" duration="3.261459" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1230" name="OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(0)" fullname="ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(0)" methodname="OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation" classname="ProgressionRulesTests" runstate="Runnable" seed="2036976399" result="Passed" start-time="2026-10-21 07:02:01Z" end-time="2026-10-21 07:02:02Z" duration="0.523594" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1231" name="OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(1)" fullname="ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(1)" methodname="OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation" classname="ProgressionRulesTests" runstate="Runnable" seed="40164821" result="Passed" start-time="2026-10-21 07:02:02Z" end-time="2026-10-21 07:02:05Z" duration="2.736445" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1222" name="RifleWindupUsesCapturedTargetEvenWhenAcquisitionClearsTarget" fullname="ProgressionRulesTests.RifleWindupUsesCapturedTargetEvenWhenAcquisitionClearsTarget" methodname="RifleWindupUsesCapturedTargetEvenWhenAcquisitionClearsTarget" classname="ProgressionRulesTests" runstate="Runnable" seed="1989166965" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.003116" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1218" name="RollbackCannotRegenerateStaminaOrResetTaskClaims" fullname="ProgressionRulesTests.RollbackCannotRegenerateStaminaOrResetTaskClaims" methodname="RollbackCannotRegenerateStaminaOrResetTaskClaims" classname="ProgressionRulesTests" runstate="Runnable" seed="636172845" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.000920" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1217" name="StaminaRecoversOfflineWithRemainderAndCap" fullname="ProgressionRulesTests.StaminaRecoversOfflineWithRemainderAndCap" methodname="StaminaRecoversOfflineWithRemainderAndCap" classname="ProgressionRulesTests" runstate="Runnable" seed="1299201958" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.000940" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1233" name="TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage" fullname="ProgressionRulesTests.TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage" methodname="TutorialDamageTakenMultiplierOnlyAmplifiesEnemyDamage" classname="ProgressionRulesTests" runstate="Runnable" seed="1183350151" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.001412" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1237" name="RarityEliteTests" fullname="RarityEliteTests" classname="RarityEliteTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:08Z" duration="3.697305" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1238" name="AllFamiliesProduceEightyThreeCompatibleVariants" fullname="RarityEliteTests.AllFamiliesProduceEightyThreeCompatibleVariants" methodname="AllFamiliesProduceEightyThreeCompatibleVariants" classname="RarityEliteTests" runstate="Runnable" seed="1650815191" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.001746" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1251" name="EliteAndExperienceRewardsDoNotConsumeEachOther" fullname="RarityEliteTests.EliteAndExperienceRewardsDoNotConsumeEachOther" methodname="EliteAndExperienceRewardsDoNotConsumeEachOther" classname="RarityEliteTests" runstate="Runnable" seed="95444344" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.002019" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1250" name="EliteIsOnlyAStatAndSizeVariantAndAwardsOneRareChoice" fullname="RarityEliteTests.EliteIsOnlyAStatAndSizeVariantAndAwardsOneRareChoice" methodname="EliteIsOnlyAStatAndSizeVariantAndAwardsOneRareChoice" classname="RarityEliteTests" runstate="Runnable" seed="1957084746" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.002843" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1243" name="ExpansionAddsExactlyItsRarityPopulation" fullname="RarityEliteTests.ExpansionAddsExactlyItsRarityPopulation" classname="RarityEliteTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.003353" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1240" name="ExpansionAddsExactlyItsRarityPopulation(Common,1)" fullname="RarityEliteTests.ExpansionAddsExactlyItsRarityPopulation(Common,1)" methodname="ExpansionAddsExactlyItsRarityPopulation" classname="RarityEliteTests" runstate="Runnable" seed="399335717" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.001006" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1241" name="ExpansionAddsExactlyItsRarityPopulation(Rare,2)" fullname="RarityEliteTests.ExpansionAddsExactlyItsRarityPopulation(Rare,2)" methodname="ExpansionAddsExactlyItsRarityPopulation" classname="RarityEliteTests" runstate="Runnable" seed="1581788724" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.000410" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1242" name="ExpansionAddsExactlyItsRarityPopulation(Legendary,3)" fullname="RarityEliteTests.ExpansionAddsExactlyItsRarityPopulation(Legendary,3)" methodname="ExpansionAddsExactlyItsRarityPopulation" classname="RarityEliteTests" runstate="Runnable" seed="537455430" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.000371" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1255" name="GuaranteedRewardsKeepTheirRarityAndLegacyResearchKeepsItsPower" fullname="RarityEliteTests.GuaranteedRewardsKeepTheirRarityAndLegacyResearchKeepsItsPower" methodname="GuaranteedRewardsKeepTheirRarityAndLegacyResearchKeepsItsPower" classname="RarityEliteTests" runstate="Runnable" seed="422847703" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.028663" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1244" name="MixedUpgradeGradesAccumulateTheirRealPotency" fullname="RarityEliteTests.MixedUpgradeGradesAccumulateTheirRealPotency" methodname="MixedUpgradeGradesAccumulateTheirRealPotency" classname="RarityEliteTests" runstate="Runnable" seed="663333721" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:05Z" duration="0.001084" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1239" name="OrdinaryRarityDistributionRemainsSeventyFiveTwentyFiveAcrossEligibleCards" fullname="RarityEliteTests.OrdinaryRarityDistributionRemainsSeventyFiveTwentyFiveAcrossEligibleCards" methodname="OrdinaryRarityDistributionRemainsSeventyFiveTwentyFiveAcrossEligibleCards" classname="RarityEliteTests" runstate="Runnable" seed="1550355681" result="Passed" start-time="2026-10-21 07:02:05Z" end-time="2026-10-21 07:02:08Z" duration="3.586782" asserts="0">
+          <properties />
+          <output><![CDATA[common=44977 rare=12014 legendary=3009
+]]></output>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1249" name="RareCommandsOnlyFillFreeSlotsAndNeverReplace" fullname="RarityEliteTests.RareCommandsOnlyFillFreeSlotsAndNeverReplace" classname="RarityEliteTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.043151" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1246" name="RareCommandsOnlyFillFreeSlotsAndNeverReplace(0)" fullname="RarityEliteTests.RareCommandsOnlyFillFreeSlotsAndNeverReplace(0)" methodname="RareCommandsOnlyFillFreeSlotsAndNeverReplace" classname="RarityEliteTests" runstate="Runnable" seed="305853729" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.002326" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1247" name="RareCommandsOnlyFillFreeSlotsAndNeverReplace(1)" fullname="RarityEliteTests.RareCommandsOnlyFillFreeSlotsAndNeverReplace(1)" methodname="RareCommandsOnlyFillFreeSlotsAndNeverReplace" classname="RarityEliteTests" runstate="Runnable" seed="296737477" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.000629" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1248" name="RareCommandsOnlyFillFreeSlotsAndNeverReplace(2)" fullname="RarityEliteTests.RareCommandsOnlyFillFreeSlotsAndNeverReplace(2)" methodname="RareCommandsOnlyFillFreeSlotsAndNeverReplace" classname="RarityEliteTests" runstate="Runnable" seed="299592567" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.000575" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1245" name="RareRecruitmentAddsTwoAndIsFilteredWhenOnlyOnePopulationRemains" fullname="RarityEliteTests.RareRecruitmentAddsTwoAndIsFilteredWhenOnlyOnePopulationRemains" methodname="RareRecruitmentAddsTwoAndIsFilteredWhenOnlyOnePopulationRemains" classname="RarityEliteTests" runstate="Runnable" seed="423671201" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.007583" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1254" name="TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss" fullname="RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss" classname="RarityEliteTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.015855" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1252" name="TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(0,2)" fullname="RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(0,2)" methodname="TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss" classname="RarityEliteTests" runstate="Runnable" seed="564982223" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.007567" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1253" name="TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(3,3)" fullname="RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(3,3)" methodname="TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss" classname="RarityEliteTests" runstate="Runnable" seed="1681357874" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.007076" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+      </test-suite>
+      <test-suite type="TestFixture" id="1256" name="SquadCombatTests" fullname="SquadCombatTests" classname="SquadCombatTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.041755" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1263" name="FormationHasNoKindOrHeadingBiasAndCompactsAfterCasualties" fullname="SquadCombatTests.FormationHasNoKindOrHeadingBiasAndCompactsAfterCasualties" methodname="FormationHasNoKindOrHeadingBiasAndCompactsAfterCasualties" classname="SquadCombatTests" runstate="Runnable" seed="2096852520" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.004400" asserts="0">
+          <properties />
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1262" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.009541" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1257" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E01&quot;)" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E01&quot;)" methodname="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" seed="2091044634" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.002125" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1258" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E02&quot;)" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E02&quot;)" methodname="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" seed="626641385" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001305" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1259" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E05&quot;)" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;E05&quot;)" methodname="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" seed="1235397122" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001273" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1260" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;B01&quot;)" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;B01&quot;)" methodname="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" seed="1076010957" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001728" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1261" name="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;B02&quot;)" fullname="SquadCombatTests.MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves(&quot;B02&quot;)" methodname="MeleeEnemiesHoldInAttackRangeDespiteCrowdingAndResumeWhenTargetLeaves" classname="SquadCombatTests" runstate="Runnable" seed="1487832144" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001261" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1264" name="OpeningShieldsOccupyOutermostSeatsWithoutDirectionalRows" fullname="SquadCombatTests.OpeningShieldsOccupyOutermostSeatsWithoutDirectionalRows" methodname="OpeningShieldsOccupyOutermostSeatsWithoutDirectionalRows" classname="SquadCombatTests" runstate="Runnable" seed="17971643" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001976" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1267" name="ProtectionFieldCanOnlyBeSelectedOnceAndDisappearsFromDrafts" fullname="SquadCombatTests.ProtectionFieldCanOnlyBeSelectedOnceAndDisappearsFromDrafts" methodname="ProtectionFieldCanOnlyBeSelectedOnceAndDisappearsFromDrafts" classname="SquadCombatTests" runstate="Runnable" seed="1077782055" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.018115" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1266" name="ProtectionFieldIsFixedTenPercentAndDoesNotStack" fullname="SquadCombatTests.ProtectionFieldIsFixedTenPercentAndDoesNotStack" methodname="ProtectionFieldIsFixedTenPercentAndDoesNotStack" classname="SquadCombatTests" runstate="Runnable" seed="1972220986" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001305" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1265" name="ShieldLeashExpandsWithPopulationAndUsesActualSquadCenter" fullname="SquadCombatTests.ShieldLeashExpandsWithPopulationAndUsesActualSquadCenter" methodname="ShieldLeashExpandsWithPopulationAndUsesActualSquadCenter" classname="SquadCombatTests" runstate="Runnable" seed="652321294" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.003709" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1268" name="UnitMotionViewTests" fullname="UnitMotionViewTests" classname="UnitMotionViewTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:09Z" duration="0.270380" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1282" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:09Z" duration="0.263126" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1269" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U01&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U01&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="460132053" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.008783" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1270" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U02&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U02&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="1037578540" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001029" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1271" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U03&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U03&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="573358412" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.001276" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1272" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U04&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U04&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="927416410" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.000924" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1273" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U05&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U05&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="836384144" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.000883" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1274" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U06&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;U06&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="1460086727" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:08Z" duration="0.000975" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1275" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E01&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E01&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="209790270" result="Passed" start-time="2026-10-21 07:02:08Z" end-time="2026-10-21 07:02:09Z" duration="0.237567" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1276" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E02&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E02&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="945490127" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001311" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1277" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E03&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E03&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="277573389" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001148" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1278" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E04&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E04&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="74264717" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001142" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1279" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E05&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;E05&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="1674203273" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001328" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1280" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;B01&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;B01&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="1798388462" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001482" asserts="0">
+            <properties />
+          </test-case>
+          <test-case id="1281" name="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;B02&quot;)" fullname="UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest(&quot;B02&quot;)" methodname="EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest" classname="UnitMotionViewTests" runstate="Runnable" seed="1777980032" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001088" asserts="0">
+            <properties />
+          </test-case>
+        </test-suite>
+        <test-case id="1284" name="GaitRemainsContinuousWhenVelocityChangesLateInTheBattle" fullname="UnitMotionViewTests.GaitRemainsContinuousWhenVelocityChangesLateInTheBattle" methodname="GaitRemainsContinuousWhenVelocityChangesLateInTheBattle" classname="UnitMotionViewTests" runstate="Runnable" seed="465805479" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001272" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1283" name="GroundDepthControlsBodyOcclusionRegardlessOfHopAndWorldOrigin" fullname="UnitMotionViewTests.GroundDepthControlsBodyOcclusionRegardlessOfHopAndWorldOrigin" methodname="GroundDepthControlsBodyOcclusionRegardlessOfHopAndWorldOrigin" classname="UnitMotionViewTests" runstate="Runnable" seed="1422466338" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.001494" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1285" name="KnockbackOverridesGaitAndPoolReuseRestoresBodyAndFusionScale" fullname="UnitMotionViewTests.KnockbackOverridesGaitAndPoolReuseRestoresBodyAndFusionScale" methodname="KnockbackOverridesGaitAndPoolReuseRestoresBodyAndFusionScale" classname="UnitMotionViewTests" runstate="Runnable" seed="1403484997" result="Passed" start-time="2026-10-21 07:02:09Z" end-time="2026-10-21 07:02:09Z" duration="0.002095" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

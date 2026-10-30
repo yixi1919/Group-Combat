@@ -1,0 +1,45 @@
+{
+  "tool": "built-in imagegen",
+  "prompts": [
+    {
+      "file": "units",
+      "prompt": "Production game asset, stylized-concept. Create a clean 1536x1024 landscape transparent PNG sprite atlas in exactly 4 columns x 2 equal rows, each cell isolated with 8% clear padding. Commercial mobile cartoon sci-fi military shop illustrations matching thick black outlines, bright cyan visors, chunky readable silhouettes, restrained cel shading, polished colorful 2D NOT realistic. NO text, NO frames, NO cell dividers. Row-major 8 subjects: 1 red armored shield guard holding large red rectangular shield; 2 cobalt blue rifle trooper; 3 purple heavy anti-armor sniper with long rifle; 4 orange heavy grenadier with drum grenade launcher; 5 white and green medic with green cross kit; 6 yellow engineer carrying tool box and wrench; 7 teal dual-blade futuristic swordsman; 8 gold supply crate with antenna and helmet. Entire figures visible, three-quarter facing right, consistent large scale, transparent background."
+    },
+    {
+      "file": "enhancements-a",
+      "prompt": "Production PNG sprite sheet, exactly 4 columns x 3 rows equal grid, 12 isolated game upgrade icons. Each object must fit WITHIN center 75% of its cell, generous transparent gutters, NO overlap. TRUE TRANSPARENT background, no colored cell backdrop, no text or frames. Bold black cartoon outlines, flat bright colors, simple polished commercial mobile sci-fi military style. Row-major subjects: blue silver shield; three interlocking red shields; black rifle with yellow upgrade arrow; purple armor piercing bullet; orange grenade blast with outward arrows; white green medical kit with heart; yellow wrench and steel gear; red flag with three soldier helmets; two crossed rifles with linked cyan chain; linked green medical kit and yellow gear; golden reinforcement radio; blue explosion-proof armored vest. Square clear silhouettes, no realism, no tiny details."
+    },
+    {
+      "file": "enhancements-b",
+      "prompt": "Production game asset sprite atlas. Exactly 4 columns x 2 rows equal grid, eight isolated game shop sprites. Row-major: red explosive mechanical core; cyan protective force-field dome over red helmet; orange holographic decoy soldier; red armored fist with upward arrows; three golden spreading bullets; golden supply chest; red guard with shield standing beside tiny golden mobile fortress with red flag; belt-fed gun with long golden ammunition chain. TRUE TRANSPARENT BACKGROUND, each sprite strictly inside its own cell with 10 percent transparent padding, NO overlap, no labels, no grid lines. Commercial mobile sci-fi cartoon style matching thick black outlines and controlled cel shading. Bold clear silhouettes. Bright purposeful accent colors, not realistic, no grunge. Intended for a blue military warehouse shop UI. High quality sharp edges."
+    },
+    {
+      "file": "commands",
+      "prompt": "Production game asset sprite atlas. Exactly 4 columns x 4 rows equal grid, sixteen isolated game shop icons. Row-major: green medical syringe; red healing heart with green plus; yellow wrench with green plus; cyan snowflake pulse; purple three piercing bullets; gray smoke grenade cloud; red rally flag on green ground; two colored helmets merging with cyan arrows; orange hologram decoy beacon; orange orbital missiles exploding; blue stationary turret with shield; blue helmets with golden recruitment arrow; red crosshair over bullet; green medical healing beam; red armored fist; golden command radio. TRUE TRANSPARENT BACKGROUND, each sprite strictly inside its own cell with 10 percent transparent padding, NO overlap, no labels, no grid lines. Commercial mobile sci-fi cartoon style matching thick black outlines and controlled cel shading. Bold clear silhouettes. Bright purposeful accent colors, not realistic, no grunge. Intended for a blue military warehouse shop UI. High quality sharp edges."
+    },
+    {
+      "file": "specials",
+      "prompt": "Production game asset sprite atlas. Exactly 2 columns x 2 rows equal grid, four isolated game shop illustrations. Row-major: red armored shield guard beside golden miniature castle fortress and red flag; glowing cyan infinity loop linking green medkit and yellow repair gear; orange heavy grenadier firing multiple orange explosive shells; golden crate of coins with blue reinforcement radio. TRUE TRANSPARENT BACKGROUND, each sprite strictly inside its own cell with 10 percent transparent padding, NO overlap, no labels, no grid lines. Commercial mobile sci-fi cartoon style matching thick black outlines and controlled cel shading. Bold clear silhouettes. Bright purposeful accent colors, not realistic, no grunge. Intended for a blue military warehouse shop UI. High quality sharp edges."
+    },
+    {
+      "file": "skins",
+      "prompt": "Production game asset sprite atlas. Exactly 3 columns x 3 rows equal grid, nine isolated game UI pieces, NO TEXT NO ICONS. All horizontal rectangles 2.8:1 ratio within equal cells, generous transparent gutters. Row-major: pale blue steel common merchandise card with dark thick black edge silver beveled thin rim and corner bolts; pale lavender rare merchandise card with purple beveled rim corner bolts; pale warm gold legendary merchandise card with gold beveled rim corner bolts; wide bright yellow gold primary button with subtle geometric chevrons; slate navy secondary button with steel rim; disabled charcoal button with muted rim; small blue steel hexagonal rarity badge; small royal blue hexagonal rarity badge; small golden hexagonal rarity badge. TRUE TRANSPARENT BACKGROUND, each sprite strictly inside its own cell with 10 percent transparent padding, NO overlap, no labels, no grid lines. Commercial mobile sci-fi cartoon style matching thick black outlines and controlled cel shading. Bold clear silhouettes. Bright purposeful accent colors, not realistic, no grunge. Intended for a blue military warehouse shop UI. High quality sharp edges."
+    },
+    {
+      "file": "controls",
+      "prompt": "UI sprite atlas on TRUE TRANSPARENT background, exactly 3 columns x 2 equal rows with clear gutters, no text. Commercial mobile military cartoon with THICK BLACK outer lines and simple steel rim. Top row three wide horizontal hexagonal rarity badges each width three times height: pale steel blue badge; rich cobalt blue badge; rich golden yellow badge. Bottom row three square menu icons: two curved white silver refresh arrows; white video clapperboard with dark navy play triangle; two overlapping white cards. Each object centered in equal cell, occupies 75 percent width, never touches next cell. Crisp simple cel shading not realistic. No labels no grid no shadows outside object."
+    },
+    {
+      "file": "legendary",
+      "prompt": "Four separate transparent-background legendary military shop icons on a single EXACT 2 by 2 equal grid atlas. MUST be true transparent background with NO atmosphere or background color. Each subject fits in center 75% of its cell leaving wide empty gutters. Thick bold black cartoon outlines, simple flat cel-shaded commercial mobile sci-fi military game, compact chibi shapes, bold primary colors, no photoreal detail. Row major: red shield guard standing next to a small golden fortress with red flag; black machine gun wrapped with large gold ammo belt; green medical kit and golden repair gear joined by bright cyan infinity loop; orange grenadier helmet with three descending red explosive missiles and compact orange blast. No text no frames no grid."
+    },
+    {
+      "file": "controls-alpha",
+      "prompt": "Edit target is the most recent 3x2 sprite atlas. REMOVE ALL the dark/gray background and all atmospheric glow; replace entire background with actual alpha transparency. Preserve six objects exactly their positions, shapes, sizes, colors and outlines. Absolutely no background pixels, no checkerboard, no shadows outside objects. A clean transparent PNG game UI cutout sheet. Keep blank badge faces without text."
+    },
+    {
+      "file": "legendary-alpha",
+      "prompt": "Edit the most recent four legendary icon atlas. Remove the entire colored dark background and atmospheric glow, leaving ONLY the four icon objects on TRUE alpha transparency. Preserve the 2x2 layout and the four subjects, keep outlines opaque and clean. No opaque black background, no backdrop, no checkerboard. Transparent PNG cutouts suitable to overlay colored UI panels."
+    }
+  ]
+}

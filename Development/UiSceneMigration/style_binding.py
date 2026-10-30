@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('Assets/Script/Runtime/Legion/LegionUi.cs');s=p.read_text(encoding='utf8').replace('Box(parent,label,x,y,w,h,Panel,member,"Button")','Box(parent,label,x,y,w,h,SceneBound?(Color?)null:Panel,member,"Button")')
+s=s.replace('if(SceneBound){var button=r.GetComponent<Button>();','if(SceneBound){var button=r.GetComponent<Button>();bool main=label.StartsWith("确认")||label.StartsWith("进入")||label.StartsWith("提交")||label.StartsWith("抽")||label.Contains("挑战")||label=="领取"||label=="继续战斗"||label=="全都要";bool ad=label.Contains("广告")||label.Contains("免费")||label.Contains("直接领取");LegionUiSkin.Apply(button.image,!enabled?"ButtonDisabled":ad?"ButtonGreen":main?"ButtonGold":"ButtonBlue",enabled&&!ad&&!main?LegionUiSkin.PanelColor(Theme):Color.white);')
+p.write_text(s,encoding='utf8')
+p=Path('Assets/Editor/SceneViews/UiSceneMigration.cs');s=p.read_text(encoding='utf8').replace('if(name=="RewardArt"||name=="CardArt")','if(name=="RewardArt"||name=="CardArt"||name=="EnemyPortrait")');p.write_text(s,encoding='utf8')

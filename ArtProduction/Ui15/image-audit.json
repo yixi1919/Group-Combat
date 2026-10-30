@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Unit",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "f0e1cf6f4012a240607957f1ca8eae8b83bca7ac3233dc614873cc262c5d1071"
+  },
+  {
+    "name": "Attack",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "f6b413b02dc4301bf20fcc2188075860d361224a6bbf34b0a183e9c1a7a4dfaa"
+  },
+  {
+    "name": "Defense",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "43d17b2e6eb4b823f24ed0ab1aa115da655c307e98867b1559bd75f30708fe88"
+  },
+  {
+    "name": "Population",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "cfd90ea466280385941bc5b36ac4416a3ea30ffc0777b3cc7f9067211aa2402c"
+  },
+  {
+    "name": "Slots",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "8672e98f1a8583e6952caecbba816c3ed79b07cde858cbce158574883c018c35"
+  },
+  {
+    "name": "Codex",
+    "generated": true,
+    "size": [
+      1312,
+      1199
+    ],
+    "sha256": "a724948cde28aebd33f235a96636546028ea19011ba473940ce65c22620cdae8"
+  },
+  {
+    "name": "Stamina",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "c659ae1e890fb0d2331e85338953ead93b9fac5b3f9daa67d4814d70947b058c"
+  },
+  {
+    "name": "Heal",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "b6c8ca41da8ea46ae6bea242dda9f0f41a257a68633bd6668eb8156caffe3161"
+  },
+  {
+    "name": "Target",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "283ca04787ac7143dd3f6e3aa2504c2cdd877c57f596de746824a42089834912"
+  },
+  {
+    "name": "Blast",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "d7d5c8cccbe4a88e5cbe3107eb5624d804626b7e38dbdf1c2aadce7ad468adbe"
+  },
+  {
+    "name": "Frost",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "c338ffca7f62cc8f9d952325537e787dc91683b95423d0e7495985032f5b40d0"
+  },
+  {
+    "name": "Fusion",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "08175d600549d023bfb491fa32e9c5cbeca3c193b0b867e483d4b565d7669cf1"
+  },
+  {
+    "name": "Flag",
+    "generated": true,
+    "size": [
+      1274,
+      1235
+    ],
+    "sha256": "902ba5923d0e959bfb340359765a0195b0d0c4cbc187e80faed5de7d49600fdc"
+  },
+  {
+    "name": "Repair",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "67a86c1d6e6e168f9018561dbd24d38b270e8cad2e0732a3b4405be1174ac247"
+  },
+  {
+    "name": "Skull",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "e31e696bce0436517c7d0a0793e80a988d0c1bc28f04b854163cde5bd5dd7286"
+  },
+  {
+    "name": "Chain",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "343b3f03433f7868b587dad8676d049849165ec9d5f99cd41b7a4b07154dd96d"
+  },
+  {
+    "name": "Rage",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "07b1be7f57366aaf4b14591d469ded4e595c0e48ec037b844aadf48a15c77bcc"
+  },
+  {
+    "name": "Scope",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "bbe295ab3dc56265d520d727127e549888a5ef648ae5f9ae172eccede047da6f"
+  },
+  {
+    "name": "Pulse",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "ab0f83e623f7d81ad180d7a227e2e733514aca84f9412ad7c568a57f4a49d0b8"
+  },
+  {
+    "name": "Core",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "df7ab5d2e4ab847aee0fb3f719c29a6b307bb9bed5b001f2179a4e29e8f7dd8a"
+  },
+  {
+    "name": "Settings",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "317ed1d106586410e62bd29646e2618c709cca9695ba72b2e65ee3c8c112b4b5"
+  },
+  {
+    "name": "Trophy",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "c64ead9505e8793dd11892edc2a38525f4702f7edb09e2164e9ba2ad568ef3f7"
+  },
+  {
+    "name": "AdTicket",
+    "generated": true,
+    "size": [
+      1355,
+      1161
+    ],
+    "sha256": "e444a614ba0837806d5511739e39d04a19951e0f6edcf31ca520a2932190e912"
+  },
+  {
+    "name": "Fragment",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "e90d13f71b337cc448ba1d3a6371dcfed89fa2173c8a4385e93fde8131fe4e98"
+  },
+  {
+    "name": "ChestClosed",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "c7b0ec8bf45c83c6fc6df67a17eae452ed12d6b16e708052ac0b069952c8ef0b"
+  },
+  {
+    "name": "ChestReady",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "195602b09539d788d079c28d22f70eb6ed82f155cfcbc53d3f64f225cd9bab25"
+  },
+  {
+    "name": "ChestOpen",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "4475de3435babd96bf0274a6bc3703169909b0be2647b99db032606634338f6c"
+  },
+  {
+    "name": "Sweep",
+    "generated": true,
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "70e8d9b3fb5b7421fcc67d86c1e94fd215a77bb797001c0245e65ab029f64888"
+  },
+  {
+    "name": "SupplyChest",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\SupplyChest.png",
+    "sha256": "3993422bcb573ac7a30454300b6cd68ae7fdb01d48aa4e31893ee9e9dc1db0ac"
+  },
+  {
+    "name": "Coins",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Coins.png",
+    "sha256": "930c8f7fa9c604a04800408973f8a3290e19b10a5813786ba68d5d1797a07897"
+  },
+  {
+    "name": "Diamonds",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Diamonds.png",
+    "sha256": "0e468b667a37eea57b4620a67d8fe70380ff18ada304a635f5c549f25e650a3c"
+  },
+  {
+    "name": "Research",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Research.png",
+    "sha256": "f3e9d67e1ecd1d9640e3fa8f066aff44983d60208608986cbd4d7cb2de3ffc12"
+  },
+  {
+    "name": "Tasks",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Tasks.png",
+    "sha256": "5733b9e9b7bbe954a4cc260e60199ff6b724ec9975561ad42cf47ace543ba6c9"
+  },
+  {
+    "name": "Expedition",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Expedition.png",
+    "sha256": "66542f3fb8dd4264bfd1f6d1baa9155bd64365dd543d760c3b162219659d958f"
+  },
+  {
+    "name": "Enhancement",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Enhancement.png",
+    "sha256": "e3ed2d298c3441b67484638ef8996efaf2049758d81d9f3e0affd0e26ccac5db"
+  },
+  {
+    "name": "Command",
+    "generated": false,
+    "reused": "Assets\\Resources\\Art\\Casual11\\Command.png",
+    "sha256": "c877a5195382236d225694238c23cb909f57bc2a4de2f1e3c16175c239bb0c92"
+  }
+]

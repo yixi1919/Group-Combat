@@ -1,0 +1,13 @@
+{
+  "version": "0.4.4",
+  "editModeTests": {"total":139,"passed":139,"failed":0},
+  "chapters":10,
+  "levelsPerChapter":8,
+  "firstChapterOriginalValuesPreserved":true,
+  "bladeExcludedInFirstChapter":true,
+  "camera": {"default":60,"minimum":20,"maximum":100,"orthographicDefault":7.2},
+  "allyHitFlashSeconds":0.05,
+  "enemyDeathVfx":{"fragments":24,"durationSeconds":0.8,"fragmentSize":0.11,"expansionFlash":true},
+  "visualReview":["vfx-open.png","vfx-closed.png"],
+  "validationLimits":"Later chapter balance is an initial scaled configuration using existing enemies and environments; no unique chapter art or full campaign playthrough validation."
+}

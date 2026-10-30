@@ -18,9 +18,10 @@ MonoBehaviour:
   index: 0
   coins: 100
   fragments: 3
-  multiplier: 1
+  multiplier: 0.9
   enemyHealthScale: 0.18
   enemyDamageScale: 0.08
   bossHealthScale: 0.12
-  budgetScale: 1
-  enemyDamageTakenMultiplier: 1.5
+  budgetScale: 1.2
+  enemyDamageTakenMultiplier: 1
+  enemyStrength: 1

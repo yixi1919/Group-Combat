@@ -1,0 +1,31 @@
+{
+  "mode": "built-in image_gen, edit",
+  "medical": "U05 existing approved white sprite retained",
+  "entries": [
+    {
+      "name": "U01_ShieldGuard",
+      "prompt": "Use case: precise-object-edit. Edit target: attached existing battlefield unit sprite. Change ONLY its armor color palette: Recolor all white armor including helmet, facemask, limbs and full shield to muted medium steel BLUE, visibly blue yet low saturation. Dark navy joints. Keep small vivid cyan visor and shield stripe. Preserve exact character identity, chunky oversized head short body, pose, weapon silhouette, camera angle, pure black thick outer contour, simple flat cel shading and few large geometric shapes. 90% muted low saturation base colors, at most 10% vivid accent. Do not add detail, symbols, text, props, shadows or glow. Single isolated full body game sprite with transparent background. Keep generous transparent padding, complete feet and weapon; no ground shadow. This is for 100+ units on a small mobile screen, must be simple and immediately readable.",
+      "reference": "Assets/Resources/Art/FieldScifi02/U01_ShieldGuard.png (before palette edit)"
+    },
+    {
+      "name": "U02_Rifleman",
+      "prompt": "Use case: precise-object-edit. Edit target: attached existing battlefield unit sprite. Change ONLY its armor color palette: Recolor ALL white armor including the large helmet, faceplate, shoulder, knees to desaturated dark NAVY BLUE with grey undertones. Charcoal gun and joints. Replace cyan accents with a small vivid RED visor and red shoulder patch. No white armor. Preserve exact character identity, chunky oversized head short body, pose, weapon silhouette, camera angle, pure black thick outer contour, simple flat cel shading and few large geometric shapes. 90% muted low saturation base colors, at most 10% vivid accent. Do not add detail, symbols, text, props, shadows or glow. Single isolated full body game sprite with transparent background. Keep generous transparent padding, complete feet and weapon; no ground shadow. This is for 100+ units on a small mobile screen, must be simple and immediately readable.",
+      "reference": "Assets/Resources/Art/FieldScifi02/U02_Rifleman.png (before palette edit)"
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "prompt": "Use case: precise-object-edit. Edit target: attached existing battlefield unit sprite. Change ONLY its armor color palette: Recolor ALL white armor including helmet faceplate limbs to desaturated dark slate NAVY BLUE, slightly lighter and greyer than charcoal. Charcoal long sniper rifle. Replace yellow accents with small vivid ORANGE visor, scope lens and shoulder patch. No white armor. Preserve exact character identity, chunky oversized head short body, pose, weapon silhouette, camera angle, pure black thick outer contour, simple flat cel shading and few large geometric shapes. 90% muted low saturation base colors, at most 10% vivid accent. Do not add detail, symbols, text, props, shadows or glow. Single isolated full body game sprite with transparent background. Keep generous transparent padding, complete feet and weapon; no ground shadow. This is for 100+ units on a small mobile screen, must be simple and immediately readable.",
+      "reference": "Assets/Resources/Art/FieldScifi02/U03_ArmorBreaker.png (before palette edit)"
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "prompt": "Use case: precise-object-edit. Edit target: attached existing battlefield unit sprite. Change ONLY its armor color palette: Recolor ALL white helmet faceplate kneepads and body armor to desaturated dark greyish NAVY BLUE. Charcoal joints and short wide grenade cannon. Small vivid PURPLE visor and cannon ring only. No white armor. Preserve exact character identity, chunky oversized head short body, pose, weapon silhouette, camera angle, pure black thick outer contour, simple flat cel shading and few large geometric shapes. 90% muted low saturation base colors, at most 10% vivid accent. Do not add detail, symbols, text, props, shadows or glow. Single isolated full body game sprite with transparent background. Keep generous transparent padding, complete feet and weapon; no ground shadow. This is for 100+ units on a small mobile screen, must be simple and immediately readable.",
+      "reference": "Assets/Resources/Art/FieldScifi02/U04_GrenadeMech.png (before palette edit)"
+    },
+    {
+      "name": "U06_Engineer",
+      "prompt": "Use case: precise-object-edit. Edit target: attached existing battlefield unit sprite. Change ONLY its armor color palette: Recolor ALL white/beige armor including helmet faceplate limbs to muted military OLIVE GREEN, clearly green but low saturation. Charcoal joints, dull steel large wrench. Keep small vivid AMBER ORANGE visor and shoulder patch. No white armor. Preserve exact character identity, chunky oversized head short body, pose, weapon silhouette, camera angle, pure black thick outer contour, simple flat cel shading and few large geometric shapes. 90% muted low saturation base colors, at most 10% vivid accent. Do not add detail, symbols, text, props, shadows or glow. Single isolated full body game sprite with transparent background. Keep generous transparent padding, complete feet and weapon; no ground shadow. This is for 100+ units on a small mobile screen, must be simple and immediately readable.",
+      "reference": "Assets/Resources/Art/FieldScifi02/U06_Engineer.png (before palette edit)"
+    }
+  ]
+}

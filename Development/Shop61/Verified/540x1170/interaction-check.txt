@@ -1,0 +1,3 @@
+Details open/close: passed
+Purchase and population/coins: passed
+Paid refresh escalation: passed

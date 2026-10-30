@@ -1,0 +1,28 @@
+{
+  "cardDefinitions": 44,
+  "homeSceneUnchanged": true,
+  "editmode": {
+    "passed": 238,
+    "failed": 0,
+    "skipped": 0,
+    "result": "Passed"
+  },
+  "renderSizes": [
+    "540x960",
+    "360x800",
+    "540x1170",
+    "768x1024"
+  ],
+  "pngAtlases": 8,
+  "playmode": {
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0
+  },
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 269688956
+  }
+}

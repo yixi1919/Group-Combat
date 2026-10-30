@@ -1,0 +1,162 @@
+{
+  "units": [
+    {
+      "name": "U01_ShieldGuard",
+      "visibleHeight": 0.6307814992025519,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U01_ShieldGuard.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U01_ShieldGuard.png",
+          "width": 1261,
+          "height": 1247,
+          "opaqueBounds": [
+            249,
+            105,
+            1046,
+            1103
+          ],
+          "previousGuid": "491b4666dd375fa4d93969bbc51598d9",
+          "sha256": "0a8a1b3f345d88204a238397be0038364ea00579c39cf3be03b94726b87aab62",
+          "blackFraction": 0.27152504037722236,
+          "accentFraction": 0.6082905730153417
+        }
+      }
+    },
+    {
+      "name": "U02_Rifleman",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U02_Rifleman.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U02_Rifleman.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            349,
+            158,
+            1122,
+            1046
+          ],
+          "previousGuid": "9030c99137633af428f114390774c0f1",
+          "sha256": "223ad5f71a4cdd43489df84c7d9ed8ed7dce27b0f3f2b492f727999cc4dd2e33",
+          "blackFraction": 0.3593729597642187,
+          "accentFraction": 0.5009513327985973
+        }
+      }
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "visibleHeight": 0.580542264752791,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U03_ArmorBreaker.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U03_ArmorBreaker.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            249,
+            97,
+            1416,
+            937
+          ],
+          "previousGuid": "4f82ea67e1c13994c9a4b1178d692942",
+          "sha256": "e69f64d3b2c35beb3287db206895f7660222e4ca6898cc4f31eb311c4b20520b",
+          "blackFraction": 0.44066821612644336,
+          "accentFraction": 0.33740182502238364
+        }
+      }
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "visibleHeight": 0.5119617224880383,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U04_GrenadeMech.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U04_GrenadeMech.png",
+          "width": 1272,
+          "height": 1236,
+          "opaqueBounds": [
+            100,
+            69,
+            1211,
+            1154
+          ],
+          "previousGuid": "e3730c356df226d45a9b50bf0a00f58e",
+          "sha256": "f65038d03ec77355b69b7415c84e2fda1076d5559a4958d42d3f28f5bbc55c0f",
+          "blackFraction": 0.38247260294425034,
+          "accentFraction": 0.44269262543919896
+        }
+      }
+    },
+    {
+      "name": "U05_Medic",
+      "visibleHeight": 0.5558213716108453,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U05_Medic.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U05_Medic.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            248,
+            83,
+            1049,
+            1180
+          ],
+          "previousGuid": "c73d8be712de8f84b9f244656bfe648c",
+          "sha256": "d4f4da76d137ff45dbdec93db33ebd184876c787946cf93ec4c1f02ed8744e9c",
+          "blackFraction": 0.27355490418799966,
+          "accentFraction": 0.27593579435503085
+        }
+      }
+    },
+    {
+      "name": "U06_Engineer",
+      "visibleHeight": 0.539872408293461,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U06_Engineer.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U06_Engineer.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            223,
+            104,
+            1140,
+            1132
+          ],
+          "previousGuid": "18095958938e58248ad6941a74747df8",
+          "sha256": "d17ebeef54908b28fbeba731ec32f5628c2485b5f1a510933e7cc01f13d67742",
+          "blackFraction": 0.37465953098639443,
+          "accentFraction": 0.49467465193749566
+        }
+      }
+    },
+    {
+      "name": "U07_Blade",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Micro12/Final/Field/U07_Blade.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U07_Blade.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            196,
+            83,
+            1161,
+            1148
+          ],
+          "previousGuid": "72ae39623e7378046b199007491617c5",
+          "sha256": "718d8f4de3cf39018fd1b30ad58fd8c6d6bc1d8762a99f52566c536e754f3203",
+          "blackFraction": 0.3665955812357919,
+          "accentFraction": 0.4667107122681986
+        }
+      }
+    }
+  ],
+  "transparent": true,
+  "pixelEdits": false,
+  "unchangedBalance": true,
+  "unchangedEnemies": true
+}

@@ -1,0 +1,1 @@
+8 codex titles lifted and resized; chest repainted with thick black outlines, original resource path and GUID retained.

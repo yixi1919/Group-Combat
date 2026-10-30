@@ -1,0 +1,25 @@
+{
+  "tool": "Built-in ImageGen",
+  "assets": [
+    {
+      "name": "WeaponUpgrade",
+      "prompt": "Single isolated WEAPON UPGRADE icon for a colorful flat mobile game. Large simple dark charcoal assault rifle angled upward-right, chunky thick black contour, two broad gray armor highlights, one big bright golden-yellow upward arrow / star-shaped upgrade spark at lower-right. Bold simplified flat cel shading, no tiny parts, no text. Match the flat cartoon gun in the supplied research screen reference. Transparent background, compact wide silhouette filling the image.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-de689999-0bd2-43ce-8c0f-ebb721a34a20.png"
+    },
+    {
+      "name": "Reinforcements",
+      "prompt": "Single isolated INITIAL REINFORCEMENT icon for a simple colorful commercial mobile game. THREE very simplified chibi sci-fi helmet soldiers arranged as a tight group: red soldier in front, small blue soldier behind left, small green soldier behind right. Oversized round helmets, bright cyan visor slits, tiny shoulders, no human faces. A large golden yellow PLUS SIGN overlaps lower center. Very thick black contour, flat cel color, extremely simple toy-like shapes, readable small, no text. Match the initial army expansion icon from supplied reference. Transparent background.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-f249e995-3f2a-423c-ba73-06e8f7bc0e21.png"
+    },
+    {
+      "name": "CommandSlots",
+      "prompt": "Single isolated COMMAND SLOT EXPANSION icon, flat commercial mobile game style. Three slightly fanned rounded rectangular cards: front card bright golden yellow, thick black outline, one simple black-outlined yellow five-point star centered. Two dark charcoal empty card silhouettes behind it extending to the right. Chunky simple flat shapes, one pale yellow inset line, no numbers or text, no background or glow. Match the command-card-slot icon in supplied reference, transparent background.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-5d5bba60-d62a-499c-90ed-249f92f9f442.png"
+    },
+    {
+      "name": "CodexBook",
+      "prompt": "One isolated OPEN BESTIARY BOOK illustration for a simple colorful commercial mobile game UI. Wide open cream parchment book viewed almost straight-on at a slight three-quarter angle, dark brown cover underneath, thick black outlines, broad flat tan shadows. LEFT PAGE: one large simple charcoal monster silhouette with two pointed horns and bright small yellow eyes. RIGHT PAGE: three short gray horizontal entry lines, two small gray portrait placeholder silhouettes, three bright yellow/red/green index tabs protrude from right edge. Cute clear flat cel cartoon shapes, no written text, no illegible lettering, no surrounding UI, no backdrop. Match the large codex book from supplied reference. Transparent background, wide 1.6:1 composition with the entire open book visible.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-f52feaa1-8990-44f2-af2c-4704eaaacf35.png"
+    }
+  ]
+}

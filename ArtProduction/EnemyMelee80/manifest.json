@@ -1,0 +1,23 @@
+{
+  "frames": 5,
+  "angles": [
+    120,
+    90,
+    60,
+    30,
+    0
+  ],
+  "cell": 256,
+  "hinge": [
+    44,
+    128
+  ],
+  "spriteRect": [
+    20,
+    16,
+    160,
+    224
+  ],
+  "forwardLength": 120,
+  "style": "flat solid red, no texture or highlights"
+}

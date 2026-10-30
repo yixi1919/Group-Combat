@@ -1,0 +1,12 @@
+{
+  "cause": "E06 experience=3600 queued many levels",
+  "fixedExperience": 3.6,
+  "workbookCellsChanged": ["Assets/军团数值平衡表.xlsx:单位!R16", "Development/Balance/军团数值平衡表.xlsx:单位!R16"],
+  "otherWorkbookEntriesPreserved": true,
+  "testGroups": ["LevelChoiceRegressionTests", "RarityEliteTests"],
+  "tests": {"total": 18, "passed": 18, "failed": 0},
+  "rifleArt": "ArtProduction/RifleVisor06/Final/U02_Rifleman.png",
+  "generationMode": "built-in image_gen edit",
+  "prompts": "ArtProduction/RifleVisor06/prompt.txt",
+  "visualReview": "unit-lineup.png"
+}

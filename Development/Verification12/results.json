@@ -1,0 +1,23 @@
+{
+  "version": "0.4.1",
+  "units": 14,
+  "allied": 6,
+  "regularEnemies": 6,
+  "bosses": 2,
+  "transparentImages": 14,
+  "prefabBindings": 14,
+  "spriteGuidsPreserved": true,
+  "balanceSOChanges": [],
+  "visualReview": [
+    "unit-lineup.png",
+    "crowd-139-units.png"
+  ],
+  "imageMode": "built-in image_gen",
+  "imagePixelsEditedByScripts": false,
+  "windowsBuild": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 121491178
+  }
+}

@@ -33,8 +33,8 @@ namespace Legion
         public CardDefinitionSO Card(string id) => cards.TryGetValue(id, out var value) ? value : null;
         public static void Validate(LegionGameConfig data)
         {
-            if (data.units == null || data.units.Length != 13 || data.cards == null || data.cards.Length != 38 || data.stages == null || data.stages.Length != 8 || data.waves == null || data.waves.Length != 20)
-                throw new InvalidOperationException("Legion config must contain 13 entities, 38 cards, 8 stages and 20 waves.");
+            if (data.units == null || data.units.Length < 13 || data.cards == null || data.cards.Length < 44 || data.stages == null || data.stages.Length != ProgressionRules.StageCount || data.waves == null || data.waves.Length != 20)
+                throw new InvalidOperationException("Legion config must contain at least 13 entities and 44 cards, with 80 stages and 20 waves.");
             var ids = new HashSet<string>();
             foreach (var u in data.units)
                 if (u == null || !ids.Add(u.id) || u.hp <= 0 || u.interval <= 0 || u.range < 0 || u.speed <= 0 || (!u.IsEnemy && u.population <= 0) || string.IsNullOrEmpty(u.prefabKey))
@@ -45,7 +45,8 @@ namespace Legion
             foreach (var w in data.waves)
             {
                 float sum = 0;
-                if (w == null || w.ratios == null || w.ratios.Length != 5 || w.end <= w.start || w.budget < 0) throw new InvalidOperationException("Invalid wave.");
+                if (w == null || w.ratios == null || w.ratios.Length < 1 || (w.enemyIds!=null&&w.enemyIds.Length>0?w.enemyIds.Length!=w.ratios.Length:w.ratios.Length!=5) || w.end <= w.start || w.budget < 0) throw new InvalidOperationException("Invalid wave.");
+                if(w.enemyIds!=null)foreach(var id in w.enemyIds){var enemy=Array.Find(data.units,x=>x.id==id);if(enemy==null||!enemy.IsEnemy||enemy.IsBoss)throw new InvalidOperationException("Invalid wave enemy: "+id);}
                 foreach (var ratio in w.ratios) { if (ratio < 0) throw new InvalidOperationException("Negative ratio."); sum += ratio; }
                 if (Mathf.Abs(sum - 1) > 0.0001f) throw new InvalidOperationException("Wave ratios must sum to one.");
             }
@@ -53,3 +54,4 @@ namespace Legion
         }
     }
 }
+

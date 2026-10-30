@@ -1,0 +1,109 @@
+{
+  "entries": [
+    {
+      "name": "B01_CorrosiveHive",
+      "pixelsPerUnit": 842.0657276995304,
+      "pivotX": 0.5014049727520437,
+      "pivotY": 0.03515625,
+      "bodyScale": 1
+    },
+    {
+      "name": "B02_IronWarlord",
+      "pixelsPerUnit": 656.8020304568528,
+      "pivotX": 0.5026041666666666,
+      "pivotY": 0.03125,
+      "bodyScale": 1
+    },
+    {
+      "name": "E01_Crawler",
+      "pixelsPerUnit": 1432.8235294117646,
+      "pivotX": 0.5009765625,
+      "pivotY": 0.18150136475044565,
+      "bodyScale": 1
+    },
+    {
+      "name": "E02_IronShell",
+      "pixelsPerUnit": 1550.840579710145,
+      "pivotX": 0.5089049258474577,
+      "pivotY": 0.09937820803140096,
+      "bodyScale": 1
+    },
+    {
+      "name": "E03_Stinger",
+      "pixelsPerUnit": 1425.2047904191616,
+      "pivotX": 0.5188415910676901,
+      "pivotY": 0.059198542805100174,
+      "bodyScale": 1
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "pixelsPerUnit": 1596.6627906976744,
+      "pivotX": 0.5274607703281027,
+      "pivotY": 0.10160427807486627,
+      "bodyScale": 1
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "pixelsPerUnit": 1411.688622754491,
+      "pivotX": 0.5021398002853067,
+      "pivotY": 0.09881840596881097,
+      "bodyScale": 1
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "pixelsPerUnit": 1258.2575342465752,
+      "pivotX": 0.5467662519290123,
+      "pivotY": 0.05996559289383563,
+      "bodyScale": 1
+    },
+    {
+      "name": "U01_ShieldGuard",
+      "pixelsPerUnit": 1355.4614412136534,
+      "pivotX": 0.5331432644333571,
+      "pivotY": 0.1025147990720765,
+      "bodyScale": 1
+    },
+    {
+      "name": "U02_Rifleman",
+      "pixelsPerUnit": 1635.5688073394497,
+      "pivotX": 0.5386762360446571,
+      "pivotY": 0.14569036575313732,
+      "bodyScale": 1
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "pixelsPerUnit": 1596.7829670329672,
+      "pivotX": 0.5608723958333334,
+      "pivotY": 0.0625,
+      "bodyScale": 1
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "pixelsPerUnit": 2045.0747663551401,
+      "pivotX": 0.4916158536585366,
+      "pivotY": 0.07286835602877795,
+      "bodyScale": 1
+    },
+    {
+      "name": "U05_Medic",
+      "pixelsPerUnit": 1388.9354375896698,
+      "pivotX": 0.501993620414673,
+      "pivotY": 0.16507177033492804,
+      "bodyScale": 1
+    },
+    {
+      "name": "U06_Engineer",
+      "pixelsPerUnit": 1763.3796159527326,
+      "pivotX": 0.568830242510699,
+      "pivotY": 0.06470035308335764,
+      "bodyScale": 1
+    },
+    {
+      "name": "U07_Blade",
+      "pixelsPerUnit": 1892.5045871559635,
+      "pivotX": 0.5,
+      "pivotY": 0.05851528384279481,
+      "bodyScale": 1
+    }
+  ]
+}

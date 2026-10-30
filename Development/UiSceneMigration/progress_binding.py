@@ -1,0 +1,8 @@
+from pathlib import Path
+p=Path('Assets/Script/Runtime/Legion/LegionBaseController.Tasks44.cs');s=p.read_text(encoding='utf8').replace('ui.Box(progress,"Fill",0,0,value,1,','ui.Fill(progress,"Fill",0,0,1,1,value,').replace('ui.Box(track,"Fill",0,0,Mathf.Clamp01((end-.045f)/.815f),1,LegionUi.Amber)','ui.Fill(track,"Fill",0,0,1,1,Mathf.Clamp01((end-.045f)/.815f),LegionUi.Amber)');p.write_text(s,encoding='utf8')
+p=Path('Assets/Script/Runtime/Legion/LegionGameController.cs');s=p.read_text(encoding='utf8')
+s=s.replace('xp=ui.Box(top,"Experience",0.04f,0.035f,0.01f,0.035f,LegionUi.Accent).GetComponent<Image>()','xp=ui.Fill(top,"Experience",0.04f,0.035f,0.92f,0.035f,0,LegionUi.Accent)')
+s=s.replace('bossHealth=ui.Box(top,"BossHealth",0.04f,0.09f,0.92f,0.018f,new Color(0.7f,0.40f,0.31f)).GetComponent<Image>()','bossHealth=ui.Fill(top,"BossHealth",0.04f,0.09f,0.92f,0.018f,1,new Color(0.7f,0.40f,0.31f))')
+s=s.replace('xp.rectTransform.anchorMax=new Vector2(0.04f+0.92f*Mathf.Clamp01(World.Experience/CombatMath.ExperienceNeeded(World.Level)),0.07f);','xp.fillAmount=Mathf.Clamp01(World.Experience/CombatMath.ExperienceNeeded(World.Level));').replace('bossHealth.rectTransform.anchorMax=new Vector2(0.04f+0.92f*u.hp/u.maxHp,0.108f);','bossHealth.fillAmount=u.hp/u.maxHp;')
+p.write_text(s,encoding='utf8')
+p=Path('Assets/Editor/SceneViews/UiSceneMigration.cs');s=p.read_text(encoding='utf8').replace('if(name=="Fill"||name=="Experience"||name=="BossHealth"||node.GetComponent<LegionChestGlow>()!=null)node.preserveDesign=false;','if(node.GetComponent<LegionChestGlow>()!=null)node.preserveDesign=false;');p.write_text(s,encoding='utf8')

@@ -1,0 +1,21 @@
+{
+  "editMode": {
+    "passed": 224,
+    "failed": 0
+  },
+  "playMode": {
+    "passed": 25,
+    "failed": 0
+  },
+  "bindingScenarios": "passed",
+  "previewResolutions": [
+    "540x960",
+    "360x800"
+  ],
+  "windowsBuild": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 181312357
+  }
+}

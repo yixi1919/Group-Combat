@@ -33,23 +33,27 @@ SpriteAtlas:
     variantMultiplier: 1
     packables:
     - {fileID: 21300000, guid: 5b6c43254ed76bf4daa71f84067c41ed, type: 3}
+    - {fileID: 21300000, guid: 68822851108794c49b3dbcffed09045f, type: 3}
     - {fileID: 21300000, guid: fc00be242e15f4e4584c4fa22e032366, type: 3}
     - {fileID: 21300000, guid: 615b6e64cc738554c8d34f33d911decc, type: 3}
     - {fileID: 21300000, guid: b12760c6eab02a445b97a1c695adc028, type: 3}
     - {fileID: 21300000, guid: e5f8c9bcf9190d149b21f594ced91995, type: 3}
     - {fileID: 21300000, guid: 45f003ceae6bd0743904c36eefee26f7, type: 3}
     - {fileID: 21300000, guid: 1ea897a81daba514180d9ef8163fcc69, type: 3}
+    - {fileID: 21300000, guid: 1a591dac28386c2489675c3e9161e7ba, type: 3}
     - {fileID: 21300000, guid: f3cdbb8c9bf0eb745a6443831ab9a69b, type: 3}
     - {fileID: 21300000, guid: 0a1eca37ed89db444b604fb5389031fa, type: 3}
     - {fileID: 21300000, guid: 26eb348303fe2c84cb69062756b210a9, type: 3}
     - {fileID: 21300000, guid: 30252066b8610a640aaec8b8f6463552, type: 3}
     - {fileID: 21300000, guid: 7efbfa21eebe8b94599e5703b4bd997b, type: 3}
     - {fileID: 21300000, guid: 13d116b19acadf949aee17dbbb3b7893, type: 3}
+    - {fileID: 21300000, guid: 38d1f85b55a782c41a1a0a411c3b264f, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
     packedSpriteRenderDataKeys:
     - 7efbfa21eebe8b94599e5703b4bd997b: 21300000
+    - 68822851108794c49b3dbcffed09045f: 21300000
     - 13d116b19acadf949aee17dbbb3b7893: 21300000
     - 26eb348303fe2c84cb69062756b210a9: 21300000
     - fc00be242e15f4e4584c4fa22e032366: 21300000
@@ -59,12 +63,15 @@ SpriteAtlas:
     - b12760c6eab02a445b97a1c695adc028: 21300000
     - 0a1eca37ed89db444b604fb5389031fa: 21300000
     - 1ea897a81daba514180d9ef8163fcc69: 21300000
+    - 38d1f85b55a782c41a1a0a411c3b264f: 21300000
     - f3cdbb8c9bf0eb745a6443831ab9a69b: 21300000
+    - 1a591dac28386c2489675c3e9161e7ba: 21300000
     - e5f8c9bcf9190d149b21f594ced91995: 21300000
     - 45f003ceae6bd0743904c36eefee26f7: 21300000
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
   - {fileID: 21300000, guid: 7efbfa21eebe8b94599e5703b4bd997b, type: 3}
+  - {fileID: 21300000, guid: 68822851108794c49b3dbcffed09045f, type: 3}
   - {fileID: 21300000, guid: 13d116b19acadf949aee17dbbb3b7893, type: 3}
   - {fileID: 21300000, guid: 26eb348303fe2c84cb69062756b210a9, type: 3}
   - {fileID: 21300000, guid: fc00be242e15f4e4584c4fa22e032366, type: 3}
@@ -74,11 +81,14 @@ SpriteAtlas:
   - {fileID: 21300000, guid: b12760c6eab02a445b97a1c695adc028, type: 3}
   - {fileID: 21300000, guid: 0a1eca37ed89db444b604fb5389031fa, type: 3}
   - {fileID: 21300000, guid: 1ea897a81daba514180d9ef8163fcc69, type: 3}
+  - {fileID: 21300000, guid: 38d1f85b55a782c41a1a0a411c3b264f, type: 3}
   - {fileID: 21300000, guid: f3cdbb8c9bf0eb745a6443831ab9a69b, type: 3}
+  - {fileID: 21300000, guid: 1a591dac28386c2489675c3e9161e7ba, type: 3}
   - {fileID: 21300000, guid: e5f8c9bcf9190d149b21f594ced91995, type: 3}
   - {fileID: 21300000, guid: 45f003ceae6bd0743904c36eefee26f7, type: 3}
   m_PackedSpriteNamesToIndex:
   - U05_Medic
+  - B02_IronWarlord
   - U06_Engineer
   - U03_ArmorBreaker
   - B02_IronWarlord_v2
@@ -88,7 +98,9 @@ SpriteAtlas:
   - E02_IronShell
   - U02_Rifleman
   - E05_ShieldDrone
+  - U07_Blade
   - U01_ShieldGuard
+  - E06_SiegeBeast
   - E03_Stinger
   - E04_ToxicBomber
   m_RenderDataMap: {}

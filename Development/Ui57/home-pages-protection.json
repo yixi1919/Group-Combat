@@ -1,0 +1,22 @@
+{
+  "Tasks": {
+    "records": 836,
+    "changed": 0,
+    "ids": []
+  },
+  "Expedition": {
+    "records": 1018,
+    "changed": 0,
+    "ids": []
+  },
+  "Research": {
+    "records": 457,
+    "changed": 0,
+    "ids": []
+  },
+  "Supply": {
+    "records": 1269,
+    "changed": 0,
+    "ids": []
+  }
+}

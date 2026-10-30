@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text;
@@ -13,13 +13,33 @@ public static class LegionProjectBuilder
 {
     [Serializable] private class Envelope{public int schemaVersion;public string balanceVersion,contentHash,payload;}
     [Serializable] private class Data{public string balanceVersion,sourceHash;public Unit[] units;public Card[] cards;public Wave[] waves;public Stage[] stages;public int[] levelCosts,starFragments,starCoins;public float[] starMultipliers;}
-    [Serializable] private class Unit{public string id,name,prefabKey,spriteKey,description;public int kind,damageType,population,aoeLimit,threat;public bool heavy,mechanical;public float xp,hp,attack,interval,range,speed,armor,healing,spawnTime;}
+    [Serializable] private class Unit{public string id,name,prefabKey,spriteKey,description;public int spawnCount=1;public int kind,damageType,population,aoeLimit,threat;public bool heavy,mechanical;public float xp,hp,attack,interval,range,speed,armor,healing,spawnTime;public float visualScale=1;}
     [Serializable] private class Card{public string id,name,requiredUnit,description;public int category,weight,maxStacks,requiredCount;public bool rare;public CardEffectDefinition[] effects;}
-    [Serializable] private class Wave{public string id;public float start,end,budget;public float[] ratios;}
-    [Serializable] private class Stage{public string id,name,mechanic;public int index,coins,fragments;public float multiplier,enemyHealthScale,enemyDamageScale,bossHealthScale,budgetScale,enemyDamageTakenMultiplier;}
+    [Serializable] private class Wave{public string id;public float start,end,budget;public float[] ratios;public string[] enemyIds;}
+    [Serializable] private class Stage{public string id,name,mechanic;public int index,coins,fragments;public float multiplier,enemyHealthScale,enemyDamageScale,bossHealthScale,budgetScale,enemyDamageTakenMultiplier;public float enemyStrength=1;}
     private const string Root="Assets/Resources/Legion";
     [MenuItem("Legion/Build Project Content")]
-    public static void Build()
+    public static void Build()=>BuildInternal(true);
+    public static void BuildBalanceOnly()=>BuildInternal(false);
+    public static void RefreshUnitArt()
+    {
+        if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode first.");
+        var config=AssetDatabase.LoadAssetAtPath<LegionGameConfig>(Root+"/GameConfig.asset");
+        foreach(var d in config.units)
+        {
+            string path="Assets/Resources/"+d.prefabKey+".prefab";var contents=PrefabUtility.LoadPrefabContents(path);
+            try
+            {
+                var view=contents.GetComponent<LegionUnitView>();var sprite=(d.kind>=UnitKind.SoftLarva?Enemy66Art.Creature(d.id):AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/"+d.spriteKey+".png"));
+                if(view==null||sprite==null)throw new InvalidDataException("Missing unit art: "+d.id);
+                view.body.sprite=sprite;view.body.transform.localScale=Vector3.one*(d.kind>=UnitKind.SoftLarva?1/sprite.bounds.size.y:FieldScifiArtImporter.BodyScale(d.spriteKey,sprite,d.IsBoss));
+            PrefabUtility.SaveAsPrefabAsset(contents,path);
+            }
+            finally{PrefabUtility.UnloadPrefabContents(contents);}
+        }
+        AssetDatabase.SaveAssets();
+    }
+    private static void BuildInternal(bool rebuildScenes)
     {
         if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode before building project content.");
         var envelope=JsonUtility.FromJson<Envelope>(File.ReadAllText("Development/ConfigSource/balance.json"));
@@ -30,9 +50,9 @@ public static class LegionProjectBuilder
         for(int i=0;i<data.units.Length;i++)
         {
             var d=data.units[i];string path=Root+"/Definitions/"+d.id+".asset";
-            UnitDefinitionSO u=i>=11?Asset<BossDefinitionSO>(path):i>=6?Asset<EnemyDefinitionSO>(path):Asset<UnitDefinitionSO>(path);
-            u.id=d.id;u.displayName=d.name;u.kind=(UnitKind)d.kind;u.damageType=(DamageKind)d.damageType;u.heavy=d.heavy;u.mechanical=d.mechanical;u.hp=d.hp;u.attack=d.attack;u.interval=d.interval;u.range=d.range;u.speed=d.speed;u.armor=d.armor;u.healing=d.healing;u.population=d.population;u.aoeLimit=d.aoeLimit;u.description=d.description;u.prefabKey=d.prefabKey;u.spriteKey=d.spriteKey;
-            if(u is EnemyDefinitionSO e){e.threat=d.threat;e.experience=d.xp;}if(u is BossDefinitionSO b)b.spawnTime=d.spawnTime;config.units[i]=u;EditorUtility.SetDirty(u);
+            var kind=(UnitKind)d.kind;UnitDefinitionSO u=kind==UnitKind.Hive||kind==UnitKind.Warlord?Asset<BossDefinitionSO>(path):kind>=UnitKind.Crawler&&kind!=UnitKind.Blade?Asset<EnemyDefinitionSO>(path):Asset<UnitDefinitionSO>(path);
+            u.id=d.id;u.displayName=d.name;u.kind=(UnitKind)d.kind;u.damageType=(DamageKind)d.damageType;u.heavy=d.heavy;u.mechanical=d.mechanical;u.hp=d.hp;u.attack=d.attack;u.interval=d.interval;u.range=d.range;u.speed=d.speed;u.armor=d.armor;u.healing=d.healing;u.population=d.population;u.aoeLimit=d.aoeLimit;u.description=d.description;u.prefabKey=d.prefabKey;u.spriteKey=d.spriteKey;u.visualScale=d.visualScale>0?d.visualScale:1;
+            if(u is EnemyDefinitionSO e){e.spawnCount=Mathf.Max(1,d.spawnCount);e.threat=d.threat;e.experience=d.xp;}if(u is BossDefinitionSO b)b.spawnTime=d.spawnTime;config.units[i]=u;EditorUtility.SetDirty(u);
         }
         config.cards=new CardDefinitionSO[data.cards.Length];
         for(int i=0;i<data.cards.Length;i++)
@@ -41,15 +61,15 @@ public static class LegionProjectBuilder
             c.effects=d.effects;
             config.cards[i]=c;EditorUtility.SetDirty(c);
         }
-        config.waves=new WaveDefinitionSO[data.waves.Length];for(int i=0;i<data.waves.Length;i++){var d=data.waves[i];var w=Asset<WaveDefinitionSO>(Root+"/Definitions/"+d.id+".asset");w.id=d.id;w.start=d.start;w.end=d.end;w.budget=d.budget;w.ratios=d.ratios;config.waves[i]=w;EditorUtility.SetDirty(w);}
-        config.stages=new StageDefinitionSO[data.stages.Length];for(int i=0;i<data.stages.Length;i++){var d=data.stages[i];var s=Asset<StageDefinitionSO>(Root+"/Definitions/"+d.id+".asset");s.id=d.id;s.displayName=d.name;s.mechanic=d.mechanic;s.index=d.index;s.multiplier=d.multiplier;s.coins=d.coins;s.fragments=d.fragments;s.enemyHealthScale=d.enemyHealthScale;s.enemyDamageScale=d.enemyDamageScale;s.bossHealthScale=d.bossHealthScale;s.budgetScale=d.budgetScale;s.enemyDamageTakenMultiplier=d.enemyDamageTakenMultiplier;config.stages[i]=s;EditorUtility.SetDirty(s);}
+        config.waves=new WaveDefinitionSO[data.waves.Length];for(int i=0;i<data.waves.Length;i++){var d=data.waves[i];var w=Asset<WaveDefinitionSO>(Root+"/Definitions/"+d.id+".asset");w.id=d.id;w.start=d.start;w.end=d.end;w.budget=d.budget;w.ratios=d.ratios;w.enemyIds=d.enemyIds;config.waves[i]=w;EditorUtility.SetDirty(w);}
+        config.stages=new StageDefinitionSO[data.stages.Length];for(int i=0;i<data.stages.Length;i++){var d=data.stages[i];var s=Asset<StageDefinitionSO>(Root+"/Definitions/"+d.id+".asset");s.id=d.id;s.displayName=d.name;s.mechanic=d.mechanic;s.index=d.index;s.multiplier=d.multiplier;s.coins=d.coins;s.fragments=d.fragments;s.enemyHealthScale=d.enemyHealthScale;s.enemyDamageScale=d.enemyDamageScale;s.bossHealthScale=d.bossHealthScale;s.budgetScale=d.budgetScale;s.enemyDamageTakenMultiplier=d.enemyDamageTakenMultiplier;s.enemyStrength=d.enemyStrength;config.stages[i]=s;EditorUtility.SetDirty(s);}
         config.levelCosts=data.levelCosts;config.starCoins=data.starCoins;config.starFragments=data.starFragments;config.starMultipliers=data.starMultipliers;
         string[] tables={"units","cards","waves","stages"};config.sourceTables=new CsvTableAsset[4];for(int i=0;i<4;i++){var t=Asset<CsvTableAsset>(Root+"/Tables/"+tables[i]+".asset");var rows=Csv(File.ReadAllText("Development/ConfigSource/"+tables[i]+".csv"));t.headers=rows[0];t.rows=new List<CsvTableAsset.Row>();for(int r=1;r<rows.Count;r++)t.rows.Add(new CsvTableAsset.Row{cells=rows[r]});config.sourceTables[i]=t;EditorUtility.SetDirty(t);}
         LegionConfigRepository.Validate(config);EditorUtility.SetDirty(config);
-        var catalog=Asset<LevelCatalog>("Assets/Resources/LevelCatalog.asset");var chapter=new LevelCatalog.ChapterDefinition{chapterId="chapter-1",displayNameKey="荒原防线",sceneName="GamePlay"};foreach(var s in config.stages)chapter.levels.Add(new LevelCatalog.LevelDefinition{levelId=s.id,displayNameKey=s.displayName,unlockedByDefault=s.index==0});catalog.chapters=new List<LevelCatalog.ChapterDefinition>{chapter};EditorUtility.SetDirty(catalog);
+        var catalog=Asset<LevelCatalog>("Assets/Resources/LevelCatalog.asset");catalog.chapters=new List<LevelCatalog.ChapterDefinition>();for(int i=0;i<ProgressionRules.ChapterCount;i++){var chapter=new LevelCatalog.ChapterDefinition{chapterId="chapter-"+(i+1),displayNameKey=ProgressionRules.ChapterNames[i],sceneName="GamePlay"};foreach(var stage in config.stages)if(stage.index/8==i)chapter.levels.Add(new LevelCatalog.LevelDefinition{levelId=stage.id,displayNameKey=stage.displayName,unlockedByDefault=stage.index==0});catalog.chapters.Add(chapter);}EditorUtility.SetDirty(catalog);
         AssetDatabase.DeleteAsset(Root+"/Definitions/C07.asset");
-        var white=CreateWhite();CreatePrefabs(config,white);CreateAudio();AssetDatabase.SaveAssets();BuildScenes();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
-        Debug.Log("Legion content ready: 13 unit prefabs, "+config.cards.Length+" cards, 20 waves, 8 stages; balance "+config.balanceVersion+" / "+config.contentHash);
+        var white=CreateWhite();CreatePrefabs(config,white);if(rebuildScenes)CreateAudio();AssetDatabase.SaveAssets();if(rebuildScenes)BuildScenes();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
+        Debug.Log("Legion content ready: "+config.units.Length+" unit prefabs, "+config.cards.Length+" cards, 20 waves, 8 stages; balance "+config.balanceVersion+" / "+config.contentHash);
     }
     private static T Asset<T>(string path)where T:ScriptableObject
     {var asset=AssetDatabase.LoadAssetAtPath<T>(path);if(asset!=null)return asset;Directory.CreateDirectory(Path.GetDirectoryName(path));asset=ScriptableObject.CreateInstance<T>();AssetDatabase.CreateAsset(asset,path);return asset;}
@@ -80,8 +100,8 @@ public static class LegionProjectBuilder
         if(shadowMaterial==null){shadowMaterial=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(shadowMaterial,shadowPath);}shadowMaterial.mainTexture=white.texture;shadowMaterial.color=Color.white;EditorUtility.SetDirty(shadowMaterial);
         foreach(var d in config.units)
         {
-            var root=new GameObject(d.id+"_"+d.displayName);var view=root.AddComponent<LegionUnitView>();var body=new GameObject("Body");body.transform.SetParent(root.transform,false);view.body=body.AddComponent<SpriteRenderer>();view.body.sprite=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/"+d.spriteKey+".png");
-            if(view.body.sprite==null)throw new InvalidDataException("Missing art "+d.spriteKey);float height=d.IsBoss?2.2f:1;body.transform.localScale=Vector3.one*(height/view.body.sprite.bounds.size.y);
+            var root=new GameObject(d.id+"_"+d.displayName);var view=root.AddComponent<LegionUnitView>();var body=new GameObject("Body");body.transform.SetParent(root.transform,false);view.body=body.AddComponent<SpriteRenderer>();view.body.sprite=(d.kind>=UnitKind.SoftLarva?Enemy66Art.Creature(d.id):AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/"+d.spriteKey+".png"));
+            if(view.body.sprite==null)throw new InvalidDataException("Missing art "+d.spriteKey);var flash=AssetDatabase.LoadAssetAtPath<Material>(Root+"/Effects/HitFlash.mat");if(flash!=null)view.body.sharedMaterial=flash;float height=d.IsBoss?2.2f:1;body.transform.localScale=Vector3.one*(d.kind>=UnitKind.SoftLarva?1/view.body.sprite.bounds.size.y:FieldScifiArtImporter.BodyScale(d.spriteKey,view.body.sprite,d.IsBoss));
             var shade=new GameObject("FootShadow");shade.transform.SetParent(root.transform,false);shade.transform.localScale=Vector3.one*(d.IsBoss?2.2f:1);
             shade.AddComponent<MeshFilter>().sharedMesh=shadowMesh;view.shadow=shade.AddComponent<MeshRenderer>();view.shadow.sharedMaterial=shadowMaterial;view.shadow.sortingOrder=0;
             view.health=Bar(root,"Health",white,new Vector3(0,height+0.15f,0),new Color(0.4f,0.7f,0.6f));view.shield=Bar(root,"Shield",white,new Vector3(0,height+0.24f,0),Color.cyan);view.tierMarker=Bar(root,"FusionTier",white,new Vector3(0,height+.4f,0),Color.white);view.tierMarker.transform.localRotation=Quaternion.Euler(0,0,45);

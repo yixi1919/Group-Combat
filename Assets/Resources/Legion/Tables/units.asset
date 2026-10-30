@@ -15,10 +15,11 @@ MonoBehaviour:
   headers:
   - id
   - name
+  - description
   - kind
+  - damageType
   - heavy
   - mechanical
-  - damageType
   - hp
   - attack
   - interval
@@ -30,176 +31,192 @@ MonoBehaviour:
   - healing
   - threat
   - xp
-  - description
   - spawnTime
+  - visualScale
+  - spawnCount
   - prefabKey
   - spriteKey
   rows:
   - cells:
     - U01
     - "\u76FE\u536B"
+    - "\u4F18\u5148\u62E6\u622A\u6700\u8FD1\u654C\u4EBA\uFF1B\u53D7\u51FB\u4E0D\u8FFD\u51FA\u519B\u56E2\u534A\u5F84"
     - 0
+    - 1
     - True
     - False
-    - 1
-    - 165.0
+    - 165
     - 7.5
-    - 1.1
-    - 0.9
-    - 3.3
+    - 1.10000002384186
+    - 0.899999976158142
+    - 3.29999995231628
     - 35
     - 1
     - 1
-    - 0.0
     - 0
     - 0
-    - "\u4F18\u5148\u62E6\u622A\u6700\u8FD1\u654C\u4EBA\uFF1B\u53D7\u51FB\u4E0D\u8FFD\u51FA\u519B\u56E2\u534A\u5F84"
     - 0
+    - 0
+    - 1
+    - 1
     - Legion/Units/U01_ShieldGuard
     - Art/FieldScifi02/U01_ShieldGuard
   - cells:
     - U02
     - "\u6B65\u67AA\u624B"
+    - "\u5C31\u8FD1\u653B\u51FB\uFF0C\u53EF\u8FB9\u79FB\u52A8\u8FB9\u5C04\u51FB\uFF1B\u79FB\u52A8\u4E0D\u4F1A\u4E2D\u65AD\u5C04\u51FB\u524D\u6447\uFF0C\u671D\u5411\u7531\u653B\u51FB\u76EE\u6807\u51B3\u5B9A\u3002"
+    - 1
     - 1
     - False
     - False
-    - 1
     - 71.25
-    - 9.0
-    - 0.7
+    - 9
+    - 0.699999988079071
     - 5.5
-    - 2.6
+    - 2.59999990463257
     - 5
     - 1
     - 1
-    - 0.0
     - 0
     - 0
-    - "\u4F18\u5148\u4F4E\u8840\u76EE\u6807\uFF1B\u79FB\u52A8\u4E2D\u653B\u51FB\u524D\u6447\u53EF\u4E2D\u65AD"
     - 0
+    - 0
+    - 1
+    - 1
     - Legion/Units/U02_Rifleman
     - Art/FieldScifi02/U02_Rifleman
   - cells:
     - U03
     - "\u7834\u7532\u624B"
+    - "\u72D9\u51FB\u624B\u4F18\u5148\u653B\u51FB\u5C04\u7A0B\u5185\u7684\u9AD8\u5A01\u80C1\u76EE\u6807\uFF0C\u5176\u6B21\u91CD\u7532\u76EE\u6807\uFF0C\u540C\u4F18\u5148\u7EA7\u5C31\u8FD1\u653B\u51FB\uFF1B\u53EF\u79FB\u52A8\u5C04\u51FB\uFF0C\u5F39\u9053\u547D\u4E2D\u5355\u4F53\uFF0C\u4E0D\u7A7F\u900F\u3002"
+    - 2
     - 2
     - False
     - False
-    - 2
     - 63.75
-    - 24.0
-    - 1.8
+    - 24
+    - 1.79999995231628
     - 6
     - 2.5
     - 5
     - 1
     - 1
-    - 0.0
     - 0
     - 0
-    - "\u4F18\u5148\u91CD\u7532\uFF1B\u5F39\u9053\u547D\u4E2D\u5355\u4F53\uFF0C\u4E0D\u7A7F\u900F"
     - 0
+    - 0
+    - 1
+    - 1
     - Legion/Units/U03_ArmorBreaker
     - Art/FieldScifi02/U03_ArmorBreaker
   - cells:
     - U04
     - "\u69B4\u5F39\u673A\u5175"
+    - "\u5C31\u8FD1\u653B\u51FB\uFF1B\u57FA\u7840\u7206\u70B8\u534A\u5F840.728\u7C73\uFF0C\u8303\u56F4\u5185\u5168\u90E8\u654C\u4EBA\u53D7\u5230\u4F24\u5BB3\uFF0C\u65E0\u8DDD\u79BB\u8870\u51CF\u3001\u53CB\u519B\u65E0\u4F24\u3002\u65E0\u7532\u76EE\u6807\u6309\u6B63\u5E38\u4F24\u5BB3\uFF1B\u5BF9\u91CD\u7532\u7684\u4F24\u5BB3\u500D\u7387\u4EC533%\uFF0C\u4ECD\u53D7\u62A4\u7532\u6570\u503C\u51CF\u514D\uFF0C\u4E0D\u9002\u5408\u6253\u91CD\u7532\u3002"
+    - 3
     - 3
     - True
     - True
-    - 3
     - 112.5
     - 16.5
-    - 2.2
+    - 1.692307728987477
     - 5
     - 2.25
     - 20
     - 1
-    - 5
-    - 0.0
+    - 224
     - 0
     - 0
-    - "\u4F18\u5148\u5BC6\u96C6\u70B9\uFF1B\u534A\u5F841.6\u7C73\uFF0C\u4F24\u5BB3\u4E0D\u8870\u51CF"
     - 0
+    - 0
+    - 1
+    - 1
     - Legion/Units/U04_GrenadeMech
     - Art/FieldScifi02/U04_GrenadeMech
   - cells:
     - U05
     - "\u533B\u7597\u5175"
+    - "\u4F18\u5148\u751F\u7269\u7F3A\u8840\u6BD4\u4F8B\uFF1B18HP\u6BCF\u79D2\u5355\u4F53\u6CBB\u7597"
     - 4
-    - False
-    - False
     - 0
-    - 60.0
-    - 0.0
+    - False
+    - False
+    - 60
+    - 0
     - 1
     - 4.5
-    - 2.7
+    - 2.70000004768372
     - 0
     - 1
     - 1
     - 13.5
     - 0
     - 0
-    - "\u4F18\u5148\u751F\u7269\u7F3A\u8840\u6BD4\u4F8B\uFF1B18HP\u6BCF\u79D2\u5355\u4F53\u6CBB\u7597"
     - 0
+    - 1
+    - 1
     - Legion/Units/U05_Medic
     - Art/FieldScifi02/U05_Medic
   - cells:
     - U06
     - "\u5DE5\u7A0B\u5175"
+    - "\u53EF\u4FEE\u7406\u673A\u68B0\u5355\u4F4D\uFF0C\u4E5F\u6709\u4E00\u5B9A\u7684\u4F5C\u6218\u80FD\u529B\u3002\u4F18\u5148\u7EF4\u4FEE\u8303\u56F4\u5185\u53D7\u4F24\u7684\u673A\u68B0\u5355\u4F4D\uFF1B\u6CA1\u6709\u7EF4\u4FEE\u76EE\u6807\u65F6\u653B\u51FB\u654C\u4EBA\uFF0C\u7EF4\u4FEE\u4E0E\u653B\u51FB\u4E0D\u540C\u65F6\u8FDB\u884C\u3002"
     - 5
+    - 1
     - False
     - True
-    - 1
     - 78.75
-    - 6.0
+    - 6
     - 1
     - 4.5
-    - 2.35
+    - 2.34999990463257
     - 10
     - 1
     - 1
     - 10.5
     - 0
     - 0
-    - "\u673A\u68B0\u7F3A\u8840\u65F6\u7EF4\u4FEE\u4F18\u5148\uFF1B\u5426\u5219\u653B\u51FB\uFF1B\u4E0D\u540C\u65F6\u8F93\u51FA\u7EF4\u4FEE"
     - 0
+    - 1
+    - 1
     - Legion/Units/U06_Engineer
     - Art/FieldScifi02/U06_Engineer
   - cells:
     - E01
     - "\u722C\u884C\u866B"
+    - "\u8FD1\u6218\u5305\u56F4\uFF1B\u63A5\u654C\u540E\u653B\u51FB"
     - 6
-    - False
-    - False
     - 1
+    - False
+    - False
     - 55
     - 7
-    - 1.2
-    - 0.8
-    - 3.3000000000000003
+    - 1.20000004768372
+    - 0.800000011920929
+    - 3.29999995231628
     - 0
     - 0
     - 1
     - 0
     - 1
-    - 1.0
-    - "\u8FD1\u6218\u5305\u56F4\uFF1B\u63A5\u654C\u540E\u653B\u51FB"
+    - 1
     - 0
+    - 1
+    - 1
     - Legion/Units/E01_Crawler
     - Art/FieldScifi02/E01_Crawler
   - cells:
     - E02
     - "\u94C1\u58F3\u5175"
+    - "\u7F13\u6162\u63A8\u7EBF\uFF1B\u4F18\u5148\u6700\u8FD1\u5355\u4F4D"
     - 7
-    - True
-    - True
     - 1
+    - True
+    - True
     - 180
     - 13
-    - 1.6
-    - 0.8
+    - 1.60000002384186
+    - 0.800000011920929
     - 2.25
     - 30
     - 0
@@ -207,117 +224,273 @@ MonoBehaviour:
     - 0
     - 3
     - 2.5
-    - "\u7F13\u6162\u63A8\u7EBF\uFF1B\u4F18\u5148\u6700\u8FD1\u5355\u4F4D"
     - 0
+    - 1
+    - 1
     - Legion/Units/E02_IronShell
     - Art/FieldScifi02/E02_IronShell
   - cells:
     - E03
     - "\u9488\u523A\u866B"
+    - "\u8DDD\u519B\u56E24\u7C73\u505C\u5C04\uFF1B\u53D7\u8D34\u8EAB\u540E\u9000\u81F35\u7C73"
     - 8
-    - False
-    - False
     - 2
+    - False
+    - False
     - 65
     - 9
     - 1.5
     - 4
-    - 2.7
+    - 2.70000004768372
     - 0
     - 0
     - 1
     - 0
     - 2
     - 1.5
-    - "\u8DDD\u519B\u56E24\u7C73\u505C\u5C04\uFF1B\u53D7\u8D34\u8EAB\u540E\u9000\u81F35\u7C73"
     - 0
+    - 1
+    - 1
     - Legion/Units/E03_Stinger
     - Art/FieldScifi02/E03_Stinger
   - cells:
     - E04
     - "\u6BD2\u7206\u866B"
+    - "1.2\u7C73\u63A5\u654C\u540E0.9\u79D2\u9884\u8B66\u81EA\u7206\uFF1B\u534A\u5F841.8\u7C73\uFF1B\u4E3B\u52A8\u51FB\u6740\u4E0D\u7206"
     - 9
-    - False
-    - False
     - 3
+    - False
+    - False
     - 45
     - 38
     - 1
-    - 0.8
-    - 4.65
+    - 0.800000011920929
+    - 4.65000009536743
     - 0
     - 0
     - 1
     - 0
     - 3
-    - 2.0
-    - "1.2\u7C73\u63A5\u654C\u540E0.9\u79D2\u9884\u8B66\u81EA\u7206\uFF1B\u534A\u5F841.8\u7C73\uFF1B\u4E3B\u52A8\u51FB\u6740\u4E0D\u7206"
+    - 2
     - 0
+    - 1
+    - 1
     - Legion/Units/E04_ToxicBomber
     - Art/FieldScifi02/E04_ToxicBomber
   - cells:
     - E05
     - "\u62A4\u76FE\u8702"
+    - "\u5730\u9762\u60AC\u6D6E\u5355\u4F4D\uFF1B\u7ED9\u534A\u5F843\u7C73\u654C\u4EBA20%\u51CF\u4F24\uFF0C\u4E0D\u53E0\u52A0\uFF1B\u5148\u51FB\u6740\u53EF\u7834\u9635"
     - 10
-    - True
-    - True
     - 1
+    - True
+    - True
     - 95
     - 5
-    - 1.6
-    - 0.8
+    - 1.60000002384186
+    - 0.800000011920929
     - 3.75
     - 15
     - 0
     - 1
     - 0
     - 4
-    - 3.0
-    - "\u5730\u9762\u60AC\u6D6E\u5355\u4F4D\uFF1B\u7ED9\u534A\u5F843\u7C73\u654C\u4EBA20%\u51CF\u4F24\uFF0C\u4E0D\u53E0\u52A0\uFF1B\u5148\u51FB\u6740\u53EF\u7834\u9635"
+    - 3
     - 0
+    - 1
+    - 1
     - Legion/Units/E05_ShieldDrone
     - Art/FieldScifi02/E05_ShieldDrone
   - cells:
     - B01
     - "\u8150\u8680\u6BCD\u5DE2"
+    - "\u5DE8\u578B\u8150\u8680\u6BCD\u5DE2\u3002\u4FDD\u7559\u9178\u6DB2\u6247\u5F62\u3001\u53EC\u5524\u4E0E\u534A\u8840\u6BD2\u6C60\uFF0C\u989D\u5916\u5468\u671F\u65CB\u8F6C\u626B\u5C0410\u53D1\u5B50\u5F39\u3002"
     - 11
+    - 1
     - True
     - False
-    - 1
-    - 2400
+    - 9600
     - 15
     - 1
-    - 1.2
-    - 0.8
+    - 1.20000004768372
+    - 0.800000011920929
     - 20
     - 0
     - 1
     - 0
     - 0
-    - 30.0
-    - "\u9178\u6DB2\u6247\u5F62\uFF1A1.2\u79D2\u9884\u8B66\u540E60\u5EA6\u6247\u5F6218\u7206\u7834\u4F24\u5BB3\uFF1B8\u79D2CD\uFF1B\u53EC\u55244\u53EA\u722C\u866B\uFF0C\u6BCF20\u79D2\uFF1B\u8BA1\u5165\u53EC\u5524\u4E0A\u965012\u53EA\uFF0C\u4E0D\u7ED9\u7ECF\u9A8C\uFF1B50%\u8840\u540E\u6BD2\u6C602\u5904\uFF0C\u5EF6\u8FDF1.5\u79D2\uFF1B\u6BCF\u79D24\u4F24\uFF0C\u6301\u7EED5\u79D2"
+    - 30
     - 240
+    - 2
+    - 1
     - Legion/Units/B01_CorrosiveHive
-    - Art/FieldScifi02/B01_CorrosiveHive
+    - Art/Boss82/B01
   - cells:
     - B02
     - "\u94A2\u94C1\u7763\u519B"
+    - "\u5DE8\u578B\u94A2\u94C1\u7763\u519B\u3002\u4FDD\u7559\u51B2\u950B\u3001\u4E09\u70B9\u70AE\u51FB\u4E0E\u534A\u8840\u53EC\u5524\uFF0C\u989D\u5916\u5468\u671F\u65CB\u8F6C\u626B\u5C0410\u53D1\u5B50\u5F39\u3002"
     - 12
-    - True
-    - True
     - 1
-    - 5200
+    - True
+    - True
+    - 20800
     - 25
     - 1
-    - 1.2
-    - 1.3
+    - 1.20000004768372
+    - 1.29999995231628
     - 35
     - 0
     - 1
     - 0
     - 0
-    - 50.0
-    - "\u51B2\u950B\uFF1A1.5\u79D2\u77E9\u5F62\u7BAD\u5934\u9884\u8B66\uFF0C22\u7A7F\u7532\u4F24\u5BB3\uFF1B10\u79D2CD\uFF1B\u70AE\u51FB\uFF1A3\u4E2A\u534A\u5F841.6\u7C73\u7EA2\u5708\uFF0C1.4\u79D2\u540E18\u7206\u7834\u4F24\u5BB3\uFF1B12\u79D2CD\uFF1B50%\u8840\u540E\u6BCF18\u79D2\u53EC\u5524\u94C1\u58F32\u53EA\uFF1B\u4E0D\u4EA7\u7ECF\u9A8C"
+    - 50
     - 540
+    - 2
+    - 1
     - Legion/Units/B02_IronWarlord
-    - Art/FieldScifi02/B02_IronWarlord
+    - Art/Boss82/B02
+  - cells:
+    - E06
+    - "\u8680\u7532\u517D"
+    - "\u539A\u7532\u91CD\u578B\u751F\u7269\uFF0C\u4F4E\u9891\u77ED\u7A0B\u9178\u6DB2\u5C04\u51FB\u3002\u751F\u547D\u3001\u7532\u503C\u8F83\u9AD8\uFF0C\u5C04\u7A0B\u77ED\u3001\u653B\u901F\u4F4E\uFF1B\u62B5\u8FBE\u5C04\u7A0B\u540E\u505C\u6B65\u5C04\u51FB\uFF0C\u4E0D\u7EE7\u627F\u9488\u523A\u866B\u540E\u64A4\u903B\u8F91\u3002
+      \u7B2C\u4E8C\u7AE0\u8D77\u751F\u6210\uFF0C\u7B2C\u4E00\u7AE0\u7981\u7528\u3002"
+    - 13
+    - 1
+    - True
+    - False
+    - 123
+    - 12
+    - 2.4
+    - 1.8
+    - 1.7
+    - 37
+    - 0
+    - 1
+    - 0
+    - 2
+    - 3.6
+    - 0
+    - 1
+    - 1
+    - Legion/Units/E06_SiegeBeast
+    - Art/FieldScifi02/E06_SiegeBeast
+  - cells:
+    - U07
+    - "\u88C2\u950B\u5175"
+    - "\u53CC\u5203\u8FD1\u6218\uFF0C\u751F\u547D\u4E0E\u9632\u5FA1\u4F4E\u4E8E\u76FE\u536B\uFF1B33\u7EA7\u8D77\u6BCF\u7EA7\u989D\u5916\u589E\u52A08%\u57FA\u7840\u653B\u51FB\u500D\u7387\uFF0C\u6700\u9AD860\u7EA7\u300233\u7EA7\u89E3\u9501\u72C2\u66B4\u5F3A\u5316\u3002"
+    - 14
+    - 1
+    - False
+    - False
+    - 90
+    - 11
+    - 1.1
+    - 0.85
+    - 3
+    - 12
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+    - 1
+    - 1
+    - Legion/Units/U07_Blade
+    - Art/FieldScifi02/U07_Blade
+  - cells:
+    - E07
+    - "\u8F6F\u58F3\u5E7C\u866B"
+    - "\u5C0F\u578B\u8FD1\u6218\u6742\u5175\uFF1B\u4F4E\u751F\u547D\u3001\u6162\u901F\uFF0C\u6210\u7FA4\u51FA\u73B0\uFF0C\u540C\u4E00\u76EE\u6807\u6700\u591A4\u53EA\u540C\u65F6\u6495\u54AC\u3002"
+    - 15
+    - 1
+    - False
+    - False
+    - 4
+    - 4
+    - 1.8
+    - 0.45
+    - 1.28
+    - 0
+    - 0
+    - 1
+    - 0
+    - 1
+    - 1
+    - 0
+    - 0.45
+    - 2
+    - Legion/Units/E07_SoftLarva
+    - Art/Enemies66/creatures
+  - cells:
+    - E08
+    - "\u786C\u58F3\u5DE5\u866B"
+    - "\u8F7B\u7532\u8FD1\u6218\u5DE5\u866B\uFF1B\u6BD4\u5E7C\u866B\u8010\u6253\uFF0C\u7B2C\u4E00\u7AE0\u540E\u534A\u6BB5\u602A\u6F6E\u9010\u6E10\u589E\u591A\u3002"
+    - 16
+    - 1
+    - False
+    - False
+    - 26
+    - 7
+    - 1.6
+    - 0.55
+    - 1.8
+    - 8
+    - 0
+    - 1
+    - 0
+    - 2
+    - 2
+    - 0
+    - 0.6
+    - 1
+    - Legion/Units/E08_ShellWorker
+    - Art/Enemies66/creatures
+  - cells:
+    - E09
+    - "\u8FDC\u5C04\u706F\u56CA\u866B"
+    - "\u8D85\u8FDC\u5C04\u7A0B\uFF1B\u84C4\u529B1\u79D2\u540E\u53D1\u5C04\u6162\u901F\u95EA\u70C1\u76F4\u7EBF\u5F39\uFF0C\u547D\u4E2D\u9996\u4E2A\u5355\u4F4D\u9020\u6210\u5176\u6700\u5927\u751F\u547D60%\u7684\u4F24\u5BB3\uFF0C\u4E0D\u8FFD\u8E2A\uFF0C\u8D34\u8FD14\u7C73\u5185\u505C\u6B62\u5F00\u706B\u3002"
+    - 17
+    - 1
+    - False
+    - False
+    - 90
+    - 0.6
+    - 6.5
+    - 12
+    - 1
+    - 0
+    - 0
+    - 1
+    - 0
+    - 4
+    - 4
+    - 0
+    - 0.85
+    - 1
+    - Legion/Units/E09_Lantern
+    - Art/Enemies66/creatures
+  - cells:
+    - E10
+    - "\u5B62\u96FE\u83C7"
+    - "\u5148\u9884\u8B661.6\u79D2\uFF0C\u518D\u4EA7\u751F\u6301\u7EED4.5\u79D2\u7684\u692D\u5706\u6BD2\u96FE\uFF1B\u6BCF\u79D2\u9020\u6210\u6700\u5927\u751F\u547D3%\u7684\u4F24\u5BB3\uFF0C\u79BB\u5F00\u5373\u505C\uFF0C\u540C\u7C7B\u4E0D\u53E0\u52A0\uFF0C\u51FB\u6740\u65BD\u6CD5\u8005\u53EF\u6E05\u9664\u3002"
+    - 18
+    - 1
+    - False
+    - False
+    - 65
+    - 0.03
+    - 8
+    - 8.5
+    - 0.9
+    - 0
+    - 0
+    - 1
+    - 0
+    - 4
+    - 4
+    - 0
+    - 0.75
+    - 1
+    - Legion/Units/E10_SporeMushroom
+    - Art/Enemies66/creatures

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 namespace Legion
 {
     /// <summary>Unbounded integer cells hashed into reusable buckets; collisions are filtered by cell coordinates.</summary>
@@ -7,7 +7,7 @@ namespace Legion
         private const int Buckets=2048;
         private readonly int[] heads=new int[Buckets],next,xs,ys;
         private readonly UnitRuntime[] units;
-        public SpatialHashGrid(UnitRuntime[] entities){units=entities;next=new int[entities.Length];xs=new int[entities.Length];ys=new int[entities.Length];}
+        public SpatialHashGrid(UnitRuntime[] entities){units=entities;next=new int[entities.Length];xs=new int[entities.Length];ys=new int[entities.Length];for(int i=0;i<heads.Length;i++)heads[i]=-1;}
         private static int Hash(int x,int y){unchecked{return ((x*73856093)^(y*19349663))&(Buckets-1);}}
         public void Rebuild()
         {

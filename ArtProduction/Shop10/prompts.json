@@ -1,0 +1,118 @@
+[
+  {
+    "name": "U01_ShieldGuard",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U01_ShieldGuard.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: cyan blue shoulder inset and small cyan shield stripe. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-fc9c1939-138e-442a-aed5-193bdeb7044b.png"
+  },
+  {
+    "name": "U02_Rifleman",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U02_Rifleman.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: red visor and one small muted crimson chest inset, no shoulder red. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-20b94674-1ffe-46a7-9ff8-a935fc6ef9b4.png"
+  },
+  {
+    "name": "U03_ArmorBreaker",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U03_ArmorBreaker.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: amber visor, small ochre scarf tab and scope marker. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-0d84d1ca-007a-4029-83db-8e04bcc0f5ab.png"
+  },
+  {
+    "name": "U04_GrenadeMech",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U04_GrenadeMech.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: violet visor and small violet cannon collar. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-ccc0b15f-e75a-4e8a-8467-b62d9e0c33f4.png"
+  },
+  {
+    "name": "U05_Medic",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U05_Medic.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: white uniform unchanged; mint-green medical crosses and visor. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-7474907d-06b3-4fad-9812-f087db55f0fa.png"
+  },
+  {
+    "name": "U06_Engineer",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U06_Engineer.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: army olive uniform unchanged; small warm orange tool grip and backpack indicators. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-5a81053c-da89-4d18-9657-2ccc8ed8101c.png"
+  },
+  {
+    "name": "U07_Blade",
+    "kind": "Unit",
+    "ref": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Assets/Resources/Art/Slice01/U07_Blade.png",
+    "prompt": "Precise color edit of this exact game unit illustration. Keep exact silhouette, pose, proportions, equipment, linework, full body, materials, and dark low-saturation 90% main clothing. ONLY make small local class identification color accents clearer: small magenta-purple visor and two tiny purple blade-hilt insets. Accents cover under 8% surface. No new equipment, no redesigned anatomy, no background, retain alpha transparency. Entire unit within canvas. Production sprite, black outlines and restrained industrial cel shading.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-f21abc9b-6a73-41d8-a51d-c04e283c40f9.png"
+  },
+  {
+    "name": "SupplyChest",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: heavy small graphite military loot crate, amber illuminated latches and slightly open lid.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-d56552b7-a9ba-4e52-becf-10dffc7083bf.png"
+  },
+  {
+    "name": "Coins",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: three thick gold hexagonal military currency tokens stacked, embossed angular emblem.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-7e7cf926-88b3-4086-b2e9-f375defa0feb.png"
+  },
+  {
+    "name": "Diamonds",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: three faceted cyan energy crystal diamonds held by tiny gunmetal base.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-21b6061c-b92a-4eeb-bec9-dba87bd7617d.png"
+  },
+  {
+    "name": "Research",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: a compact upgrade reactor module with 3 pale steel armor plates and violet luminous core.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-d3af15aa-930b-41ac-930b-1b4a0e601d16.png"
+  },
+  {
+    "name": "Tasks",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: a rugged military mission datapad angled with cyan checklist pictograms, small gold seal.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-11ef93e2-f3f9-42d9-b80a-fd87c61825a8.png"
+  },
+  {
+    "name": "Expedition",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: a miniature military command beacon with orange flag and three dark terrain hex tiles.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-9ac43cf5-6fe1-459d-8ade-b192ec75b8c9.png"
+  },
+  {
+    "name": "Enhancement",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: a heavy compact augmentation chip, green reactor core inside layered dark steel housing.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-11be5320-0dcb-4949-894d-e4145d3d85ab.png"
+  },
+  {
+    "name": "Command",
+    "kind": "Ui",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Subject: a compact tactical command hologram projector with cyan arrows and amber target reticle.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-40a861af-1eb5-4726-8aba-52e959a35e99.png"
+  },
+  {
+    "name": "Ground",
+    "kind": "World",
+    "opaque": true,
+    "prompt": "Seamless square tile texture for top-down sci-fi survival game battlefield. Strict orthographic overhead, flat dusty blue-grey industrial concrete with subtle broad worn slab joints, sparse faint scratches and a few tiny pebbles. Low detail, subdued low contrast, matte, no cast lighting or vignette, same uniform mid-dark value all edges, perfectly tileable opposing edges. No objects, walls, lettering, markings, or perspective. Entire image opaque. Unit readability is paramount; do not make it black.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-bd709bde-6c7f-474d-9b3f-734cb0663b48.png"
+  },
+  {
+    "name": "Barricade",
+    "kind": "World",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Environment obstacle sprite: a squat rectangular reinforced concrete barricade with worn gunmetal top armor and two tiny faded ochre hazard panels. Viewed from high top down 60 degree game camera, front face shallow, footprint rectangular. No ground plane or cast shadow outside object, isolated on alpha, all edges padded. Muted cool slate, no bright glow. Simpler detail than a portrait.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-b712c310-dd51-46e0-bf79-0e062d765f34.png"
+  },
+  {
+    "name": "Rubble",
+    "kind": "World",
+    "prompt": "Original polished industrial sci-fi mobile game illustration. Clean black contour, restrained graphite and grey steel materials, crisp cel shading, small vivid accent. Readable simple grouped shapes, centered isolated complete object with generous padding. No lettering, no logo, no frame, no background; true alpha. Environment obstacle sprite: a low broad pile of broken grey concrete and a few bent industrial steel beams. Viewed from high top down 60 degree game camera, front face shallow, footprint rectangular. No ground plane or cast shadow outside object, isolated on alpha, all edges padded. Muted cool slate, no bright glow. Simpler detail than a portrait.",
+    "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-d5838a8b-c290-4641-89a8-e8ac8bc77510.png"
+  }
+]

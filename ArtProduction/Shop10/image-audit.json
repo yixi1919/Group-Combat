@@ -1,0 +1,300 @@
+[
+  {
+    "name": "U01_ShieldGuard",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      131,
+      9,
+      937,
+      1527
+    ]
+  },
+  {
+    "name": "U02_Rifleman",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      145,
+      8,
+      987,
+      1528
+    ]
+  },
+  {
+    "name": "U03_ArmorBreaker",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      61,
+      7,
+      1017,
+      1527
+    ]
+  },
+  {
+    "name": "U04_GrenadeMech",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      32,
+      16,
+      1014,
+      1520
+    ]
+  },
+  {
+    "name": "U05_Medic",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      196,
+      16,
+      802,
+      1528
+    ]
+  },
+  {
+    "name": "U06_Engineer",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      120,
+      8,
+      1007,
+      1524
+    ]
+  },
+  {
+    "name": "U07_Blade",
+    "size": [
+      1024,
+      1536
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      55,
+      11,
+      1015,
+      1524
+    ]
+  },
+  {
+    "name": "SupplyChest",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      103,
+      63,
+      1432,
+      963
+    ]
+  },
+  {
+    "name": "Coins",
+    "size": [
+      1374,
+      1145
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      188,
+      64,
+      1205,
+      1093
+    ]
+  },
+  {
+    "name": "Diamonds",
+    "size": [
+      1374,
+      1145
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      239,
+      33,
+      1142,
+      1110
+    ]
+  },
+  {
+    "name": "Research",
+    "size": [
+      1312,
+      1199
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      118,
+      39,
+      1194,
+      1127
+    ]
+  },
+  {
+    "name": "Tasks",
+    "size": [
+      1312,
+      1199
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      48,
+      11,
+      1279,
+      1188
+    ]
+  },
+  {
+    "name": "Expedition",
+    "size": [
+      1312,
+      1199
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      74,
+      47,
+      1240,
+      1099
+    ]
+  },
+  {
+    "name": "Enhancement",
+    "size": [
+      1374,
+      1145
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      92,
+      83,
+      1282,
+      1061
+    ]
+  },
+  {
+    "name": "Command",
+    "size": [
+      1312,
+      1199
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "opaqueBounds": [
+      23,
+      67,
+      1290,
+      1051
+    ]
+  },
+  {
+    "name": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "alphaRange": null,
+    "opaqueBounds": null
+  },
+  {
+    "name": "Barricade",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      87,
+      191,
+      1450,
+      807
+    ]
+  },
+  {
+    "name": "Rubble",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "opaqueBounds": [
+      60,
+      175,
+      1476,
+      849
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "tool": "built-in imagegen",
+  "file": "Assets/Resources/Art/Hud64/PauseButton.png",
+  "prompt": "Production game UI asset, one square pause button on TRUE transparent background. Commercial mobile cartoon sci-fi style, matches dark navy blue HUD panels with restrained steel blue rim and thick black outer outline. Centered front-on square with slightly rounded corners, simple clean blue fill, subtle upper highlight, NO ornate decoration. Inside exactly TWO WHITE VERTICAL BARS, large bold evenly spaced pause symbol, with thin black outline. No words no letters no text no other icons no surrounding background, no shadow outside button. Generous transparent margin 8 percent, crisp readable at 48 pixels."
+}

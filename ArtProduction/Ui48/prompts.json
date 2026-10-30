@@ -1,0 +1,30 @@
+{
+  "tool": "Built-in ImageGen",
+  "assets": [
+    {
+      "name": "DisplayWell",
+      "prompt": "Create ONE square neutral grayscale mobile game UI image well / inset card background asset. Large blank interior with a very subtle geometric sunburst and large diagonal polygons in white and light gray, thin off-white inner keyline, clean thick charcoal rounded rectangular outer contour. Straight-on square 1:1. Flat cel illustration, extremely clean, no metallic bevel, no 3D, no text, no icons, no objects, no surrounding page. White/lightgray palette intentionally neutral for multiplying different color tints at runtime. Fill nearly entire canvas; transparent only outside rounded corners. Match the simple bold flat commercial mobile game's inset portrait wells in the reference.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-b48fd208-5e0e-416e-a587-acc5968da6b9.png"
+    },
+    {
+      "name": "CoinPile",
+      "prompt": "ONE isolated polished mobile game reward icon: abundant cheerful pile of large gold coins, two short stacks and three leaning coins with simple star emboss. Saturated yellow gold, orange shadow faces, small flat cream highlights, very thick clean black contours, simplified flat cartoon cel shading, crisp legible at small size, no text no numbers no border no backdrop no glow no shadow outside silhouette. Transparent background. Match the gold coin reward pile in this mobile game reference.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-d1c54f8a-ca9e-45c2-9d80-4e17a1f526f0.png"
+    },
+    {
+      "name": "DiamondPile",
+      "prompt": "Single isolated reward icon: three cyan and deep blue faceted diamonds in a compact pile. Extremely clean flat cartoon commercial mobile game style, bold thick black outline, large geometric facets and small white highlights. No text, no frame, no glow. Transparent background.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-122cbe93-bc4f-4122-912d-16043433ec6d.png"
+    },
+    {
+      "name": "TicketStack",
+      "prompt": "Single isolated icon of two overlapping BLUE AD-SKIP COUPON TICKETS for a cheerful mobile game reward. Chunky rectangular tickets with tiny side notches, front coupon has one WHITE VIDEO PLAY TRIANGLE centered. Flat cobalt blue and cyan highlights, very thick clean black outline, simple cartoon, no text or numbers, no frame or background. Transparent cutout, crisp silhouette legible small.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-6d1ae9ad-8c12-47f0-9fb3-4c223093c6d7.png"
+    },
+    {
+      "name": "ShardBadge",
+      "prompt": "Single isolated puzzle piece badge for a mobile game shard item. Chunky jigsaw puzzle silhouette tilted 15 degrees, two rounded outward knobs and two rounded inward notches. Pale cream white face and light gray flat bottom edge, very thick black contour, tiny flat white corner highlight. STRICT grayscale/white for runtime recoloring yellow or purple. Simple bold flat cartoon commercial game style. No text no letters no frame no backdrop no drop shadow outside shape. Transparent background.",
+      "source": "C:\\Users\\yixi\\.codex\\generated_images\\01a15322-5147-7961-9e84-91c767e1a5fa\\exec-56bae7e4-f1f1-44b8-a4d3-860c3cc3f04a.png"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+6 micro enemy field sprites; detailed codex illustrations unchanged; existing GUIDs retained, collision and battle stats unchanged.

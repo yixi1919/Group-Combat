@@ -1,0 +1,667 @@
+[
+  {
+    "id": "C01_Common",
+    "familyId": "C01",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C01_Rare",
+    "familyId": "C01",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C02_Common",
+    "familyId": "C02",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C02_Rare",
+    "familyId": "C02",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C03_Common",
+    "familyId": "C03",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C03_Rare",
+    "familyId": "C03",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C04_Common",
+    "familyId": "C04",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C04_Rare",
+    "familyId": "C04",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C05_Common",
+    "familyId": "C05",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C05_Rare",
+    "familyId": "C05",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C06_Common",
+    "familyId": "C06",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C06_Rare",
+    "familyId": "C06",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C08_Common",
+    "familyId": "C08",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C08_Rare",
+    "familyId": "C08",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C08_Legendary",
+    "familyId": "C08",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C09_Common",
+    "familyId": "C09",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C09_Rare",
+    "familyId": "C09",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C09_Legendary",
+    "familyId": "C09",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C10_Common",
+    "familyId": "C10",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C10_Rare",
+    "familyId": "C10",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C10_Legendary",
+    "familyId": "C10",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C11_Common",
+    "familyId": "C11",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C11_Rare",
+    "familyId": "C11",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C11_Legendary",
+    "familyId": "C11",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C12_Common",
+    "familyId": "C12",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C12_Rare",
+    "familyId": "C12",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C12_Legendary",
+    "familyId": "C12",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C13_Common",
+    "familyId": "C13",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C13_Rare",
+    "familyId": "C13",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C13_Legendary",
+    "familyId": "C13",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C14_Common",
+    "familyId": "C14",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C14_Rare",
+    "familyId": "C14",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C14_Legendary",
+    "familyId": "C14",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C15_Common",
+    "familyId": "C15",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C15_Rare",
+    "familyId": "C15",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C15_Legendary",
+    "familyId": "C15",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C16_Common",
+    "familyId": "C16",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C16_Rare",
+    "familyId": "C16",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C16_Legendary",
+    "familyId": "C16",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C17_Common",
+    "familyId": "C17",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C17_Rare",
+    "familyId": "C17",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C17_Legendary",
+    "familyId": "C17",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C18_Common",
+    "familyId": "C18",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C18_Rare",
+    "familyId": "C18",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C18_Legendary",
+    "familyId": "C18",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C19_Common",
+    "familyId": "C19",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C19_Rare",
+    "familyId": "C19",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C20_Common",
+    "familyId": "C20",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C20_Rare",
+    "familyId": "C20",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C21_Common",
+    "familyId": "C21",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C21_Rare",
+    "familyId": "C21",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C22_Common",
+    "familyId": "C22",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C22_Rare",
+    "familyId": "C22",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C23_Common",
+    "familyId": "C23",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C23_Rare",
+    "familyId": "C23",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C24_Common",
+    "familyId": "C24",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C24_Rare",
+    "familyId": "C24",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C25_Common",
+    "familyId": "C25",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C25_Rare",
+    "familyId": "C25",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C26_Common",
+    "familyId": "C26",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C26_Rare",
+    "familyId": "C26",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C27_Common",
+    "familyId": "C27",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C27_Rare",
+    "familyId": "C27",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C28_Common",
+    "familyId": "C28",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C28_Rare",
+    "familyId": "C28",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "L01_Legendary",
+    "familyId": "L01",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "L02_Legendary",
+    "familyId": "L02",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "L03_Legendary",
+    "familyId": "L03",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "L04_Legendary",
+    "familyId": "L04",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C29_Common",
+    "familyId": "C29",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C29_Rare",
+    "familyId": "C29",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C29_Legendary",
+    "familyId": "C29",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C30_Common",
+    "familyId": "C30",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C30_Rare",
+    "familyId": "C30",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C31_Common",
+    "familyId": "C31",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C31_Rare",
+    "familyId": "C31",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C31_Legendary",
+    "familyId": "C31",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C32_Common",
+    "familyId": "C32",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C32_Rare",
+    "familyId": "C32",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C33_Legendary",
+    "familyId": "C33",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C34_Legendary",
+    "familyId": "C34",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C35_Common",
+    "familyId": "C35",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C35_Rare",
+    "familyId": "C35",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C36_Common",
+    "familyId": "C36",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C36_Rare",
+    "familyId": "C36",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C37_Legendary",
+    "familyId": "C37",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C38_Common",
+    "familyId": "C38",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C38_Rare",
+    "familyId": "C38",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C39_Common",
+    "familyId": "C39",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C39_Rare",
+    "familyId": "C39",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C39_Legendary",
+    "familyId": "C39",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C40_Legendary",
+    "familyId": "C40",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C41_Common",
+    "familyId": "C41",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C41_Rare",
+    "familyId": "C41",
+    "rarity": "稀有",
+    "quantity": 2,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C42_Legendary",
+    "familyId": "C42",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 1
+  }
+]

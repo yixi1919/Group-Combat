@@ -15,523 +15,636 @@ MonoBehaviour:
   headers:
   - id
   - name
+  - requiredUnit
+  - description
   - category
   - rare
   - weight
   - maxStacks
-  - requiredUnit
   - requiredCount
-  - description
   - effects
   rows:
   - cells:
     - C01
     - "\u62DB\u52DF\u76FE\u536B"
+    - U01
+    - "\u65B0\u589E1\u4E2A\u76FE\u536B\uFF1B\u4EBA\u53E3+1\u3002"
     - 0
     - False
     - 10
     - 99
-    - U01
     - 0
-    - "\u65B0\u589E1\u4E2A\u76FE\u536B\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C01\", \"targetTag\": \"U01\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u76FE\u536B\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C01\", \"targetTag\": \"U01\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u76FE\u536B\uFF1B\u4EBA\u53E3+1\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C02
     - "\u62DB\u52DF\u6B65\u67AA\u624B"
+    - U02
+    - "\u65B0\u589E1\u4E2A\u6B65\u67AA\u624B\uFF1B\u4EBA\u53E3+1\u3002"
     - 0
     - False
     - 10
     - 99
-    - U02
     - 0
-    - "\u65B0\u589E1\u4E2A\u6B65\u67AA\u624B\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C02\", \"targetTag\": \"U02\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u6B65\u67AA\u624B\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C02\", \"targetTag\": \"U02\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u6B65\u67AA\u624B\uFF1B\u4EBA\u53E3+1\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C03
     - "\u62DB\u52DF\u7834\u7532\u624B"
+    - U03
+    - "\u65B0\u589E1\u4E2A\u7834\u7532\u624B\uFF1B\u4EBA\u53E3+1\u3002"
     - 0
     - False
     - 10
     - 99
-    - U03
     - 0
-    - "\u65B0\u589E1\u4E2A\u7834\u7532\u624B\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C03\", \"targetTag\": \"U03\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u7834\u7532\u624B\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C03\", \"targetTag\": \"U03\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u7834\u7532\u624B\uFF1B\u4EBA\u53E3+1\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C04
     - "\u62DB\u52DF\u69B4\u5F39\u673A\u5175"
+    - U04
+    - "\u65B0\u589E1\u4E2A\u69B4\u5F39\u673A\u5175\uFF1B\u4EBA\u53E3+1\u3002\u5C31\u8FD1\u653B\u51FB\uFF1B\u65E0\u7532\u76EE\u6807\u6B63\u5E38\u4F24\u5BB3\uFF0C\u91CD\u7532\u4F24\u5BB3\u500D\u7387\u4EC533%\uFF0C\u4E0D\u64C5\u957F\u6253\u91CD\u7532\u3002"
     - 0
     - False
     - 10
     - 99
-    - U04
     - 0
-    - "\u65B0\u589E1\u4E2A\u69B4\u5F39\u673A\u5175\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C04\", \"targetTag\": \"U04\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u69B4\u5F39\u673A\u5175\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C04\", \"targetTag\": \"U04\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u69B4\u5F39\u673A\u5175\uFF1B\u4EBA\u53E3+1\u3002\u5C31\u8FD1\u653B\u51FB\uFF1B\u65E0\u7532\u76EE\u6807\u6B63\u5E38\u4F24\u5BB3\uFF0C\u91CD\u7532\u4F24\u5BB3\u500D\u7387\u4EC533%\uFF0C\u4E0D\u64C5\u957F\u6253\u91CD\u7532\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C05
     - "\u62DB\u52DF\u533B\u7597\u5175"
+    - U05
+    - "\u65B0\u589E1\u4E2A\u533B\u7597\u5175\uFF1B\u4EBA\u53E3+1\u3002"
     - 0
     - False
     - 10
     - 99
-    - U05
     - 0
-    - "\u65B0\u589E1\u4E2A\u533B\u7597\u5175\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C05\", \"targetTag\": \"U05\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u533B\u7597\u5175\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C05\", \"targetTag\": \"U05\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u533B\u7597\u5175\uFF1B\u4EBA\u53E3+1\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C06
     - "\u62DB\u52DF\u5DE5\u7A0B\u5175"
+    - U06
+    - "\u65B0\u589E1\u4E2A\u5DE5\u7A0B\u5175\uFF1B\u4EBA\u53E3+1\u3002\u53EF\u4FEE\u7406\u673A\u68B0\u5355\u4F4D\uFF0C\u4E5F\u6709\u4E00\u5B9A\u4F5C\u6218\u80FD\u529B\uFF1B\u4F18\u5148\u7EF4\u4FEE\uFF0C\u7A7A\u95F2\u65F6\u653B\u51FB\u3002"
     - 0
     - False
     - 10
     - 99
-    - U06
     - 0
-    - "\u65B0\u589E1\u4E2A\u5DE5\u7A0B\u5175\uFF1B\u4EBA\u53E3+1\u3002"
-    - "[{\"effectId\": \"C06\", \"targetTag\": \"U06\", \"operation\": 3, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u5DE5\u7A0B\u5175\uFF1B\u4EBA\u53E3+1\u3002\"}]"
+    - "[{\"effectId\": \"C06\", \"targetTag\": \"U06\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u589E1\u4E2A\u5DE5\u7A0B\u5175\uFF1B\u4EBA\u53E3+1\u3002\u53EF\u4FEE\u7406\u673A\u68B0\u5355\u4F4D\uFF0C\u4E5F\u6709\u4E00\u5B9A\u4F5C\u6218\u80FD\u529B\uFF1B\u4F18\u5148\u7EF4\u4FEE\uFF0C\u7A7A\u95F2\u65F6\u653B\u51FB\u3002\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C08
     - "\u6218\u5730\u62A4\u7532"
+    - 
+    - "\u63D0\u9AD8\u5168\u519B\u6700\u5927\u751F\u547D\uFF0C\u8865\u8DB3\u65B0\u589E\u751F\u547D\u5DEE\u3002"
     - 1
     - False
     - 10
     - 5
-    - 
     - 0
-    - "\u63D0\u9AD8\u5168\u519B\u6700\u5927\u751F\u547D\uFF0C\u8865\u8DB3\u65B0\u589E\u751F\u547D\u5DEE\u3002"
-    - "[{\"effectId\": \"C08\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 0.15, \"duration\": 0, \"maxStacks\": 5, \"multiplierGroup\": \"health_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u5168\u519B\u6700\u5927\u751F\u547D\uFF0C\u8865\u8DB3\u65B0\u589E\u751F\u547D\u5DEE\u3002\"}]"
+    - "[{\"effectId\": \"C08\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"health_add\", \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u5168\u519B\u6700\u5927\u751F\u547D\uFF0C\u8865\u8DB3\u65B0\u589E\u751F\u547D\u5DEE\u3002\",
+      \"operation\": 0, \"value\": 0.150000005960464, \"duration\": 0, \"maxStacks\":
+      5}]"
   - cells:
     - C09
     - "\u76FE\u9635"
+    - U01
+    - "\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002"
     - 1
     - True
     - 6
     - 3
-    - U01
     - 1
-    - "\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002"
-    - "[{\"effectId\": \"C09\", \"targetTag\": \"U01\", \"operation\": 0, \"value\":
-      10, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"armor_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002\"},
-      {\"effectId\": \"C09_secondary\", \"targetTag\": \"U01\", \"operation\": 0,
-      \"value\": -0.03, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"speed_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002\"}]"
+    - "[{\"effectId\": \"C09\", \"targetTag\": \"U01\", \"multiplierGroup\": \"armor_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002\",
+      \"operation\": 0, \"value\": 10, \"duration\": 0, \"maxStacks\": 3}, {\"effectId\":
+      \"C09_secondary\", \"targetTag\": \"U01\", \"multiplierGroup\": \"speed_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u76FE\u536B\u7532\u503C\uFF0C\u7565\u5FAE\u964D\u4F4E\u79FB\u901F\u3002\",
+      \"operation\": 0, \"value\": -0.0299999993294477, \"duration\": 0, \"maxStacks\":
+      3}]"
   - cells:
     - C10
     - "\u6B65\u67AA\u4E13\u7CBE"
+    - U02
+    - "\u63D0\u9AD8\u6B65\u67AA\u624B\u653B\u901F\u3002"
     - 1
     - False
     - 8
     - 3
-    - U02
     - 1
-    - "\u63D0\u9AD8\u6B65\u67AA\u624B\u653B\u901F\u3002"
-    - "[{\"effectId\": \"C10\", \"targetTag\": \"U02\", \"operation\": 0, \"value\":
-      0.15, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"attack_speed_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u6B65\u67AA\u624B\u653B\u901F\u3002\"}]"
+    - "[{\"effectId\": \"C10\", \"targetTag\": \"U02\", \"multiplierGroup\": \"attack_speed_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u6B65\u67AA\u624B\u653B\u901F\u3002\",
+      \"operation\": 0, \"value\": 0.150000005960464, \"duration\": 0, \"maxStacks\":
+      3}]"
   - cells:
     - C11
     - "\u7A7F\u7532\u6821\u51C6"
+    - U03
+    - "\u63D0\u9AD8\u7834\u7532\u624B\u5BF9\u91CD\u7532\u4F24\u5BB3\u3002"
     - 1
     - True
     - 6
     - 3
-    - U03
     - 1
-    - "\u63D0\u9AD8\u7834\u7532\u624B\u5BF9\u91CD\u7532\u4F24\u5BB3\u3002"
-    - "[{\"effectId\": \"C11\", \"targetTag\": \"U03\", \"operation\": 0, \"value\":
-      0.15, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"heavy_tag_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u7834\u7532\u624B\u5BF9\u91CD\u7532\u4F24\u5BB3\u3002\"}]"
+    - "[{\"effectId\": \"C11\", \"targetTag\": \"U03\", \"multiplierGroup\": \"heavy_tag_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u7834\u7532\u624B\u5BF9\u91CD\u7532\u4F24\u5BB3\u3002\",
+      \"operation\": 0, \"value\": 0.150000005960464, \"duration\": 0, \"maxStacks\":
+      3}]"
   - cells:
     - C12
     - "\u7206\u7834\u534A\u5F84"
+    - U04
+    - "\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002"
     - 1
     - True
     - 6
     - 2
-    - U04
     - 1
-    - "\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002"
-    - "[{\"effectId\": \"C12\", \"targetTag\": \"U04\", \"operation\": 0, \"value\":
-      0.25, \"duration\": 0, \"maxStacks\": 2, \"multiplierGroup\": \"radius_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002\"}]"
+    - "[{\"effectId\": \"C12\", \"targetTag\": \"U04\", \"multiplierGroup\": \"radius_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002\",
+      \"operation\": 0, \"value\": 0.125, \"duration\": 0, \"maxStacks\": 2}]"
   - cells:
     - C13
     - "\u533B\u7597\u8BAD\u7EC3"
+    - U05
+    - "\u63D0\u9AD8\u533B\u7597\u5175\u6CBB\u7597\u91CF\u3002"
     - 1
     - False
     - 8
     - 3
-    - U05
     - 1
-    - "\u63D0\u9AD8\u533B\u7597\u5175\u6CBB\u7597\u91CF\u3002"
-    - "[{\"effectId\": \"C13\", \"targetTag\": \"U05\", \"operation\": 0, \"value\":
-      0.2, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u533B\u7597\u5175\u6CBB\u7597\u91CF\u3002\"}]"
+    - "[{\"effectId\": \"C13\", \"targetTag\": \"U05\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u533B\u7597\u5175\u6CBB\u7597\u91CF\u3002\",
+      \"operation\": 0, \"value\": 0.200000002980232, \"duration\": 0, \"maxStacks\":
+      3}]"
   - cells:
     - C14
     - "\u7EF4\u4FEE\u534F\u8BAE"
+    - U06
+    - "\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002"
     - 1
     - False
     - 8
     - 3
-    - U06
     - 1
-    - "\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002"
-    - "[{\"effectId\": \"C14\", \"targetTag\": \"U06\", \"operation\": 0, \"value\":
-      0.2, \"duration\": 0, \"maxStacks\": 3, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002\"}]"
+    - "[{\"effectId\": \"C14\", \"targetTag\": \"U06\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u5DE5\u7A0B\u5E08\u7EF4\u4FEE\u91CF\u3002\",
+      \"operation\": 0, \"value\": 0.200000002980232, \"duration\": 0, \"maxStacks\":
+      3}]"
   - cells:
     - C15
     - "\u6269\u7F16\u8BB8\u53EF"
+    - 
+    - "\u666E\u901A/\u7A00\u6709/\u4F20\u5947\u589E\u52A01/2/3\u4EBA\u53E3\uFF1B\u7814\u7A76\u6BCF10\u7EA7\u589E\u52A01\u70B9\u521D\u59CB\u4EBA\u53E3\u4E0A\u9650\u3002"
     - 1
     - False
     - 12
     - 48
-    - 
     - 0
-    - "\u63D0\u9AD8\u4EBA\u53E3\u4E0A\u9650\uFF0C\u81F3\u591A60\u3002"
-    - "[{\"effectId\": \"C15\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 3, \"duration\": 0, \"maxStacks\": 48, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u63D0\u9AD8\u4EBA\u53E3\u4E0A\u9650\uFF0C\u81F3\u591A60\u3002\"}]"
+    - "[{\"effectId\": \"C15\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u666E\u901A/\u7A00\u6709/\u4F20\u5947\u589E\u52A01/2/3\u4EBA\u53E3\uFF1B\u7814\u7A76\u6BCF10\u7EA7\u589E\u52A01\u70B9\u521D\u59CB\u4EBA\u53E3\u4E0A\u9650\u3002\",
+      \"operation\": 0, \"value\": 1, \"duration\": 0, \"maxStacks\": 48}]"
   - cells:
     - C16
     - "\u524D\u7EBF\u8FDE\u643A"
+    - U01
+    - "\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
     - 1
     - True
     - 5
     - 1
-    - U01
     - 2
-    - "\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
-    - "[{\"effectId\": \"C16\", \"targetTag\": \"U01\", \"operation\": 0, \"value\":
-      0.15, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002\"}]"
+    - "[{\"effectId\": \"C16\", \"targetTag\": \"U01\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002\",
+      \"operation\": 0, \"value\": 0.150000005960464, \"duration\": 0, \"maxStacks\":
+      1}]"
   - cells:
     - C17
     - "\u540E\u52E4\u8FDE\u643A"
+    - U05
+    - "\u540C\u65F6\u62E5\u6709\u533B\u7597\u5175\u4E0E\u5DE5\u7A0B\u5E08\u65F6\uFF0C\u63D0\u9AD8\u4E24\u8005\u6CBB\u7597\u8DDD\u79BB\u3002"
     - 1
     - True
     - 5
     - 1
-    - U05
     - 1
-    - "\u540C\u65F6\u62E5\u6709\u533B\u7597\u5175\u4E0E\u5DE5\u7A0B\u5E08\u65F6\uFF0C\u63D0\u9AD8\u4E24\u8005\u6CBB\u7597\u8DDD\u79BB\u3002"
-    - "[{\"effectId\": \"C17\", \"targetTag\": \"U05\", \"operation\": 0, \"value\":
-      1, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u540C\u65F6\u62E5\u6709\u533B\u7597\u5175\u4E0E\u5DE5\u7A0B\u5E08\u65F6\uFF0C\u63D0\u9AD8\u4E24\u8005\u6CBB\u7597\u8DDD\u79BB\u3002\"}]"
+    - "[{\"effectId\": \"C17\", \"targetTag\": \"U05\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u540C\u65F6\u62E5\u6709\u533B\u7597\u5175\u4E0E\u5DE5\u7A0B\u5E08\u65F6\uFF0C\u63D0\u9AD8\u4E24\u8005\u6CBB\u7597\u8DDD\u79BB\u3002\",
+      \"operation\": 0, \"value\": 1, \"duration\": 0, \"maxStacks\": 1}]"
   - cells:
     - C18
     - "\u7D27\u6025\u5F81\u53EC"
+    - 
+    - "\u65B0\u62DB\u52DF\u5355\u4F4D\u83B7\u5F97\u4E34\u65F6\u62A4\u76FE\u3002"
     - 1
     - True
     - 5
     - 1
-    - 
     - 0
-    - "\u65B0\u62DB\u52DF\u5355\u4F4D\u83B7\u5F97\u4E34\u65F6\u62A4\u76FE\u3002"
-    - "[{\"effectId\": \"C18\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 0.2, \"duration\": 8, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u62DB\u52DF\u5355\u4F4D\u83B7\u5F97\u4E34\u65F6\u62A4\u76FE\u3002\"}]"
+    - "[{\"effectId\": \"C18\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u65B0\u62DB\u52DF\u5355\u4F4D\u83B7\u5F97\u4E34\u65F6\u62A4\u76FE\u3002\",
+      \"operation\": 0, \"value\": 0.200000002980232, \"duration\": 8, \"maxStacks\":
+      1}]"
   - cells:
     - C19
     - "\u5174\u594B\u5242"
+    - 
+    - "\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2"
     - 2
     - False
     - 9
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2"
-    - "[{\"effectId\": \"C19\", \"targetTag\": \"biological_allies\", \"operation\":
-      4, \"value\": 0.4, \"duration\": 6, \"maxStacks\": 99, \"multiplierGroup\":
+    - "[{\"effectId\": \"C19\", \"targetTag\": \"biological_allies\", \"multiplierGroup\":
       \"attack_speed_add\", \"undoRule\": \"expire_or_consume\", \"visibleText\":
-      \"\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2\"},
-      {\"effectId\": \"C19_secondary\", \"targetTag\": \"biological_allies\", \"operation\":
-      4, \"value\": -0.1, \"duration\": 6, \"maxStacks\": 99, \"multiplierGroup\":
-      \"current_hp_nonlethal\", \"undoRule\": \"expire_or_consume\", \"visibleText\":
-      \"\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2\"}]"
+      \"\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2\",
+      \"operation\": 4, \"value\": 0.400000005960464, \"duration\": 6, \"maxStacks\":
+      99}, {\"effectId\": \"C19_secondary\", \"targetTag\": \"biological_allies\",
+      \"multiplierGroup\": \"current_hp_nonlethal\", \"undoRule\": \"expire_or_consume\",
+      \"visibleText\": \"\u8303\u56F43\u7C73\u751F\u7269\u6263\u5F53\u524DHP\u768410%\u4E14\u4E0D\u81F4\u6B7B\uFF1B\u653B\u901F+40%\u6301\u7EED6\u79D2\",
+      \"operation\": 4, \"value\": -0.100000001490116, \"duration\": 6, \"maxStacks\":
+      99}]"
   - cells:
     - C20
-    - "\u6025\u6551"
+    - "\u7D27\u6025\u6CBB\u7597"
+    - 
+    - "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u751F\u7269\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
     - 2
     - False
     - 9
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u751F\u7269\u56DE\u590D\u6700\u5927HP\u768425%"
-    - "[{\"effectId\": \"C20\", \"targetTag\": \"biological_allies\", \"operation\":
-      2, \"value\": 0.25, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\":
-      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u751F\u7269\u56DE\u590D\u6700\u5927HP\u768425%\"}]"
+    - "[{\"effectId\": \"C20\", \"targetTag\": \"biological_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u751F\u7269\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002\",
+      \"operation\": 2, \"value\": 0.15, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C21
-    - "\u7EF4\u4FEE\u5305"
+    - "\u7D27\u6025\u7EF4\u4FEE"
+    - 
+    - "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u673A\u68B0\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
     - 2
     - False
     - 9
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u673A\u68B0\u56DE\u590D\u6700\u5927HP\u768430%"
-    - "[{\"effectId\": \"C21\", \"targetTag\": \"mechanical_allies\", \"operation\":
-      2, \"value\": 0.3, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\":
-      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u673A\u68B0\u56DE\u590D\u6700\u5927HP\u768430%\"}]"
+    - "[{\"effectId\": \"C21\", \"targetTag\": \"mechanical_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u673A\u68B0\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002\",
+      \"operation\": 2, \"value\": 0.15, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C22
     - "\u51BB\u7ED3\u8109\u51B2"
+    - 
+    - "\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2"
     - 2
     - True
     - 6
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2"
-    - "[{\"effectId\": \"C22\", \"targetTag\": \"enemies\", \"operation\": 4, \"value\":
-      3, \"duration\": 3, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2\"}]"
+    - "[{\"effectId\": \"C22\", \"targetTag\": \"enemies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u666E\u901A\u654C\u4EBA\u51BB\u7ED33\u79D2\uFF0CBoss\u51CF\u901F30%\u6301\u7EED1\u79D2\",
+      \"operation\": 4, \"value\": 3, \"duration\": 3, \"maxStacks\": 99}]"
   - cells:
     - C23
     - "\u7834\u7532\u5F39\u5E55"
+    - 
+    - "\u8303\u56F43\u7C73\u654C\u4EBA\u7532\u503C\u964D\u4F4E20\u6301\u7EED6\u79D2\uFF0C\u6700\u4F4E0"
     - 2
     - True
     - 6
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u654C\u4EBA\u7532\u503C\u964D\u4F4E20\u6301\u7EED6\u79D2\uFF0C\u6700\u4F4E0"
-    - "[{\"effectId\": \"C23\", \"targetTag\": \"enemies\", \"operation\": 4, \"value\":
-      20, \"duration\": 6, \"maxStacks\": 99, \"multiplierGroup\": \"armor_subtract\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u654C\u4EBA\u7532\u503C\u964D\u4F4E20\u6301\u7EED6\u79D2\uFF0C\u6700\u4F4E0\"}]"
+    - "[{\"effectId\": \"C23\", \"targetTag\": \"enemies\", \"multiplierGroup\":
+      \"armor_subtract\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u654C\u4EBA\u7532\u503C\u964D\u4F4E20\u6301\u7EED6\u79D2\uFF0C\u6700\u4F4E0\",
+      \"operation\": 4, \"value\": 20, \"duration\": 6, \"maxStacks\": 99}]"
   - cells:
     - C24
     - "\u70DF\u5E55"
+    - 
+    - "\u8303\u56F43\u7C73\u53CB\u519B\u53D7\u5230\u8FDC\u7A0B\u4F24\u5BB3-40%\u6301\u7EED5\u79D2"
     - 2
     - False
     - 8
     - 99
-    - 
     - 0
-    - "\u8303\u56F43\u7C73\u53CB\u519B\u53D7\u5230\u8FDC\u7A0B\u4F24\u5BB3-40%\u6301\u7EED5\u79D2"
-    - "[{\"effectId\": \"C24\", \"targetTag\": \"all_allies\", \"operation\": 4,
-      \"value\": 0.4, \"duration\": 5, \"maxStacks\": 99, \"multiplierGroup\": \"ranged_reduction\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F43\u7C73\u53CB\u519B\u53D7\u5230\u8FDC\u7A0B\u4F24\u5BB3-40%\u6301\u7EED5\u79D2\"}]"
+    - "[{\"effectId\": \"C24\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"ranged_reduction\", \"undoRule\": \"expire_or_consume\", \"visibleText\":
+      \"\u8303\u56F43\u7C73\u53CB\u519B\u53D7\u5230\u8FDC\u7A0B\u4F24\u5BB3-40%\u6301\u7EED5\u79D2\",
+      \"operation\": 4, \"value\": 0.400000005960464, \"duration\": 5, \"maxStacks\":
+      99}]"
   - cells:
     - C25
     - "\u96C6\u7ED3\u65D7"
+    - 
+    - "\u6682\u505C\u65F6\u70B9\u51FB\u5730\u56FE\u76EE\u7684\u5730\uFF0C\u5168\u519B\u4EE52\u500D\u79FB\u901F\u96C6\u7ED3\uFF0C\u62B5\u8FBE\u540E\u505C\u6B62\uFF1B\u624B\u52A8\u79FB\u52A8\u53EF\u4E2D\u65AD\u3002"
     - 2
     - False
     - 8
     - 99
-    - 
     - 0
-    - "\u519B\u56E2\u79FB\u901F+30%\u6301\u7EED5\u79D2\uFF0C\u8131\u79BB\u5305\u56F4"
-    - "[{\"effectId\": \"C25\", \"targetTag\": \"all_allies\", \"operation\": 4,
-      \"value\": 0.3, \"duration\": 5, \"maxStacks\": 99, \"multiplierGroup\": \"speed_add\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u519B\u56E2\u79FB\u901F+30%\u6301\u7EED5\u79D2\uFF0C\u8131\u79BB\u5305\u56F4\"}]"
+    - "[{\"effectId\": \"C25\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"rally_destination\", \"undoRule\": \"arrive_or_manual_move\", \"visibleText\":
+      \"\u6682\u505C\u65F6\u70B9\u51FB\u5730\u56FE\u76EE\u7684\u5730\uFF0C\u5168\u519B\u4EE52\u500D\u79FB\u901F\u96C6\u7ED3\uFF0C\u62B5\u8FBE\u540E\u505C\u6B62\uFF1B\u624B\u52A8\u79FB\u52A8\u53EF\u4E2D\u65AD\u3002\",
+      \"operation\": 4, \"value\": 2, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C26
     - "\u6218\u5730\u878D\u5408"
+    - 
+    - "\u5706\u51853\u540D\u540C\u5175\u79CD\u3001\u540C\u9636\u5355\u4F4D\u878D\u5408\u53471\u9636\uFF0C\u6700\u9AD83\u9636\u3002\u4F18\u5148\u9009\u62E9\u8DDD\u5706\u5FC3\u6700\u8FD1\u7684\u53EF\u878D\u5408\u7EC4\u5408\uFF1B3\u9636\u9700\u89819\u540D\u521D\u59CB\u5355\u4F4D\uFF0C\u878D\u5408\u540E\u53EA\u53601\u4EBA\u53E3\u3002"
     - 2
     - True
     - 36
     - 99
-    - 
     - 0
-    - "\u8303\u56F4\u51852\u4E2A\u540C\u5175\u79CD\u4E00\u9636\u5408\u6210\u4E8C\u9636\uFF081.5\u500D\u706B\u529B\uFF09\uFF1B4\u4E2A\u4E8C\u9636\u5408\u6210\u4E09\u9636\uFF082\u500D\u706B\u529B\uFF0C\u5171\u6D88\u80178\u4E2A\u521D\u59CB\u5175\uFF09\u3002\u878D\u5408\u540E\u53EA\u53601\u4EBA\u53E3\u3002"
-    - "[{\"effectId\": \"C26\", \"targetTag\": \"all_allies\", \"operation\": 2,
-      \"value\": 1.5, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u8303\u56F4\u51852\u4E2A\u540C\u5175\u79CD\u4E00\u9636\u5408\u6210\u4E8C\u9636\uFF081.5\u500D\u706B\u529B\uFF09\uFF1B4\u4E2A\u4E8C\u9636\u5408\u6210\u4E09\u9636\uFF082\u500D\u706B\u529B\uFF0C\u5171\u6D88\u80178\u4E2A\u521D\u59CB\u5175\uFF09\u3002\u878D\u5408\u540E\u53EA\u53601\u4EBA\u53E3\u3002\"}]"
+    - "[{\"effectId\": \"C26\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u5706\u51853\u540D\u540C\u5175\u79CD\u3001\u540C\u9636\u5355\u4F4D\u878D\u5408\u53471\u9636\uFF0C\u6700\u9AD83\u9636\u3002\u4F18\u5148\u9009\u62E9\u8DDD\u5706\u5FC3\u6700\u8FD1\u7684\u53EF\u878D\u5408\u7EC4\u5408\uFF1B3\u9636\u9700\u89819\u540D\u521D\u59CB\u5355\u4F4D\uFF0C\u878D\u5408\u540E\u53EA\u53601\u4EBA\u53E3\u3002\",
+      \"operation\": 2, \"value\": 1.5, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C27
     - "\u8BF1\u9975\u88C5\u7F6E"
+    - 
+    - "\u76EE\u6807\u70B9\u521B\u5EFA\u8BF1\u9975\uFF0C\u5438\u5F15\u666E\u901A\u654C\u4EBA4\u79D2\uFF0CBoss\u4E0D\u8F6C\u5411"
     - 2
     - False
     - 8
     - 99
-    - 
     - 0
-    - "\u76EE\u6807\u70B9\u521B\u5EFA\u8BF1\u9975\uFF0C\u5438\u5F15\u666E\u901A\u654C\u4EBA4\u79D2\uFF0CBoss\u4E0D\u8F6C\u5411"
-    - "[{\"effectId\": \"C27\", \"targetTag\": \"all_allies\", \"operation\": 4,
-      \"value\": 1, \"duration\": 4, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u76EE\u6807\u70B9\u521B\u5EFA\u8BF1\u9975\uFF0C\u5438\u5F15\u666E\u901A\u654C\u4EBA4\u79D2\uFF0CBoss\u4E0D\u8F6C\u5411\"}]"
+    - "[{\"effectId\": \"C27\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u76EE\u6807\u70B9\u521B\u5EFA\u8BF1\u9975\uFF0C\u5438\u5F15\u666E\u901A\u654C\u4EBA4\u79D2\uFF0CBoss\u4E0D\u8F6C\u5411\",
+      \"operation\": 4, \"value\": 1, \"duration\": 4, \"maxStacks\": 99}]"
   - cells:
     - C28
     - "\u8F68\u9053\u8F70\u70B8"
+    - 
+    - "\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002"
     - 2
     - False
     - 8
     - 99
-    - 
     - 0
-    - "\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002"
-    - "[{\"effectId\": \"C28\", \"targetTag\": \"enemies\", \"operation\": 2, \"value\":
-      180, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002\"}]"
+    - "[{\"effectId\": \"C28\", \"targetTag\": \"enemies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u534A\u5F843\u7C73\u9020\u6210180\u70B9\u7206\u7834\u4F24\u5BB3\uFF1B\u5C40\u5916\u6EE1\u7EA7\u4F24\u5BB3\u4E0E\u8303\u56F4\u6700\u591A\u63D0\u9AD820%\u3002\",
+      \"operation\": 2, \"value\": 180, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - L01
     - "\u79FB\u52A8\u5821\u5792"
+    - U01
+    - "\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A"
     - 3
     - True
     - 1
     - 1
-    - U01
     - 1
-    - "\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A"
-    - "[{\"effectId\": \"L01\", \"targetTag\": \"U01\", \"operation\": 0, \"value\":
-      0.25, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"independent_reduction\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A\"},
-      {\"effectId\": \"L01_secondary\", \"targetTag\": \"U01\", \"operation\": 0,
-      \"value\": -0.08, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"speed_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A\"}]"
+    - "[{\"effectId\": \"L01\", \"targetTag\": \"U01\", \"multiplierGroup\": \"independent_reduction\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A\",
+      \"operation\": 0, \"value\": 0.25, \"duration\": 0, \"maxStacks\": 1}, {\"effectId\":
+      \"L01_secondary\", \"targetTag\": \"U01\", \"multiplierGroup\": \"speed_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u53D7\u4F24-25%\uFF0C\u519B\u56E2\u79FB\u901F-8%\uFF1B\u72EC\u7ACB\u51CF\u4F24\u4E58\u533A\",
+      \"operation\": 0, \"value\": -0.0799999982118607, \"duration\": 0, \"maxStacks\":
+      1}]"
   - cells:
     - L02
     - "\u5F39\u836F\u94FE"
+    - 
+    - "\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52"
     - 3
     - True
     - 1
     - 1
-    - 
     - 0
-    - "\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52"
-    - "[{\"effectId\": \"L02\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 0.5, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52\"},
-      {\"effectId\": \"L02_secondary\", \"targetTag\": \"all_allies\", \"operation\":
-      0, \"value\": 0.2, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\":
-      \"proc_chance\", \"undoRule\": \"run_end\", \"visibleText\": \"\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52\"}]"
+    - "[{\"effectId\": \"L02\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52\",
+      \"operation\": 0, \"value\": 0.5, \"duration\": 0, \"maxStacks\": 1}, {\"effectId\":
+      \"L02_secondary\", \"targetTag\": \"all_allies\", \"multiplierGroup\": \"proc_chance\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u6B65\u67AA\u4E0E\u7834\u7532\u653B\u51FB\u65F620%\u6982\u7387\u989D\u5916\u4E00\u6B2150%\u4F24\u5BB3\uFF1B\u989D\u5916\u653B\u51FB\u4E0D\u9012\u5F52\",
+      \"operation\": 0, \"value\": 0.200000002980232, \"duration\": 0, \"maxStacks\":
+      1}]"
   - cells:
     - L03
     - "\u6C38\u7EED\u540E\u52E4"
+    - 
+    - "\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B"
     - 3
     - True
     - 1
     - 1
-    - 
     - 0
-    - "\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B"
-    - "[{\"effectId\": \"L03\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 0.6, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B\"}]"
+    - "[{\"effectId\": \"L03\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u6CBB\u7597\u4E0E\u7EF4\u4FEE\u5BF9\u4F4E\u4E8E35%HP\u76EE\u6807\u6548\u679C+60%\uFF0C\u4E0D\u590D\u6D3B\",
+      \"operation\": 0, \"value\": 0.600000023841858, \"duration\": 0, \"maxStacks\":
+      1}]"
   - cells:
     - L04
     - "\u5730\u6BEF\u7206\u7834"
+    - U04
+    - "\u69B4\u5F39\u7206\u70B8\u534A\u5F84+0.2\u7C73\uFF0C\u547D\u4E2D\u8303\u56F4\u5185\u5168\u90E8\u654C\u4EBA\uFF1B\u53CB\u519B\u65E0\u4F24\u3002"
     - 3
     - True
     - 1
     - 1
-    - U04
     - 1
-    - "\u69B4\u5F39\u6709\u6548\u547D\u4E2D\u4E0A\u9650+3\uFF0C\u534A\u5F84+0.4\u7C73\uFF1B\u53CB\u519B\u65E0\u4F24"
-    - "[{\"effectId\": \"L04\", \"targetTag\": \"U04\", \"operation\": 0, \"value\":
-      3, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u69B4\u5F39\u6709\u6548\u547D\u4E2D\u4E0A\u9650+3\uFF0C\u534A\u5F84+0.4\u7C73\uFF1B\u53CB\u519B\u65E0\u4F24\"},
-      {\"effectId\": \"L04_secondary\", \"targetTag\": \"U04\", \"operation\": 0,
-      \"value\": 0.4, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"radius_add\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u69B4\u5F39\u6709\u6548\u547D\u4E2D\u4E0A\u9650+3\uFF0C\u534A\u5F84+0.4\u7C73\uFF1B\u53CB\u519B\u65E0\u4F24\"}]"
+    - "[{\"effectId\": \"L04\", \"targetTag\": \"U04\", \"multiplierGroup\": \"run_additive\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u69B4\u5F39\u7206\u70B8\u534A\u5F84+0.2\u7C73\uFF0C\u547D\u4E2D\u8303\u56F4\u5185\u5168\u90E8\u654C\u4EBA\uFF1B\u53CB\u519B\u65E0\u4F24\u3002\",
+      \"operation\": 0, \"value\": 3.0, \"duration\": 0.0, \"maxStacks\": 1}, {\"effectId\":
+      \"L04_secondary\", \"targetTag\": \"U04\", \"multiplierGroup\": \"radius_add\",
+      \"undoRule\": \"run_end\", \"visibleText\": \"\u69B4\u5F39\u7206\u70B8\u534A\u5F84+0.2\u7C73\uFF0C\u547D\u4E2D\u8303\u56F4\u5185\u5168\u90E8\u654C\u4EBA\uFF1B\u53CB\u519B\u65E0\u4F24\u3002\",
+      \"operation\": 0, \"value\": 0.20000000298023224, \"duration\": 0.0, \"maxStacks\":
+      1}]"
   - cells:
     - C29
     - "\u9632\u7206\u88C5\u7532"
+    - 
+    - "\u964D\u4F4E\u5168\u519B\u53D7\u5230\u7684\u7206\u70B8\u4F24\u5BB3\u3002"
     - 1
     - True
     - 12
     - 5
-    - 
     - 0
-    - "\u964D\u4F4E\u5168\u519B\u53D7\u5230\u7684\u7206\u70B8\u4F24\u5BB3\u3002"
-    - "[{\"effectId\": \"C29\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 0.2, \"duration\": 0, \"maxStacks\": 5, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u964D\u4F4E\u5168\u519B\u53D7\u5230\u7684\u7206\u70B8\u4F24\u5BB3\u3002\"}]"
+    - "[{\"effectId\": \"C29\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u964D\u4F4E\u5168\u519B\u53D7\u5230\u7684\u7206\u70B8\u4F24\u5BB3\u3002\",
+      \"operation\": 0, \"value\": 0.200000002980232, \"duration\": 0, \"maxStacks\":
+      5}]"
   - cells:
     - C30
     - "\u6218\u672F\u9A7B\u624E"
+    - 
+    - "\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002"
     - 2
     - True
     - 12
     - 99
-    - 
     - 0
-    - "\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002"
-    - "[{\"effectId\": \"C30\", \"targetTag\": \"all_allies\", \"operation\": 4,
-      \"value\": 0.7, \"duration\": 10, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002\"}]"
+    - "[{\"effectId\": \"C30\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u5168\u519B\u9A7B\u624E10\u79D2\uFF1A\u51CF\u4F2470%\uFF0C\u79FB\u901F\u964D\u81F330%\u3002\",
+      \"operation\": 4, \"value\": 0.699999988079071, \"duration\": 10, \"maxStacks\":
+      99}]"
   - cells:
     - C31
     - "\u6B89\u7206\u6838\u5FC3"
+    - U01
+    - "\u76FE\u536B\u9635\u4EA1\u65F6\u81EA\u7206\uFF0C\u5BF9\u5468\u56F4\u654C\u4EBA\u9020\u6210\u7206\u7834\u4F24\u5BB3\u3002"
     - 1
     - True
     - 12
     - 5
-    - U01
     - 1
-    - "\u76FE\u536B\u9635\u4EA1\u65F6\u81EA\u7206\uFF0C\u5BF9\u5468\u56F4\u654C\u4EBA\u9020\u6210\u7206\u7834\u4F24\u5BB3\u3002"
-    - "[{\"effectId\": \"C31\", \"targetTag\": \"all_allies\", \"operation\": 0,
-      \"value\": 80, \"duration\": 0, \"maxStacks\": 5, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u9635\u4EA1\u65F6\u81EA\u7206\uFF0C\u5BF9\u5468\u56F4\u654C\u4EBA\u9020\u6210\u7206\u7834\u4F24\u5BB3\u3002\"}]"
+    - "[{\"effectId\": \"C31\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u9635\u4EA1\u65F6\u81EA\u7206\uFF0C\u5BF9\u5468\u56F4\u654C\u4EBA\u9020\u6210\u7206\u7834\u4F24\u5BB3\u3002\",
+      \"operation\": 0, \"value\": 80, \"duration\": 0, \"maxStacks\": 5}]"
   - cells:
     - C32
     - "\u5FEB\u901F\u62DB\u52DF"
+    - 
+    - "\u7ACB\u5373\u83B7\u5F97\u961F\u4F0D\u4E2D\u6570\u91CF\u6700\u5C11\u7684\u5175\u79CD1\u540D\uFF1B\u5E76\u5217\u65F6\u968F\u673A\uFF0C\u5728\u5DF2\u6709\u5175\u79CD\u4E2D\u9009\u62E9\u3002"
     - 2
     - True
     - 12
     - 99
-    - 
     - 0
-    - "\u7ACB\u5373\u83B7\u5F97\u961F\u4F0D\u4E2D\u6570\u91CF\u6700\u5C11\u7684\u5175\u79CD1\u540D\uFF1B\u5E76\u5217\u65F6\u968F\u673A\uFF0C\u5728\u5DF2\u6709\u5175\u79CD\u4E2D\u9009\u62E9\u3002"
-    - "[{\"effectId\": \"C32\", \"targetTag\": \"all_allies\", \"operation\": 4,
-      \"value\": 1, \"duration\": 0, \"maxStacks\": 99, \"multiplierGroup\": \"run_additive\",
-      \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u7ACB\u5373\u83B7\u5F97\u961F\u4F0D\u4E2D\u6570\u91CF\u6700\u5C11\u7684\u5175\u79CD1\u540D\uFF1B\u5E76\u5217\u65F6\u968F\u673A\uFF0C\u5728\u5DF2\u6709\u5175\u79CD\u4E2D\u9009\u62E9\u3002\"}]"
+    - "[{\"effectId\": \"C32\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"run_additive\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u7ACB\u5373\u83B7\u5F97\u961F\u4F0D\u4E2D\u6570\u91CF\u6700\u5C11\u7684\u5175\u79CD1\u540D\uFF1B\u5E76\u5217\u65F6\u968F\u673A\uFF0C\u5728\u5DF2\u6709\u5175\u79CD\u4E2D\u9009\u62E9\u3002\",
+      \"operation\": 4, \"value\": 1, \"duration\": 0, \"maxStacks\": 99}]"
   - cells:
     - C33
     - "\u9632\u62A4\u529B\u573A"
+    - U01
+    - "\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002"
     - 1
     - True
     - 12
     - 1
-    - U01
     - 1
-    - "\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002"
-    - "[{\"effectId\": \"C33\", \"targetTag\": \"nearby_allies\", \"operation\":
-      0, \"value\": 0.1, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\":
-      \"protection_field_unique\", \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002\"}]"
+    - "[{\"effectId\": \"C33\", \"targetTag\": \"nearby_allies\", \"multiplierGroup\":
+      \"protection_field_unique\", \"undoRule\": \"run_end\", \"visibleText\": \"\u76FE\u536B\u5468\u56F40.8\u7C73\u5185\u7684\u5176\u4ED6\u961F\u53CB\u53D7\u5230\u4F24\u5BB3\u964D\u4F4E10%\uFF1B\u591A\u4E2A\u529B\u573A\u4E0D\u53E0\u52A0\uFF0C\u6BCF\u5C40\u9650\u90091\u6B21\u3002\u56FA\u5B9A\u6548\u679C\u3002\",
+      \"operation\": 0, \"value\": 0.100000001490116, \"duration\": 0, \"maxStacks\":
+      1}]"
   - cells:
     - C34
     - "\u8BF1\u9975"
+    - U01
+    - "\u666E\u901A\u8FDC\u7A0B\u654C\u4EBA\u4F18\u5148\u7784\u51C6\u76FE\u536B\uFF1B\u6295\u5F71\u8BF1\u9975\u7684\u5438\u5F15\u4F18\u5148\u7EA7\u66F4\u9AD8\uFF0CBoss\u6280\u80FD\u4E0D\u53D7\u5F71\u54CD\u3002\u6BCF\u5C40\u9650\u90091\u6B21\u3002"
     - 1
     - True
     - 12
     - 1
-    - U01
     - 1
-    - "\u666E\u901A\u8FDC\u7A0B\u654C\u4EBA\u4F18\u5148\u7784\u51C6\u76FE\u536B\uFF1B\u6295\u5F71\u8BF1\u9975\u7684\u5438\u5F15\u4F18\u5148\u7EA7\u66F4\u9AD8\uFF0CBoss\u6280\u80FD\u4E0D\u53D7\u5F71\u54CD\u3002\u6BCF\u5C40\u9650\u90091\u6B21\u3002"
-    - "[{\"effectId\": \"C34\", \"targetTag\": \"ranged_enemies\", \"operation\":
-      0, \"value\": 1, \"duration\": 0, \"maxStacks\": 1, \"multiplierGroup\": \"bait_unique\",
-      \"undoRule\": \"run_end\", \"visibleText\": \"\u666E\u901A\u8FDC\u7A0B\u654C\u4EBA\u4F18\u5148\u7784\u51C6\u76FE\u536B\uFF1B\u6295\u5F71\u8BF1\u9975\u7684\u5438\u5F15\u4F18\u5148\u7EA7\u66F4\u9AD8\uFF0CBoss\u6280\u80FD\u4E0D\u53D7\u5F71\u54CD\u3002\u6BCF\u5C40\u9650\u90091\u6B21\u3002\"}]"
+    - "[{\"effectId\": \"C34\", \"targetTag\": \"ranged_enemies\", \"multiplierGroup\":
+      \"bait_unique\", \"undoRule\": \"run_end\", \"visibleText\": \"\u666E\u901A\u8FDC\u7A0B\u654C\u4EBA\u4F18\u5148\u7784\u51C6\u76FE\u536B\uFF1B\u6295\u5F71\u8BF1\u9975\u7684\u5438\u5F15\u4F18\u5148\u7EA7\u66F4\u9AD8\uFF0CBoss\u6280\u80FD\u4E0D\u53D7\u5F71\u54CD\u3002\u6BCF\u5C40\u9650\u90091\u6B21\u3002\",
+      \"operation\": 0, \"value\": 1, \"duration\": 0, \"maxStacks\": 1}]"
   - cells:
     - C35
     - "\u96C6\u4E2D\u653B\u51FB"
+    - U03
+    - "\u5168\u961F\u7834\u7532\u624B\uFF08\u72D9\u51FB\u624B\uFF09\u5C04\u7A0B\u63D0\u9AD850%\uFF0C\u6301\u7EED8\u79D2\uFF1B\u4F18\u5148\u653B\u51FB\u6BD2\u7206\u866B\u3001\u62A4\u76FE\u8702\u7B49\u5371\u9669\u76EE\u6807\u3002"
     - 2
     - True
     - 12
     - 99
-    - U03
     - 1
-    - "\u5168\u961F\u7834\u7532\u624B\uFF08\u72D9\u51FB\u624B\uFF09\u5C04\u7A0B\u63D0\u9AD850%\uFF0C\u6301\u7EED8\u79D2\uFF1B\u4F18\u5148\u653B\u51FB\u6BD2\u7206\u866B\u3001\u62A4\u76FE\u8702\u7B49\u5371\u9669\u76EE\u6807\u3002"
-    - "[{\"effectId\": \"C35\", \"targetTag\": \"armor_breakers\", \"operation\":
-      4, \"value\": 0.5, \"duration\": 8, \"maxStacks\": 99, \"multiplierGroup\":
-      \"focus_fire\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u5168\u961F\u7834\u7532\u624B\uFF08\u72D9\u51FB\u624B\uFF09\u5C04\u7A0B\u63D0\u9AD850%\uFF0C\u6301\u7EED8\u79D2\uFF1B\u4F18\u5148\u653B\u51FB\u6BD2\u7206\u866B\u3001\u62A4\u76FE\u8702\u7B49\u5371\u9669\u76EE\u6807\u3002\"}]"
+    - "[{\"effectId\": \"C35\", \"targetTag\": \"armor_breakers\", \"multiplierGroup\":
+      \"focus_fire\", \"undoRule\": \"expire_or_consume\", \"visibleText\": \"\u5168\u961F\u7834\u7532\u624B\uFF08\u72D9\u51FB\u624B\uFF09\u5C04\u7A0B\u63D0\u9AD850%\uFF0C\u6301\u7EED8\u79D2\uFF1B\u4F18\u5148\u653B\u51FB\u6BD2\u7206\u866B\u3001\u62A4\u76FE\u8702\u7B49\u5371\u9669\u76EE\u6807\u3002\",
+      \"operation\": 4, \"value\": 0.5, \"duration\": 8, \"maxStacks\": 99}]"
+  - cells:
+    - C36
+    - "\u62DB\u52DF\u88C2\u950B\u5175"
+    - U07
+    - "\u62DB\u52DF1/2\u540D\u88C2\u950B\u5175\uFF0C\u5360\u7528\u5BF9\u5E94\u4EBA\u53E3\u3002"
+    - 0
+    - False
+    - 75
+    - 60
+    - 0
+    - "[{\"effectId\": \"C36_spawn\", \"targetTag\": \"Blade\", \"multiplierGroup\":
+      \"Recruit\", \"undoRule\": \"None\", \"visibleText\": \"\u62DB\u52DF\u88C2\u950B\u5175\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 60}]"
+  - cells:
+    - C37
+    - "\u72C2\u66B4"
+    - U07
+    - "\u88C2\u950B\u517533\u7EA7\u89E3\u9501\u3002\u8FDE\u7EED\u8FD1\u6218\u6BCF\u6B21\u53E0\u52A04%\u4F24\u5BB3\uFF0C\u6700\u591A20\u5C42\uFF1B\u505C\u624B\u8D85\u8FC72\u79D2\u540E\u91CD\u7F6E\u3002\u4EC5\u53EF\u9009\u62E9\u4E00\u6B21\u3002"
+    - 1
+    - True
+    - 20
+    - 1
+    - 1
+    - "[{\"effectId\": \"C37_fury\", \"targetTag\": \"Blade\", \"multiplierGroup\":
+      \"Fury\", \"undoRule\": \"ResetAfterIdle\", \"visibleText\": \"\u8FDE\u7EED\u653B\u51FB\u6BCF\u5C42\u4F24\u5BB3+4%\uFF0C\u6700\u591A20\u5C42\uFF0C\u505C\u624B2\u79D2\u91CD\u7F6E\",
+      \"operation\": 1, \"value\": 0.04, \"duration\": 2, \"maxStacks\": 20}]"
+  - cells:
+    - C38
+    - "\u6CBB\u7597\u5149\u7EBF"
+    - 
+    - "\u6301\u7EED\u6CBB\u7597\u5168\u519B30\u79D2\uFF0C\u6BCF\u540D\u5355\u4F4D\u7D2F\u8BA1\u6062\u590D\u7EA61.5\u7BA1\u57FA\u7840\u6B65\u67AA\u5175\u751F\u547D\uFF1B\u91CD\u590D\u65BD\u653E\u5237\u65B0\u6301\u7EED\u65F6\u95F4\uFF0C\u4E0D\u53E0\u52A0\u901F\u7387\u3002"
+    - 2
+    - False
+    - 9
+    - 99
+    - 0
+    - "[{\"effectId\": \"C38_healing_ray\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"base_rifle_health\", \"undoRule\": \"expire_or_consume\", \"visibleText\":
+      \"\u5168\u519B\u6BCF\u540D\u5355\u4F4D30\u79D2\u7D2F\u8BA1\u6062\u590D\u57FA\u7840\u6B65\u67AA\u5175150%\u751F\u547D\",
+      \"operation\": 4, \"value\": 1.5, \"duration\": 30, \"maxStacks\": 1}]"
+  - cells:
+    - C39
+    - "\u6269\u6563\u5F39\u5934"
+    - U04
+    - "\u69B4\u5F39\u673A\u5175\u7206\u70B8\u534A\u5F84\u6309\u6BD4\u4F8B\u589E\u52A0\u3002\u521D\u59CB\u666E\u901A\u5361+20%\uFF1B\u6210\u8272\u4E0E\u7814\u7A76\u63D0\u9AD8\u6548\u679C\uFF0C\u540C\u7C7B\u52A0\u6210\u76F8\u52A0\u3002"
+    - 1
+    - False
+    - 8
+    - 3
+    - 1
+    - "[{\"effectId\": \"C39_radius\", \"targetTag\": \"U04\", \"multiplierGroup\":
+      \"grenade_radius_percent\", \"undoRule\": \"run_end\", \"visibleText\": \"\u521D\u59CB\u666E\u901A\u5361\u7206\u70B8\u534A\u5F84+20%\uFF08\u7814\u7A76\u521D\u59CB\u6548\u529B0.5\uFF09\uFF1B\u7A00\u6709\u3001\u4F20\u5947\u4E3A2\u30013\u500D\u6548\u679C\",
+      \"operation\": 1, \"value\": 0.4, \"duration\": 0, \"maxStacks\": 3}]"
+  - cells:
+    - C40
+    - "\u7CBE\u82F1\u5F81\u53EC"
+    - 
+    - "\u4EFB\u9009\u4E00\u79CD\u672C\u7AE0\u5DF2\u5F00\u653E\u5175\u79CD\uFF0C\u7ACB\u5373\u52A0\u51651\u540D\u5355\u4F4D\uFF0C\u5360\u75281\u4EBA\u53E3\uFF1B\u4EBA\u53E3\u6EE1\u65F6\u4E0D\u51FA\u73B0\u3002\u672C\u5C40\u9650\u9009\u4E00\u6B21\u3002"
+    - 3
+    - True
+    - 2
+    - 1
+    - 0
+    - "[{\"effectId\": \"C40_select_recruit\", \"targetTag\": \"unlocked_allies\",
+      \"multiplierGroup\": \"select_recruit\", \"undoRule\": \"None\", \"visibleText\":
+      \"\u5148\u9009\u672C\u5361\uFF0C\u518D\u4ECE\u5DF2\u5F00\u653E\u5175\u79CD\u4E2D\u81EA\u90091\u540D\u52A0\u5165\",
+      \"operation\": 3, \"value\": 1, \"duration\": 0, \"maxStacks\": 1}]"
+  - cells:
+    - C41
+    - "\u94C1\u62F3"
+    - 
+    - "\u5168\u519B\u5BF9\u91CD\u7532\u654C\u4EBA\u7684\u653B\u51FB\u4F24\u5BB3\u989D\u5916\u63D0\u9AD820%\uFF0C\u6301\u7EED12\u79D2\u3002"
+    - 2
+    - False
+    - 65
+    - 99
+    - 0
+    - "[{\"effectId\": \"C41_HeavyDamage\", \"targetTag\": \"all_allies\", \"multiplierGroup\":
+      \"heavy_attack\", \"undoRule\": \"Expire\", \"visibleText\": \"\u5BF9\u91CD\u7532\u653B\u51FB\u4F24\u5BB3+20%\uFF0C\u6301\u7EED12\u79D2\",
+      \"operation\": 4, \"value\": 0.2, \"duration\": 12, \"maxStacks\": 1}]"
+  - cells:
+    - C42
+    - "\u7406\u6CE2\u8D22"
+    - 
+    - "\u672C\u6B21\u5546\u5E97\u672A\u62FF\u53D6\u4EFB\u4F55\u5546\u54C1\u65F6\uFF0C\u76F4\u63A5\u7EE7\u7EED\u53EF\u4F7F\u5F53\u524D\u6218\u5E01\u589E\u52A030%\uFF08\u5411\u4E0B\u53D6\u6574\uFF09\u3002\u6BCF\u5C40\u9650\u90091\u6B21\uFF0C\u56FA\u5B9A\u6548\u679C\u3002"
+    - 1
+    - True
+    - 12
+    - 1
+    - 0
+    - "[{\"effectId\": \"C42_ShopInterest\", \"targetTag\": \"battle_coins\", \"multiplierGroup\":
+      \"shop_interest_unique\", \"undoRule\": \"run_end\", \"visibleText\": \"\u672A\u62FF\u53D6\u5546\u54C1\u76F4\u63A5\u7EE7\u7EED\uFF1A\u5F53\u524D\u6218\u5E01+30%\",
+      \"operation\": 1, \"value\": 0.30000001192092896, \"duration\": 0.0, \"maxStacks\":
+      1}]"

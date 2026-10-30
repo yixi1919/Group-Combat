@@ -1,0 +1,38 @@
+{
+  "version": "0.4.0",
+  "tests": {
+    "editmode": {
+      "result": "Passed",
+      "total": "121",
+      "passed": "121",
+      "failed": "0",
+      "skipped": "0"
+    },
+    "playmode": {
+      "result": "Passed",
+      "total": "25",
+      "passed": "25",
+      "failed": "0",
+      "skipped": "0"
+    }
+  },
+  "visualReview": [
+    "rarity-choices.png",
+    "full-command-warning.png",
+    "research-current-level.png"
+  ],
+  "isolatedReadOnlyProfiles": true,
+  "raritySample": "common=44977 rare=12014 legendary=3009",
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 121364801
+  },
+  "playerSmoke": {
+    "graphics": "Direct3D 11",
+    "runningBeforeTermination": true,
+    "exceptions": false,
+    "errors": false
+  }
+}

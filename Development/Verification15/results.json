@@ -1,0 +1,1 @@
+{"version":"0.4.3","tests":{"total":16,"passed":16,"failed":0},"build":{"result":"Succeeded","errors":0,"warnings":0},"visualReview":["vfx-open.png","vfx-closed.png"],"clampScale":0.7,"rifleVisualScale":0.5,"rifleHitDistance":0.05,"allyRedFlashSeconds":0.1,"movingFacing":"movement overrides aim"}

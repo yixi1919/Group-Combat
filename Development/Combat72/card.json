@@ -1,0 +1,24 @@
+{
+    "id": "C42",
+    "displayName": "理波财",
+    "requiredUnit": "",
+    "description": "本次商店未拿取任何商品时，直接继续可使当前战币增加30%（向下取整）。每局限选1次，固定效果。",
+    "category": 1,
+    "rare": true,
+    "weight": 12,
+    "maxStacks": 1,
+    "requiredCount": 0,
+    "effects": [
+        {
+            "effectId": "C42_ShopInterest",
+            "targetTag": "battle_coins",
+            "multiplierGroup": "shop_interest_unique",
+            "undoRule": "run_end",
+            "visibleText": "未拿取商品直接继续：当前战币+30%",
+            "operation": 1,
+            "value": 0.30000001192092898,
+            "duration": 0.0,
+            "maxStacks": 1
+        }
+    ]
+}

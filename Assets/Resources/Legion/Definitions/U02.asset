@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "\u6B65\u67AA\u624B"
   prefabKey: Legion/Units/U02_Rifleman
   spriteKey: Art/FieldScifi02/U02_Rifleman
-  description: "\u4F18\u5148\u4F4E\u8840\u76EE\u6807\uFF1B\u79FB\u52A8\u4E2D\u653B\u51FB\u524D\u6447\u53EF\u4E2D\u65AD"
+  description: "\u5C31\u8FD1\u653B\u51FB\uFF0C\u53EF\u8FB9\u79FB\u52A8\u8FB9\u5C04\u51FB\uFF1B\u79FB\u52A8\u4E0D\u4F1A\u4E2D\u65AD\u5C04\u51FB\u524D\u6447\uFF0C\u671D\u5411\u7531\u653B\u51FB\u76EE\u6807\u51B3\u5B9A\u3002"
   kind: 1
   damageType: 1
   heavy: 0
@@ -30,3 +30,4 @@ MonoBehaviour:
   healing: 0
   population: 1
   aoeLimit: 1
+  visualScale: 1

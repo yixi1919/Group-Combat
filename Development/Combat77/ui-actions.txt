@@ -1,0 +1,2 @@
+PASS: settings, continue, withdrawal confirmation and cancellation
+PASS: settings, continue, withdrawal confirmation and cancellation

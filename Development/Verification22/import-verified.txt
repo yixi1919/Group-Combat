@@ -1,0 +1,1 @@
+7 allied field sprites, 7 independent card portraits; existing GUIDs retained, collision and battle stats unchanged.

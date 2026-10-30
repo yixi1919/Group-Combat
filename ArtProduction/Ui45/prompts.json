@@ -1,0 +1,11 @@
+{
+  "tool": "Built-in ImageGen",
+  "style": "平涂商业手游，鲜明色彩，粗黑外轮廓，透明图标，文字由Unity实时显示",
+  "assets": [
+    {"name":"ResearchHero", "prompt":"Wide 3:1 lavender polygon banner. Right 58% red shield soldier, blue rifle soldier and white-green medic, extremely simplified chibi flat colors and heavy black contours. Left 42% blank for editable title and button. No text or UI.","transparent":false},
+    {"name":"SupplyChest", "prompt":"Single isolated mobile game reward chest icon. Oversized yellow gold lid, turquoise teal body, charcoal black handle and straps, yellow five-point star clasp. Three quarter front view, simple flat cel colors, extremely thick clean black outlines, cheerful chibi commercial mobile game style. No text, no extra objects. Transparent background.","transparent":true},
+    {"name":"BlindGift", "prompt":"Single red square gift box with bright yellow ribbon and bow, three-quarter view, flat cheerful commercial mobile game icon, thick black contour, simple shapes, no text, isolated transparent background.","transparent":true},
+    {"name":"DiscountBadge", "prompt":"Single solid red scalloped round sale badge with very thick black outline, flat mobile game UI, blank opaque red center, no writing, isolated transparent background.","transparent":true}
+  ],
+  "import":"PNG像素保留原样，仅通过Unity SpriteRect裁切透明留白。价格、数量、描述、折扣均为实时文本。"
+}

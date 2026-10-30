@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: C20
   m_EditorClassIdentifier: 
   id: C20
-  displayName: "\u6025\u6551"
+  displayName: "\u7D27\u6025\u6CBB\u7597"
   requiredUnit: 
-  description: "\u8303\u56F43\u7C73\u751F\u7269\u56DE\u590D\u6700\u5927HP\u768425%"
+  description: "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u751F\u7269\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
   category: 2
   rare: 0
   weight: 9
@@ -26,8 +26,8 @@ MonoBehaviour:
     targetTag: biological_allies
     multiplierGroup: run_additive
     undoRule: expire_or_consume
-    visibleText: "\u8303\u56F43\u7C73\u751F\u7269\u56DE\u590D\u6700\u5927HP\u768425%"
+    visibleText: "\u7ACB\u5373\u6062\u590D\u8303\u56F4\u5185\u751F\u7269\u5355\u4F4D15%\u7684\u6700\u5927\u751F\u547D\u3002"
     operation: 2
-    value: 0.25
+    value: 0.15
     duration: 0
     maxStacks: 99

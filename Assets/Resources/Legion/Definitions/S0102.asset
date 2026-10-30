@@ -23,4 +23,5 @@ MonoBehaviour:
   enemyDamageScale: 0.08
   bossHealthScale: 0.08
   budgetScale: 1
-  enemyDamageTakenMultiplier: 1.2
+  enemyDamageTakenMultiplier: 1
+  enemyStrength: 1.0471429

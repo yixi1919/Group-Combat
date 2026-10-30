@@ -41,3 +41,255 @@ MonoBehaviour:
     - levelId: S0108
       displayNameKey: "\u8FB9\u5883\u5E9F\u589F 8"
       unlockedByDefault: 0
+  - chapterId: chapter-2
+    displayNameKey: "\u9508\u8680\u8FB9\u5883"
+    sceneName: GamePlay
+    levels:
+    - levelId: S09
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S10
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S11
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S12
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S13
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S14
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S15
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S16
+      displayNameKey: "\u9508\u8680\u8FB9\u5883 \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-3
+    displayNameKey: "\u5E9F\u57CE\u56DE\u58F0"
+    sceneName: GamePlay
+    levels:
+    - levelId: S17
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S18
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S19
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S20
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S21
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S22
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S23
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S24
+      displayNameKey: "\u5E9F\u57CE\u56DE\u58F0 \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-4
+    displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD"
+    sceneName: GamePlay
+    levels:
+    - levelId: S25
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S26
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S27
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S28
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S29
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S30
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S31
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S32
+      displayNameKey: "\u5267\u6BD2\u6CBC\u6CFD \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-5
+    displayNameKey: "\u94A2\u94C1\u58C1\u5792"
+    sceneName: GamePlay
+    levels:
+    - levelId: S33
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S34
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S35
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S36
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S37
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S38
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S39
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S40
+      displayNameKey: "\u94A2\u94C1\u58C1\u5792 \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-6
+    displayNameKey: "\u6DF1\u5C42\u77FF\u533A"
+    sceneName: GamePlay
+    levels:
+    - levelId: S41
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S42
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S43
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S44
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S45
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S46
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S47
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S48
+      displayNameKey: "\u6DF1\u5C42\u77FF\u533A \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-7
+    displayNameKey: "\u51B0\u5C01\u7981\u5730"
+    sceneName: GamePlay
+    levels:
+    - levelId: S49
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S50
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S51
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S52
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S53
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S54
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S55
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S56
+      displayNameKey: "\u51B0\u5C01\u7981\u5730 \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-8
+    displayNameKey: "\u707C\u70ED\u7194\u539F"
+    sceneName: GamePlay
+    levels:
+    - levelId: S57
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S58
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S59
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S60
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S61
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S62
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S63
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S64
+      displayNameKey: "\u707C\u70ED\u7194\u539F \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-9
+    displayNameKey: "\u866B\u5DE2\u8179\u5730"
+    sceneName: GamePlay
+    levels:
+    - levelId: S65
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S66
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S67
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S68
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S69
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S70
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S71
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S72
+      displayNameKey: "\u866B\u5DE2\u8179\u5730 \xB7 8"
+      unlockedByDefault: 0
+  - chapterId: chapter-10
+    displayNameKey: "\u7EC8\u7109\u6218\u7EBF"
+    sceneName: GamePlay
+    levels:
+    - levelId: S73
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 1"
+      unlockedByDefault: 0
+    - levelId: S74
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 2"
+      unlockedByDefault: 0
+    - levelId: S75
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 3"
+      unlockedByDefault: 0
+    - levelId: S76
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 4"
+      unlockedByDefault: 0
+    - levelId: S77
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 5"
+      unlockedByDefault: 0
+    - levelId: S78
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 6"
+      unlockedByDefault: 0
+    - levelId: S79
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 7"
+      unlockedByDefault: 0
+    - levelId: S80
+      displayNameKey: "\u7EC8\u7109\u6218\u7EBF \xB7 8"
+      unlockedByDefault: 0

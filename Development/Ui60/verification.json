@@ -1,0 +1,17 @@
+{
+  "editMode": {
+    "passed": 236,
+    "failed": 0
+  },
+  "playMode": {
+    "passed": 25,
+    "failed": 0
+  },
+  "stagesWithoutObstacles": 80,
+  "shopConcepts": [
+    "A-石墨蓝",
+    "B-暖灰奶油",
+    "C-暮紫战术"
+  ],
+  "shopThemeApplied": false
+}

@@ -1,0 +1,21 @@
+{
+    "id": "U04",
+    "displayName": "榴弹机兵",
+    "prefabKey": "Legion/Units/U04_GrenadeMech",
+    "spriteKey": "Art/FieldScifi02/U04_GrenadeMech",
+    "description": "优先密集点；基础爆炸半径0.728米，范围内全部敌人受到伤害，无伤害衰减，友军无伤。",
+    "kind": 3,
+    "damageType": 3,
+    "heavy": true,
+    "mechanical": true,
+    "hp": 112.5,
+    "attack": 16.5,
+    "interval": 1.692307710647583,
+    "range": 5.0,
+    "speed": 2.25,
+    "armor": 20.0,
+    "healing": 0.0,
+    "population": 1,
+    "aoeLimit": 224,
+    "visualScale": 1.0
+}

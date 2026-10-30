@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "name": "U01_ShieldGuard",
+      "visibleHeight": 0.6307814992025519,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U01_ShieldGuard.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U01_ShieldGuard.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            181,
+            137,
+            1205,
+            1100
+          ],
+          "previousGuid": "491b4666dd375fa4d93969bbc51598d9",
+          "sha256": "c708167699aff11f89bc7902ba1fd216d78b6ff7a61f31606a625c3a50c4d2f1",
+          "blackFraction": 0.2543251205526057,
+          "accentFraction": 0.5687845486126052
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U01_ShieldGuard.png",
+          "destination": "Assets/Resources/Art/Slice01/U01_ShieldGuard.png",
+          "width": 1304,
+          "height": 1206,
+          "opaqueBounds": [
+            180,
+            93,
+            1203,
+            1117
+          ],
+          "previousGuid": "f3cdbb8c9bf0eb745a6443831ab9a69b",
+          "sha256": "f9a469aa1decfd20e81182c9483366a156bbbe11db9066415aa33e6a41176a3f",
+          "blackFraction": 0.2393980008808014,
+          "accentFraction": 0.5488006239237111
+        }
+      }
+    },
+    {
+      "name": "U02_Rifleman",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U02_Rifleman.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U02_Rifleman.png",
+          "width": 1322,
+          "height": 1190,
+          "opaqueBounds": [
+            249,
+            111,
+            1156,
+            1099
+          ],
+          "previousGuid": "9030c99137633af428f114390774c0f1",
+          "sha256": "346780c071878171844c8d68b69fadf09a1909a9ebff7e26648205cd267ab268",
+          "blackFraction": 0.32453304806533256,
+          "accentFraction": 0.20275151839319697
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U02_Rifleman.png",
+          "destination": "Assets/Resources/Art/Slice01/U02_Rifleman.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            266,
+            96,
+            1144,
+            1122
+          ],
+          "previousGuid": "0a1eca37ed89db444b604fb5389031fa",
+          "sha256": "2d2862237495bc36c4ca9d8806ceaf3fbcf23fcee5ba5f9fa9fab1d08df811db",
+          "blackFraction": 0.27943627607435934,
+          "accentFraction": 0.20756466724826408
+        }
+      }
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "visibleHeight": 0.580542264752791,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U03_ArmorBreaker.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U03_ArmorBreaker.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            318,
+            109,
+            1405,
+            948
+          ],
+          "previousGuid": "4f82ea67e1c13994c9a4b1178d692942",
+          "sha256": "e88cc146421012db54fa0c0a0d95cf83670cdcc9fe6dba25d3b12f07279fc30a",
+          "blackFraction": 0.35326728031937793,
+          "accentFraction": 0.331754617044531
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U03_ArmorBreaker.png",
+          "destination": "Assets/Resources/Art/Slice01/U03_ArmorBreaker.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            330,
+            91,
+            1371,
+            955
+          ],
+          "previousGuid": "26eb348303fe2c84cb69062756b210a9",
+          "sha256": "6f83b53404dba3a344129474c5ddfa44be80fd40ca147a894df3ff630cf07230",
+          "blackFraction": 0.32218307676669006,
+          "accentFraction": 0.2850183096601122
+        }
+      }
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "visibleHeight": 0.5119617224880383,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U04_GrenadeMech.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U04_GrenadeMech.png",
+          "width": 1374,
+          "height": 1145,
+          "opaqueBounds": [
+            192,
+            129,
+            1231,
+            1047
+          ],
+          "previousGuid": "e3730c356df226d45a9b50bf0a00f58e",
+          "sha256": "f737342a715bfc210df6e6f3c99ef5e215246de75645429f989e258f32a8f9e5",
+          "blackFraction": 0.28045905978163277,
+          "accentFraction": 0.3371119160439582
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U04_GrenadeMech.png",
+          "destination": "Assets/Resources/Art/Slice01/U04_GrenadeMech.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            131,
+            115,
+            1235,
+            1130
+          ],
+          "previousGuid": "30252066b8610a640aaec8b8f6463552",
+          "sha256": "fa83713df54b5fa10f1ffb30ea5b5560c7a351501d1283527b8d421cefaf8e52",
+          "blackFraction": 0.24908026264621375,
+          "accentFraction": 0.36463004876356525
+        }
+      }
+    },
+    {
+      "name": "U05_Medic",
+      "visibleHeight": 0.5558213716108453,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U05_Medic.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U05_Medic.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            395,
+            81,
+            1188,
+            960
+          ],
+          "previousGuid": "c73d8be712de8f84b9f244656bfe648c",
+          "sha256": "2d7ebc79fe634664a4664c6b1fe313661d8643a03cbbc8db5959cf26a56d8ffc",
+          "blackFraction": 0.30963747003332087,
+          "accentFraction": 0.13123487133220635
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U05_Medic.png",
+          "destination": "Assets/Resources/Art/Slice01/U05_Medic.png",
+          "width": 1226,
+          "height": 1283,
+          "opaqueBounds": [
+            163,
+            83,
+            1130,
+            1218
+          ],
+          "previousGuid": "7efbfa21eebe8b94599e5703b4bd997b",
+          "sha256": "6fbcda5a816f7959ad7415aef006cec339aa130a80df5ba906b8358f93f2d32d",
+          "blackFraction": 0.2666965287540857,
+          "accentFraction": 0.09542563083659673
+        }
+      }
+    },
+    {
+      "name": "U06_Engineer",
+      "visibleHeight": 0.539872408293461,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U06_Engineer.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U06_Engineer.png",
+          "width": 1374,
+          "height": 1145,
+          "opaqueBounds": [
+            290,
+            157,
+            1173,
+            1051
+          ],
+          "previousGuid": "18095958938e58248ad6941a74747df8",
+          "sha256": "9c7637dfde41242074654cd0602b52bdd0ff1fc7cfc31d99c84ffd5626841d46",
+          "blackFraction": 0.30211207024413395,
+          "accentFraction": 0.3699491899634286
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U06_Engineer.png",
+          "destination": "Assets/Resources/Art/Slice01/U06_Engineer.png",
+          "width": 1213,
+          "height": 1296,
+          "opaqueBounds": [
+            117,
+            102,
+            1165,
+            1234
+          ],
+          "previousGuid": "13d116b19acadf949aee17dbbb3b7893",
+          "sha256": "4fc5b478f11a4410a14ad5f2e1f62bee12cddae98ca8dd7ef88f665c1a6fec59",
+          "blackFraction": 0.2548481174881369,
+          "accentFraction": 0.4098036091579786
+        }
+      }
+    },
+    {
+      "name": "U07_Blade",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/Casual11/Final/Field/U07_Blade.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U07_Blade.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            209,
+            117,
+            1217,
+            1103
+          ],
+          "previousGuid": "72ae39623e7378046b199007491617c5",
+          "sha256": "efb706f03586869ca9db5b903510e58ecb8ce50eac179adcb67d2ba3c99cb012",
+          "blackFraction": 0.29223771182568614,
+          "accentFraction": 0.3440871569413843
+        },
+        "Portrait": {
+          "source": "ArtProduction/Casual11/Final/Portrait/U07_Blade.png",
+          "destination": "Assets/Resources/Art/Slice01/U07_Blade.png",
+          "width": 1225,
+          "height": 1284,
+          "opaqueBounds": [
+            115,
+            67,
+            1190,
+            1241
+          ],
+          "previousGuid": "38d1f85b55a782c41a1a0a411c3b264f",
+          "sha256": "0dce317c3fa760192a1e6dfa74b86529c0009ca85cc22b94a73b01a8bd9cf921",
+          "blackFraction": 0.2667820628216668,
+          "accentFraction": 0.33114080638833115
+        }
+      }
+    }
+  ],
+  "transparent": true,
+  "pixelEdits": false,
+  "unchangedBalance": true,
+  "unchangedEnemies": true
+}

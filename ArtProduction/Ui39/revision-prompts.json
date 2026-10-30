@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen",
+  "revisions": [
+    {
+      "name": "Panel",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain white-filled rounded rectangle panel, frontal, 1000x600 proportion, generous absolutely plain white center. Thin 8px solid black outer border at 1000px scale, 24px radius corners, no inner border, no decorations. Intended for nine-slice and tinting; white face and black contour only. CRITICAL: center must be SOLID OPAQUE paint, not a hollow frame, not transparent. This is a filled panel. Fill the entire inner area with opaque WHITE. No center cutout.",
+      "result": "Rejected hollow result; common solid Inset artwork reused."
+    },
+    {
+      "name": "TabSelected",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain warm-yellow square-ish bottom navigation tab background, frontal width250 height220, black8px outline, 16px corner radius, no internal graphics. MATTE FLAT yellow face, no highlights or bevels. CRITICAL: center must be SOLID OPAQUE paint, not a hollow frame, not transparent. This is a filled panel. Fill the entire inner area with opaque GOLDEN YELLOW. No center cutout.",
+      "result": "Accepted opaque gold variant."
+    }
+  ]
+}

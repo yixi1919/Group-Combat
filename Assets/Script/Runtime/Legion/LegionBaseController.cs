@@ -6,16 +6,14 @@ namespace Legion
     public sealed partial class LegionBaseController:MonoBehaviour
     {
         public TMP_FontAsset font;
-        private LegionUi ui;private RectTransform body;private TMP_Text wallet,notice,staminaCountdown,staminaValue;private RectTransform staminaFill;private int tab=1;private float nextRefresh;
+        private LegionUi ui;private RectTransform body;private TMP_Text notice,staminaCountdown,staminaValue,coinValue,diamondValue,ticketValue,dailyResetText;private RectTransform staminaFill;private int tab=1,chapter,renderedTab=-1;private float nextRefresh;
         private LegionMetaService Meta=>GameBootstrap.Instance.LegionMeta;
         private LegionGameConfig Data=>GameBootstrap.Instance.LegionConfig.Data;
+        private readonly UnityEngine.UI.Button[] navigation=new UnityEngine.UI.Button[4];
         private void Start()
         {
             if(GameBootstrap.Instance==null){UnityEngine.SceneManagement.SceneManager.LoadScene("Bootstrap");return;}
-            ui=new LegionUi(transform,font);ui.Box(ui.Root,"Background",0,0,1,1,LegionUi.Ink);
-            ui.Text(ui.Root,"军团幸存者",.05f,.92f,.9f,.055f,56);ui.Text(ui.Root,"前线指挥 / 第一章 · 荒原防线",.055f,.88f,.9f,.035f,25,LegionUi.Accent);
-            wallet=ui.Text(ui.Root,"",.05f,.80f,.9f,.075f,27);body=ui.Box(ui.Root,"Content",.05f,.17f,.9f,.61f);notice=ui.Text(ui.Root,"",.05f,.005f,.9f,.055f,23,LegionUi.Accent);
-            string[] labels={"任务","出征","兵种","研发","补给"};for(int i=0;i<5;i++){int n=i;ui.Button(ui.Root,labels[i],.04f+i*.185f,.075f,.17f,.065f,()=>{tab=n;Draw();});}
+            ui=new LegionUi(transform,font);BuildShell();
             Meta.Changed+=Draw;Meta.RefreshDay(DateTime.UtcNow);Draw();notice.text=Meta.RecoveryNotice;
             GameBootstrap.Instance.Audio.PlayMusicClip(GameBootstrap.Instance.Assets.Load<AudioClip>("Legion/Audio/Ambience"));
         }
@@ -25,65 +23,33 @@ namespace Legion
         {
             var p=Meta.Profile;
             if(staminaCountdown!=null)staminaCountdown.text=p.stamina<100?"下一点 "+TimeSpan.FromSeconds(ProgressionRules.RegenRemaining(p)).ToString(@"mm\:ss"):"体力已满";
-            if(staminaValue!=null)staminaValue.text="体力 "+p.stamina+" / 100";
+            if(staminaValue!=null)staminaValue.text=p.stamina+" / 100";
             if(staminaFill!=null)staminaFill.anchorMax=new Vector2(Mathf.Clamp01(p.stamina/100f),1);
-            wallet.text="金币 "+p.coins+"    钻石 "+p.diamonds+"    免广券 "+p.adTickets+"\n体力 "+p.stamina+" / 100  · "+(p.stamina<100?"下次恢复 "+TimeSpan.FromSeconds(ProgressionRules.RegenRemaining(p)).ToString(@"mm\:ss"):"体力充足");
+            if(shopCountdown!=null)shopCountdown.text=TimeSpan.FromTicks(Math.Max(0,(p.shopHour+1)*TimeSpan.TicksPerHour-DateTime.UtcNow.Ticks)).ToString(@"mm\:ss");
+            if(coinValue!=null)coinValue.text=p.coins.ToString();
+            if(diamondValue!=null)diamondValue.text=p.diamonds.ToString();
+            if(ticketValue!=null)ticketValue.text=p.adTickets.ToString();
+            if(dailyResetText!=null)dailyResetText.text=(DateTime.UtcNow.Date.AddDays(1)-DateTime.UtcNow).ToString(@"hh\:mm\:ss")+" 后重置";
         }
         public void EnterStage(int index,uint seed=0){Enter(index,false,seed);}
         private void Enter(int index,bool challenge,uint seed=0)
         {
             if(!Meta.TryBeginRun(index,challenge,seed)){notice.text=Meta.LastMessage;return;}
-            if(!GameBootstrap.Instance.Levels.Enter("chapter-1",Data.stages[index].id)){Meta.CancelAdmission();notice.text="战场未能载入，体力已返还";}
+            if(!GameBootstrap.Instance.Levels.Enter("chapter-"+(index/8+1),Data.stages[index].id)){Meta.CancelAdmission();notice.text="战场未能载入，体力已返还";}
         }
         private void Act(Func<bool> action){Meta.ClearMessage();bool result=action();notice.text=string.IsNullOrEmpty(Meta.LastMessage)?(result?"已完成":"条件尚未满足"):Meta.LastMessage;}
         private void Draw()
         {
-            if(ui==null)return;staminaCountdown=staminaValue=null;staminaFill=null;foreach(Transform child in body){child.gameObject.SetActive(false);Destroy(child.gameObject);}RefreshWallet();
-            if(tab==0)DrawTasks();else if(tab==1)DrawExpedition();else if(tab==2)DrawUnits();else if(tab==3)DrawResearch();else DrawSupply();
+            if(ui==null)return;
+            ui.ResetCapture();
+            staminaCountdown=staminaValue=dailyResetText=shopCountdown=null;staminaFill=null;
+            var oldScroll=body.GetComponentInChildren<UnityEngine.UI.ScrollRect>();if(oldScroll!=null){if(renderedTab==0)taskScrollPosition=oldScroll.verticalNormalizedPosition;else if(renderedTab==3)supplyScrollPosition=oldScroll.verticalNormalizedPosition;}
+            if(ui.SceneBound)ui.BeginPage(new[]{"Tasks","Expedition","Research","Supply"}[tab],body);else for(int i=body.childCount-1;i>=0;i--){var child=body.GetChild(i).gameObject;child.SetActive(false);if(Application.isPlaying)Destroy(child);else DestroyImmediate(child);}
+            ui.Theme=tab;ConfigureExpeditionShell();LegionUiSkin.Apply(ui.Root.Find("Background").GetComponent<UnityEngine.UI.Image>(),LegionUiSkin.BackgroundName(tab));
+            RefreshWallet();for(int i=0;i<navigation.Length;i++)ui.SelectNavigation(navigation[i],i==tab);
+            if(tab==0)DrawTasks();else if(tab==1)DrawExpedition();else if(tab==2)DrawResearch();else DrawSupply();renderedTab=tab;ui.Flush();
         }
         private void RewardAct(Func<bool> action){Meta.ClearReward();Act(action);if(Meta.LastReward!=null&&Meta.LastReward.entries.Count>0)LegionRewardPanel.Show(ui,Meta.LastReward);}
-        private void DrawTasks()
-        {
-            var p=Meta.Profile;ui.Text(body,"每日任务",0,.93f,1,.07f,42);ui.Button(body,"每日限时挑战",0,.85f,1,.07f,ShowChallenge);
-            for(int i=0;i<5;i++)
-            {
-                int n=i;var row=ui.Box(body,"DailyTask"+i,0,.742f-i*.098f,1,.09f,LegionUi.Panel);
-                ui.Text(row,ProgressionRules.TaskNames[i]+"  "+p.dailyProgress[i]+" / "+ProgressionRules.TaskTargets[i]+"\n金币 +"+ProgressionRules.TaskCoins[i]+" · 活跃度 +20",.025f,.07f,.71f,.86f,26);
-                bool ad=i==4&&p.dailyProgress[i]<3;
-                ui.Button(row,ad?"观看广告":p.dailyClaimed[i]?"已提交":"提交",.76f,.10f,.22f,.80f,()=>{if(ad)RequestAd("daily-task",false,(tx,v)=>{Act(()=>Meta.ClaimAd(tx,20,0));});else RewardAct(()=>Meta.SubmitTask(n));},ad?GameBootstrap.Instance.Platform.RewardedAdsAvailable:!p.dailyClaimed[i]&&p.dailyProgress[i]>=ProgressionRules.TaskTargets[i]);
-            }
-            ui.Button(body,"分享游戏",0,.274f,.48f,.06f,()=>Act(Meta.ShareGame));ui.Button(body,"前往升级",.52f,.274f,.48f,.06f,()=>{tab=2;Draw();});
-            ui.Text(body,"每日活跃 "+p.dailyActivity,0,.215f,1,.045f,28,LegionUi.Accent);
-            ui.Text(body,"每周活跃 "+p.weeklyActivity,0,.078f,1,.04f,28,LegionUi.Accent);
-            for(int i=0;i<4;i++)
-            {
-                int n=i;ui.Button(body,(p.dailyChestMask&(1<<i))!=0?"已领取":ProgressionRules.DailyThresholds[i]+"活跃\n"+ProgressionRules.DailyDiamonds[i]+"钻",i*.255f,.13f,.235f,.075f,()=>RewardAct(()=>Meta.ClaimActivityChest(false,n)),(p.dailyChestMask&(1<<i))==0&&p.dailyActivity>=ProgressionRules.DailyThresholds[i],24);
-                ui.Button(body,(p.weeklyChestMask&(1<<i))!=0?"已领取":ProgressionRules.WeeklyThresholds[i]+"活跃\n"+ProgressionRules.WeeklyDiamonds[i]+"钻",i*.255f,0,.235f,.075f,()=>RewardAct(()=>Meta.ClaimActivityChest(true,n)),(p.weeklyChestMask&(1<<i))==0&&p.weeklyActivity>=ProgressionRules.WeeklyThresholds[i],24);
-            }
-        }
-        private void DrawExpedition()
-        {
-            var p=Meta.Profile;ui.Text(body,"出征",0,.93f,.40f,.07f,42);
-            var bar=ui.Box(body,"StaminaBar",.46f,.94f,.44f,.045f,LegionUi.Panel);staminaFill=ui.Box(bar,"Fill",0,0,Mathf.Clamp01(p.stamina/100f),1,new Color(.18f,.33f,.31f));staminaValue=ui.Text(bar,"体力 "+p.stamina+" / 100",.03f,0,.94f,1,24);
-            staminaCountdown=ui.Text(body,"",.46f,.906f,.44f,.030f,22,LegionUi.Accent);staminaCountdown.name="StaminaCountdown";RefreshWallet();
-            ui.Button(body,"+",.92f,.935f,.08f,.06f,ShowRefill,true,34);
-            for(int i=0;i<8;i++)
-            {
-                int n=i,stars=p.stageStars[i];float y=.816f-i*.103f;bool unlocked=p.IsStageUnlocked(i);
-                ui.Button(body,(i+1).ToString("00")+"  "+Data.stages[i].displayName+"\n"+(unlocked?"10体力 · "+(((stars&1)!=0)?"已通关":"未通关"):"通关上一关解锁"),0,y,.63f,.094f,()=>ConfirmStage(n),unlocked,27);
-                StageChestIcon(n,y);
-                ui.Button(body,"扫荡\n"+(p.sweepsToday<3?"直接领取":"广告 / 券"),.81f,y,.19f,.094f,()=>SweepStage(n),(stars&1)!=0&&p.sweepsToday<10&&p.stamina>=8,24);
-            }
-            ui.Text(body,"今日扫荡 "+p.sweepsToday+" / 10 · 前3次直接领取，后7次每次1广告\n副本旁为首通宝箱；胜利额外给盲盒，扫荡不给。",0,-.025f,1,.08f,23,LegionUi.Muted);
-        }
-        private void StageChestIcon(int index,float y)
-        {
-            var p=Meta.Profile;int state=(p.stageChestMask&(1<<index))!=0?2:(p.stageStars[index]&1)!=0?1:0;
-            var color=state==1?new Color(.65f,.53f,.3f):state==2?new Color(.26f,.34f,.35f):LegionUi.Muted;
-            var row=ui.Box(body,"StageChest"+index,.65f,y,.14f,.094f,LegionUi.Panel);var button=row.gameObject.AddComponent<UnityEngine.UI.Button>();button.targetGraphic=row.GetComponent<UnityEngine.UI.Image>();button.interactable=state==1;button.onClick.AddListener(()=>RewardAct(()=>Meta.ClaimStageChest(index)));
-            ui.Box(row,"ChestBody",.25f,.41f,.50f,.24f,color);var lid=ui.Box(row,"ChestLid",.21f,state==2?.76f:.67f,.58f,.09f,color);if(state==2)lid.localRotation=Quaternion.Euler(0,0,18);
-            ui.Text(row,state==1?"可打开":state==2?"已打开":"未打开",.025f,.02f,.95f,.30f,22,color,TextAlignmentOptions.Center);
-        }
         private void ConfirmStage(int index)
         {
             RectTransform panel;var overlay=ui.Popup("LegionStageConfirm",out panel);ui.Text(panel,Data.stages[index].displayName,.08f,.73f,.84f,.10f,48);ui.Text(panel,"确认进入此副本？\n消耗10体力。胜利可获金币、随机碎片和1个盲盒。",.08f,.47f,.84f,.20f,32);
@@ -98,7 +64,7 @@ namespace Legion
         {
             var p=Meta.Profile;var panel=ui.Modal("LegionChallenge");ui.Text(panel,"每日限时挑战",.08f,.82f,.84f,.09f,48);
             ui.Text(panel,"边境突围\n通关：50钻石 + 金币、随机碎片及盲盒\n消耗15体力，每日仅1次入场机会。\n失败或退出也会使用次数。\n通关第2关后开放。",.08f,.46f,.84f,.29f,32,LegionUi.Muted);
-            ui.Button(panel,p.challengeDay==p.dayStamp?"今日次数已用完":"开始挑战",.08f,.32f,.84f,.08f,()=>Enter(2,true),p.challengeDay!=p.dayStamp&&(p.stageStars[1]&1)!=0);
+            ui.Button(panel,p.challengeDay==p.dayStamp?"今日次数已用完":"开始挑战",.08f,.32f,.84f,.08f,()=>Enter(2,true),p.challengeDay!=p.dayStamp&&p.IsStageCleared(1));
             ui.Button(panel,"排行榜",.08f,.21f,.84f,.08f,ShowLeaderboard);ui.Button(panel,"返回",.08f,.10f,.84f,.08f,()=>ClosePanel(panel));
         }
         private void ShowLeaderboard()
@@ -109,3 +75,4 @@ namespace Legion
         private void ClosePanel(RectTransform panel){GameBootstrap.Instance.UI.Unregister(panel.GetComponent<UiPanel>());panel.gameObject.SetActive(false);Destroy(panel.gameObject);}
     }
 }
+

@@ -15,7 +15,7 @@ MonoBehaviour:
   id: C15
   displayName: "\u6269\u7F16\u8BB8\u53EF"
   requiredUnit: 
-  description: "\u63D0\u9AD8\u4EBA\u53E3\u4E0A\u9650\uFF0C\u81F3\u591A60\u3002"
+  description: "\u666E\u901A/\u7A00\u6709/\u4F20\u5947\u589E\u52A01/2/3\u4EBA\u53E3\uFF1B\u7814\u7A76\u6BCF10\u7EA7\u589E\u52A01\u70B9\u521D\u59CB\u4EBA\u53E3\u4E0A\u9650\u3002"
   category: 1
   rare: 0
   weight: 12
@@ -26,8 +26,8 @@ MonoBehaviour:
     targetTag: all_allies
     multiplierGroup: run_additive
     undoRule: run_end
-    visibleText: "\u63D0\u9AD8\u4EBA\u53E3\u4E0A\u9650\uFF0C\u81F3\u591A60\u3002"
+    visibleText: "\u666E\u901A/\u7A00\u6709/\u4F20\u5947\u589E\u52A01/2/3\u4EBA\u53E3\uFF1B\u7814\u7A76\u6BCF10\u7EA7\u589E\u52A01\u70B9\u521D\u59CB\u4EBA\u53E3\u4E0A\u9650\u3002"
     operation: 0
-    value: 3
+    value: 1
     duration: 0
     maxStacks: 48

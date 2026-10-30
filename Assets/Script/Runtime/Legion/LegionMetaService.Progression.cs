@@ -15,8 +15,8 @@ namespace Legion
         {
             RefreshDay(DateTime.UtcNow);LastMessage="";
             if(PendingAdmission){LastMessage="正在进入战场";return false;}
-            if(index<0||index>=8||(!challenge&&!Profile.IsStageUnlocked(index))){LastMessage="请先通关上一关";return false;}
-            if(challenge&&((Profile.stageStars[1]&1)==0||Profile.challengeDay==Profile.dayStamp)){LastMessage=(Profile.stageStars[1]&1)==0?"通关第2关后开放每日挑战":"今日挑战次数已使用";return false;}
+            if(index<0||index>=ProgressionRules.StageCount||(!challenge&&!Profile.IsStageUnlocked(index))){LastMessage="请先通关上一关";return false;}
+            if(challenge&&(!Profile.IsStageCleared(1)||Profile.challengeDay==Profile.dayStamp)){LastMessage=!Profile.IsStageCleared(1)?"通关第2关后开放每日挑战":"今日挑战次数已使用";return false;}
             int cost=challenge?ProgressionRules.ChallengeCost:ProgressionRules.StageCost;
             if(!ProgressionRules.ConsumeStamina(Profile,cost,DateTime.UtcNow)){LastMessage="体力不足，每6分钟自动恢复1点，离线也有效";return false;}
             PendingAdmission=true;PendingStage=index;PendingChallenge=challenge;PendingChallengeDay=Profile.dayStamp;PendingSeed=seed;
@@ -49,7 +49,7 @@ namespace Legion
         public bool UpgradeCommand(int index)
         {
             if(index<0||index>=ProgressionRules.CommandCount)return false;int level=Profile.commandLevels[index],pieces=level==0?10:10+level*5,coins=level==0?0:150*level;
-            if(level>=(index==11?1:5)||Profile.commandFragments[index]<pieces||Profile.coins<coins)return false;
+            if(level>=ProgressionRules.CommandMaxLevel(index)||Profile.commandFragments[index]<pieces||Profile.coins<coins)return false;
             Profile.commandFragments[index]-=pieces;Profile.coins-=coins;Profile.commandLevels[index]++;RecordTask(3);Commit();return true;
         }
         public bool UpgradeCommandSlots()
@@ -58,7 +58,7 @@ namespace Legion
             int coins=300*(current-2),diamonds=20*(current-2);if(Profile.coins<coins||Profile.diamonds<diamonds){LastMessage="需要 "+coins+"金币 + "+diamonds+"钻石";return false;}
             Profile.coins-=coins;Profile.diamonds-=diamonds;Profile.commandSlots++;RecordTask(3);Commit();return true;
         }
-        public void SetCamera(float value){Profile.cameraSize=Mathf.Clamp(value,7.2f,12);Commit();}
+        public void SetCamera(float value){Profile.cameraSize=Mathf.Clamp(value,2.4f,7.2f);Commit();}
         public bool ShareGame()
         {
             string text="一起玩《军团幸存者》：组建军团，守住荒原防线！";
@@ -109,7 +109,7 @@ namespace Legion
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if(Application.isMobilePlatform)return false;
             Profile.coins=1000000000;Profile.diamonds=10000000;Profile.stamina=100000;
-            for(int i=0;i<6;i++)Profile.fragmentTenths[i]=10000000;for(int i=0;i<ProgressionRules.CommandCount;i++)Profile.commandFragments[i]=100000;for(int i=0;i<40;i++)Profile.enhancementFragments[i]=100000;Profile.adTickets=10000;
+            for(int i=0;i<ProgressionRules.UnitCount;i++)Profile.fragmentTenths[i]=10000000;for(int i=0;i<ProgressionRules.CommandCount;i++)Profile.commandFragments[i]=100000;for(int i=0;i<40;i++)Profile.enhancementFragments[i]=100000;Profile.adTickets=10000;
             LastMessage="开发者资源已发放";Commit();return true;
 #else
             return false;

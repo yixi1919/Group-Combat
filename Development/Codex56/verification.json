@@ -1,0 +1,35 @@
+{
+  "editMode": {
+    "failed": 0,
+    "passed": 235,
+    "verifiedOn": "2026-10-25",
+    "job": "4295d35c9083414d8994ea672ee9590f"
+  },
+  "finalSceneChecks": {
+    "failed": 0,
+    "passed": 10,
+    "verifiedOn": "2026-10-25",
+    "job": "97fb17c8c3ee47babbb8d7ca6ac19594"
+  },
+  "playMode": {
+    "failed": 0,
+    "passed": 25,
+    "verifiedOn": "2026-10-25",
+    "job": "59c9ca05b25c4b6da261d6c59f3c4de3"
+  },
+  "screens": [
+    "540x960",
+    "360x800",
+    "540x1170",
+    "540x1200",
+    "768x1024"
+  ],
+  "textOverflows": 0,
+  "homePageRecordsChanged": 0,
+  "windowsBuild": {
+    "completedOn": "2026-10-27",
+    "result": "Succeeded",
+    "exitCode": 0,
+    "log": "final-build.log"
+  }
+}

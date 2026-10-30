@@ -1,0 +1,5 @@
+{
+  "uniquePassed": 2,
+  "failed": 0,
+  "retest": "Death-renderer selector restricted to DeathBurstA, excluding terrain renderers."
+}

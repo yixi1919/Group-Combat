@@ -1,0 +1,258 @@
+{
+  "count": 14,
+  "pending": [],
+  "units": [
+    {
+      "name": "B01_CorrosiveHive",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        153,
+        44,
+        1389,
+        988
+      ],
+      "visibleHeight": 1.1210526315789475,
+      "blackFraction": 0.2208,
+      "accentFraction": 0.0198,
+      "spriteGuid": "a46a1568dcfce604793874e777829287",
+      "sha256": "40c03322bb0877d46b539e8e8c3fab0d9ec6e0ce3c5c78c547e8816b4c3714f1"
+    },
+    {
+      "name": "B02_IronWarlord",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        226,
+        84,
+        1318,
+        992
+      ],
+      "visibleHeight": 1.3824561403508773,
+      "blackFraction": 0.2514,
+      "accentFraction": 0.0234,
+      "spriteGuid": "4ec6611be93bc6b40938efc70a25b32a",
+      "sha256": "cccadb917750043e9f8a10be0f8972391226d13e66285d502acc3f96bc1d2900"
+    },
+    {
+      "name": "E01_Crawler",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        291,
+        196,
+        1248,
+        837
+      ],
+      "visibleHeight": 0.4473684210526316,
+      "blackFraction": 0.1806,
+      "accentFraction": 0.0089,
+      "spriteGuid": "000cedb09f5bec94382c3c50a68ad6b2",
+      "sha256": "446b6aff2d9c476b481e1fd4afca0e0efd60b85095e2006fcb8262e843e4cd77"
+    },
+    {
+      "name": "E02_IronShell",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        261,
+        153,
+        1301,
+        921
+      ],
+      "visibleHeight": 0.49521531100478466,
+      "blackFraction": 0.1982,
+      "accentFraction": 0.0176,
+      "spriteGuid": "fd691ba3d7bcb9443b677035cecf2cba",
+      "sha256": "0878522054a1b90fe4043efc0be69a72b37d4add1023c279e37e19f0f0de1c0e"
+    },
+    {
+      "name": "E03_Stinger",
+      "size": [
+        1433,
+        1098
+      ],
+      "opaqueBounds": [
+        333,
+        84,
+        1154,
+        1033
+      ],
+      "visibleHeight": 0.6658692185007975,
+      "blackFraction": 0.2535,
+      "accentFraction": 0.0185,
+      "spriteGuid": "7cf0d91a23c04b04caec0100710566b6",
+      "sha256": "6d6090f7784e8fd13ed4a7447c9ad5622f3d289872aa48d0655d8c12b7078829"
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "size": [
+        1402,
+        1122
+      ],
+      "opaqueBounds": [
+        297,
+        132,
+        1182,
+        1008
+      ],
+      "visibleHeight": 0.5486443381180224,
+      "blackFraction": 0.1587,
+      "accentFraction": 0.0642,
+      "spriteGuid": "5cee0d9f17abc8c48a4c26ad508d810b",
+      "sha256": "b5593c4a697fc01343ce370e87c0c9e3e8c009d978f9a440eefc51acec9f69e8"
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "size": [
+        1402,
+        1122
+      ],
+      "opaqueBounds": [
+        148,
+        70,
+        1260,
+        1010
+      ],
+      "visibleHeight": 0.6658692185007975,
+      "blackFraction": 0.2429,
+      "accentFraction": 0.0859,
+      "spriteGuid": "813f48ed57371874191476aa1b6d2e77",
+      "sha256": "5168d6a33525221b80b39ad82361785a6cf6cd2a040c70dc09b5ee5b52c460e8"
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        109,
+        74,
+        1436,
+        971
+      ],
+      "visibleHeight": 0.712890625,
+      "blackFraction": 0.1823,
+      "accentFraction": 0.0076,
+      "spriteGuid": "947dd1f9a2fdcdc408cb4882ea7f680a",
+      "sha256": "b58c15e245f2f19db26edee3fc92e4e69cd84081cdd432c3271991d93d09c661"
+    },
+    {
+      "name": "U01_ShieldGuard",
+      "size": [
+        1402,
+        1122
+      ],
+      "opaqueBounds": [
+        375,
+        150,
+        1119,
+        1003
+      ],
+      "visibleHeight": 0.6307814992025519,
+      "blackFraction": 0.2088,
+      "accentFraction": 0.0366,
+      "spriteGuid": "491b4666dd375fa4d93969bbc51598d9",
+      "sha256": "e62c37d1c87d179f00330a997ef56b7a6003ec85b0d393b5fbd64ffea7a1f5d7"
+    },
+    {
+      "name": "U02_Rifleman",
+      "size": [
+        1254,
+        1254
+      ],
+      "opaqueBounds": [
+        363,
+        275,
+        977,
+        1049
+      ],
+      "visibleHeight": 0.5215311004784688,
+      "blackFraction": 0.2523,
+      "accentFraction": 0.0234,
+      "spriteGuid": "9030c99137633af428f114390774c0f1",
+      "sha256": "d52b6b5d5e1fa2bb1d42ef8d6bb0d3b0fd7b9f6ba68d9cfb88f622eb8700dec2"
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "size": [
+        1536,
+        1024
+      ],
+      "opaqueBounds": [
+        353,
+        155,
+        1397,
+        908
+      ],
+      "visibleHeight": 0.580542264752791,
+      "blackFraction": 0.2806,
+      "accentFraction": 0.0179,
+      "spriteGuid": "4f82ea67e1c13994c9a4b1178d692942",
+      "sha256": "f4c72194364c5ffe0c06c58694eb3c07b529de243ed938821bf0522ff150ab57"
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "size": [
+        1312,
+        1199
+      ],
+      "opaqueBounds": [
+        225,
+        68,
+        1066,
+        1110
+      ],
+      "visibleHeight": 0.5119617224880383,
+      "blackFraction": 0.1818,
+      "accentFraction": 0.0174,
+      "spriteGuid": "e3730c356df226d45a9b50bf0a00f58e",
+      "sha256": "6755eba561d5c788c70f096c237a80c9d368d02112d53c8222a32aa5e70c6f44"
+    },
+    {
+      "name": "U05_Medic",
+      "size": [
+        1254,
+        1254
+      ],
+      "opaqueBounds": [
+        355,
+        275,
+        904,
+        1047
+      ],
+      "visibleHeight": 0.5558213716108453,
+      "blackFraction": 0.2067,
+      "accentFraction": 0.0121,
+      "spriteGuid": "c73d8be712de8f84b9f244656bfe648c",
+      "sha256": "d580761921d3a607009fe7ddecce88944e7af860f35f6e57f7f15fb118e4e7ad"
+    },
+    {
+      "name": "U06_Engineer",
+      "size": [
+        1402,
+        1122
+      ],
+      "opaqueBounds": [
+        368,
+        162,
+        1214,
+        1028
+      ],
+      "visibleHeight": 0.539872408293461,
+      "blackFraction": 0.2308,
+      "accentFraction": 0.0231,
+      "spriteGuid": "18095958938e58248ad6941a74747df8",
+      "sha256": "75febcb9971c83dfd8b5fc7363550ff7fdd1393a954fa63ccdaa2f63ffa2cccb"
+    }
+  ]
+}

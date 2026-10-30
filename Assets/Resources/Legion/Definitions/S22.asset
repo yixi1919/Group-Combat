@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e048147ee7a65c84ba73a7ab5404842f, type: 3}
+  m_Name: S22
+  m_EditorClassIdentifier: 
+  id: S22
+  displayName: "\u5E9F\u57CE\u56DE\u58F0 \xB7 6"
+  mechanic: "\u7B2C3\u7AE0\uFF0C\u88C2\u950B\u5175\u53EF\u62DB\u52DF\uFF1B\u6CBF\u7528\u5BF9\u5E94\u6218\u573A\u89C4\u5219\u3002"
+  index: 21
+  coins: 203
+  fragments: 5
+  multiplier: 1.9140625
+  enemyHealthScale: 1.2544
+  enemyDamageScale: 1.1664
+  bossHealthScale: 1.3225
+  budgetScale: 1.0816
+  enemyDamageTakenMultiplier: 1
+  enemyStrength: 1

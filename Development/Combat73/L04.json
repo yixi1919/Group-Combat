@@ -1,0 +1,35 @@
+{
+    "id": "L04",
+    "displayName": "地毯爆破",
+    "requiredUnit": "U04",
+    "description": "榴弹爆炸半径+0.2米，命中范围内全部敌人；友军无伤。",
+    "category": 3,
+    "rare": true,
+    "weight": 1,
+    "maxStacks": 1,
+    "requiredCount": 1,
+    "effects": [
+        {
+            "effectId": "L04",
+            "targetTag": "U04",
+            "multiplierGroup": "run_additive",
+            "undoRule": "run_end",
+            "visibleText": "榴弹爆炸半径+0.2米，命中范围内全部敌人；友军无伤。",
+            "operation": 0,
+            "value": 3.0,
+            "duration": 0.0,
+            "maxStacks": 1
+        },
+        {
+            "effectId": "L04_secondary",
+            "targetTag": "U04",
+            "multiplierGroup": "radius_add",
+            "undoRule": "run_end",
+            "visibleText": "榴弹爆炸半径+0.2米，命中范围内全部敌人；友军无伤。",
+            "operation": 0,
+            "value": 0.20000000298023225,
+            "duration": 0.0,
+            "maxStacks": 1
+        }
+    ]
+}

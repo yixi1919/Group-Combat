@@ -20,7 +20,8 @@ public sealed class SquadCombatTests
         enemy.targetSlot=target.slot;enemy.targetGeneration=target.generation;enemy.nextAcquire=100;
         Vector2 point=enemy.position;float hp=target.hp;w.Tick();Assert.Less(target.hp,hp);
         enemy.nextAttack=100;for(int i=0;i<8;i++)w.Tick();Assert.That(enemy.position,Is.EqualTo(point));
-        target.position=target.previousPosition=new Vector2(-2,0);neighbor.position=neighbor.previousPosition=new Vector2(20,20);w.Tick();Assert.Less(enemy.position.x,point.x);
+        target.position=target.previousPosition=new Vector2(-2,0);neighbor.position=neighbor.previousPosition=new Vector2(20,20);
+        if(!enemy.IsBoss){w.Tick();Assert.That(enemy.position,Is.EqualTo(point));for(int i=0;i<10;i++)w.Tick();}else w.Tick();Assert.Less(enemy.position.x,point.x);
     }
     [Test]public void FormationHasNoKindOrHeadingBiasAndCompactsAfterCasualties()
     {

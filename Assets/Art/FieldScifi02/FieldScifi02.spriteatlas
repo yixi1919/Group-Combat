@@ -39,18 +39,21 @@ SpriteAtlas:
     - {fileID: 21300000, guid: 7cf0d91a23c04b04caec0100710566b6, type: 3}
     - {fileID: 21300000, guid: 5cee0d9f17abc8c48a4c26ad508d810b, type: 3}
     - {fileID: 21300000, guid: 813f48ed57371874191476aa1b6d2e77, type: 3}
+    - {fileID: 21300000, guid: 947dd1f9a2fdcdc408cb4882ea7f680a, type: 3}
     - {fileID: 21300000, guid: 491b4666dd375fa4d93969bbc51598d9, type: 3}
     - {fileID: 21300000, guid: 9030c99137633af428f114390774c0f1, type: 3}
     - {fileID: 21300000, guid: 4f82ea67e1c13994c9a4b1178d692942, type: 3}
     - {fileID: 21300000, guid: e3730c356df226d45a9b50bf0a00f58e, type: 3}
     - {fileID: 21300000, guid: c73d8be712de8f84b9f244656bfe648c, type: 3}
     - {fileID: 21300000, guid: 18095958938e58248ad6941a74747df8, type: 3}
+    - {fileID: 21300000, guid: 72ae39623e7378046b199007491617c5, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
     packedSpriteRenderDataKeys:
     - 000cedb09f5bec94382c3c50a68ad6b2: 21300000
     - 9030c99137633af428f114390774c0f1: 21300000
+    - 72ae39623e7378046b199007491617c5: 21300000
     - fd691ba3d7bcb9443b677035cecf2cba: 21300000
     - e3730c356df226d45a9b50bf0a00f58e: 21300000
     - 491b4666dd375fa4d93969bbc51598d9: 21300000
@@ -58,6 +61,7 @@ SpriteAtlas:
     - c73d8be712de8f84b9f244656bfe648c: 21300000
     - 18095958938e58248ad6941a74747df8: 21300000
     - a46a1568dcfce604793874e777829287: 21300000
+    - 947dd1f9a2fdcdc408cb4882ea7f680a: 21300000
     - 7cf0d91a23c04b04caec0100710566b6: 21300000
     - 4ec6611be93bc6b40938efc70a25b32a: 21300000
     - 813f48ed57371874191476aa1b6d2e77: 21300000
@@ -66,6 +70,7 @@ SpriteAtlas:
   m_PackedSprites:
   - {fileID: 21300000, guid: 000cedb09f5bec94382c3c50a68ad6b2, type: 3}
   - {fileID: 21300000, guid: 9030c99137633af428f114390774c0f1, type: 3}
+  - {fileID: 21300000, guid: 72ae39623e7378046b199007491617c5, type: 3}
   - {fileID: 21300000, guid: fd691ba3d7bcb9443b677035cecf2cba, type: 3}
   - {fileID: 21300000, guid: e3730c356df226d45a9b50bf0a00f58e, type: 3}
   - {fileID: 21300000, guid: 491b4666dd375fa4d93969bbc51598d9, type: 3}
@@ -73,6 +78,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: c73d8be712de8f84b9f244656bfe648c, type: 3}
   - {fileID: 21300000, guid: 18095958938e58248ad6941a74747df8, type: 3}
   - {fileID: 21300000, guid: a46a1568dcfce604793874e777829287, type: 3}
+  - {fileID: 21300000, guid: 947dd1f9a2fdcdc408cb4882ea7f680a, type: 3}
   - {fileID: 21300000, guid: 7cf0d91a23c04b04caec0100710566b6, type: 3}
   - {fileID: 21300000, guid: 4ec6611be93bc6b40938efc70a25b32a, type: 3}
   - {fileID: 21300000, guid: 813f48ed57371874191476aa1b6d2e77, type: 3}
@@ -80,6 +86,7 @@ SpriteAtlas:
   m_PackedSpriteNamesToIndex:
   - E01_Crawler
   - U02_Rifleman
+  - U07_Blade
   - E02_IronShell
   - U04_GrenadeMech
   - U01_ShieldGuard
@@ -87,6 +94,7 @@ SpriteAtlas:
   - U05_Medic
   - U06_Engineer
   - B01_CorrosiveHive
+  - E06_SiegeBeast
   - E03_Stinger
   - B02_IronWarlord
   - E05_ShieldDrone

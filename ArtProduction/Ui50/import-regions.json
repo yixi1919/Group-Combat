@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "CodexBook",
+      "x": 67,
+      "y": 94,
+      "w": 1479,
+      "h": 788
+    },
+    {
+      "name": "CommandSlots",
+      "x": 244,
+      "y": 65,
+      "w": 1055,
+      "h": 902
+    },
+    {
+      "name": "Reinforcements",
+      "x": 124,
+      "y": 68,
+      "w": 1289,
+      "h": 886
+    },
+    {
+      "name": "WeaponUpgrade",
+      "x": 13,
+      "y": 67,
+      "w": 1510,
+      "h": 909
+    }
+  ]
+}

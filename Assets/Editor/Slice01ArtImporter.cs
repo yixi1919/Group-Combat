@@ -28,7 +28,7 @@ public sealed class Slice01ArtImporter : AssetPostprocessor
         importer.wrapMode = isGround ? TextureWrapMode.Repeat : TextureWrapMode.Clamp;
         importer.npotScale = TextureImporterNPOTScale.None;
         importer.textureCompression = TextureImporterCompression.Uncompressed;
-        importer.maxTextureSize = isGround ? 1024 : (Path.GetFileName(assetPath).StartsWith("B") ? 512 : 256);
+        importer.maxTextureSize = isGround ? 1024 : ((Path.GetFileName(assetPath).StartsWith("U")||Path.GetFileName(assetPath).StartsWith("E")||Path.GetFileName(assetPath).StartsWith("B")) ? 512 : 256);
         int width, height;
         importer.GetSourceTextureWidthAndHeight(out width, out height);
         // Canvas height: 1.2 world units for troops, 3.2 for bosses, 12 for ground.

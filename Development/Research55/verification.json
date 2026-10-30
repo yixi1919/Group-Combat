@@ -1,0 +1,27 @@
+{
+  "editMode": {
+    "job": "d0c77a43ef294aa59f951817a2c7b2b5",
+    "passed": 233,
+    "failed": 0
+  },
+  "playMode": {
+    "job": "700b904344c2410bae4b4e82b1581817",
+    "passed": 25,
+    "failed": 0
+  },
+  "sizes": [
+    "540x960",
+    "360x800",
+    "540x1170",
+    "540x1200",
+    "768x1024"
+  ],
+  "researchTextOverflows": 0,
+  "authoredRows": {
+    "commands": 15,
+    "units": 7,
+    "enhancements": 17
+  },
+  "sprites": 77,
+  "homePagesChanged": 0
+}

@@ -10,7 +10,7 @@ namespace Legion
         private void BeginRewards(string title="获得奖励"){LastReward=new RewardBundle{title=title};}
         private string RewardName(RewardKind kind,int index)
         {
-            switch(kind){case RewardKind.Coins:return "金币";case RewardKind.Diamonds:return "钻石";case RewardKind.AdTicket:return "免广告券";case RewardKind.BlindBox:return "胜利盲盒";case RewardKind.UnitFragment:return config.units[index].displayName+"碎片";case RewardKind.CommandFragment:return GameBootstrap.Instance.LegionConfig.Card(ProgressionRules.CommandId(index)).displayName+"碎片";default:return GameBootstrap.Instance.LegionConfig.Card("C"+(index+1).ToString("00")).displayName+"碎片";}
+            switch(kind){case RewardKind.Coins:return "金币";case RewardKind.Diamonds:return "钻石";case RewardKind.AdTicket:return "免广告券";case RewardKind.BlindBox:return "胜利盲盒";case RewardKind.UnitFragment:return GameBootstrap.Instance.LegionConfig.Unit("U0"+(index+1)).displayName+"碎片";case RewardKind.CommandFragment:return GameBootstrap.Instance.LegionConfig.Card(ProgressionRules.CommandId(index)).displayName+"碎片";default:return GameBootstrap.Instance.LegionConfig.Card("C"+(index+1).ToString("00")).displayName+"碎片";}
         }
         private void Award(RewardKind kind,int index,int amount)
         {
@@ -29,7 +29,7 @@ namespace Legion
         }
         private RewardEntry RandomShard()
         {
-            var types=new List<RewardEntry>();for(int i=0;i<6;i++)types.Add(new RewardEntry{kind=RewardKind.UnitFragment,index=i});
+            var types=new List<RewardEntry>();for(int i=0;i<ProgressionRules.UnitCount;i++)if(i!=6||Profile.IsStageUnlocked(8))types.Add(new RewardEntry{kind=RewardKind.UnitFragment,index=i});
             foreach(var c in config.cards)if(c.category==CardCategory.Command)types.Add(new RewardEntry{kind=RewardKind.CommandFragment,index=ProgressionRules.CommandIndex(c.id)});else if(c.category==CardCategory.Upgrade&&!c.FixedEnhancement)types.Add(new RewardEntry{kind=RewardKind.EnhancementFragment,index=RunBuild.Index(c.id)});
             return types[SecureRange(types.Count)];
         }
@@ -45,9 +45,9 @@ namespace Legion
         }
         public bool ClaimStageChest(int index)
         {
-            if(index<0||index>=8||(Profile.stageStars[index]&1)==0||(Profile.stageChestMask&(1<<index))!=0)return false;
-            BeginRewards("首通宝箱 · "+config.stages[index].displayName);Profile.stageChestMask|=1<<index;Award(RewardKind.Coins,0,100);RandomFragments(5);
-            if((Profile.firstClearDiamondMask&(1<<index))==0){Award(RewardKind.Diamonds,0,30);Profile.firstClearDiamondMask|=1<<index;}Commit();return true;
+            if(index<0||index>=ProgressionRules.StageCount||!Profile.IsStageCleared(index)||Profile.ChestClaimed(index))return false;
+            BeginRewards("首通宝箱 · "+config.stages[index].displayName);Profile.stageChestClaimed[index]=true;if(index<8)Profile.stageChestMask|=1<<index;Award(RewardKind.Coins,0,100);RandomFragments(5);
+            if(index>=8||(Profile.firstClearDiamondMask&(1<<index))==0){Award(RewardKind.Diamonds,0,30);if(index<8)Profile.firstClearDiamondMask|=1<<index;}Commit();return true;
         }
         public const int StaminaRefillPrice=30;
         public bool RefillStamina()
@@ -55,13 +55,15 @@ namespace Legion
             RefreshDay(DateTime.UtcNow);if(Profile.stamina>=100||Profile.diamonds<StaminaRefillPrice)return false;
             Profile.diamonds-=StaminaRefillPrice;Profile.stamina=100;Profile.staminaTick=Profile.lastTrustedUtcTicks;Commit();return true;
         }
+        public int ArmorCost=>5000+5000*Profile.armorTechnology;
+        public int InitialUnitCost=>25000*(Profile.initialUnitBonus+1)*(Profile.initialUnitBonus+1);
         public int TechnologyCost=>5000*(Profile.technology+1)*(Profile.technology+1);
         public int EnhancementCost(string id){int level=Profile.EnhancementLevel(id);return 150+15*level;}
         public int EnhancementPieces(string id)=>1+Profile.EnhancementLevel(id)/20;
         public bool UpgradeEnhancement(string id)
         {
             RefreshDay(DateTime.UtcNow);int i=RunBuild.Index(id);var card=GameBootstrap.Instance.LegionConfig.Card(id);if(card==null||card.FixedEnhancement||card.category!=CardCategory.Upgrade||i<0||i>=40)return false;
-            int level=Profile.EnhancementLevel(id);if(level>=61||Profile.enhancementUpgradeDays[i]==Profile.dayStamp){LastMessage="每张强化每日最多升1级，满级61级";return false;}
+            int level=Profile.EnhancementLevel(id);if(level>=100){LastMessage="该项研究已完成";return false;}
             int price=EnhancementCost(id),pieces=EnhancementPieces(id);if(Profile.coins<price||Profile.enhancementFragments[i]<pieces)return false;
             Profile.coins-=price;Profile.enhancementFragments[i]-=pieces;Profile.enhancementLevels[i]=level+1;Profile.enhancementUpgradeDays[i]=Profile.dayStamp;RecordTask(3);Commit();return true;
         }
@@ -97,7 +99,12 @@ namespace Legion
                 Profile.shopKinds[i]=(int)e.kind;Profile.shopIndices[i]=e.index;Profile.shopAmounts[i]=1+SecureRange(5);Profile.shopDiamond[i]=i%2==0;Profile.shopPrices[i]=Profile.shopAmounts[i]*(Profile.shopDiamond[i]?15:600);Profile.shopSold[i]=false;
             }
         }
-        public string ShopItemName(int index)=>RewardName((RewardKind)Profile.shopKinds[index],Profile.shopIndices[index]);
+        public string ShopItemName(int index)
+        {
+            var kind=(RewardKind)Profile.shopKinds[index];string name=RewardName(kind,Profile.shopIndices[index]);
+            bool fragment=kind==RewardKind.UnitFragment||kind==RewardKind.CommandFragment||kind==RewardKind.EnhancementFragment;
+            return fragment&&name.EndsWith("碎片",StringComparison.Ordinal)?name.Substring(0,name.Length-2)+"（碎片）":name;
+        }
         public bool BuyShop(int index)
         {
             RefreshDay(DateTime.UtcNow);if(index<0||index>=9||Profile.shopSold[index])return false;int price=Profile.shopPrices[index];
@@ -111,12 +118,12 @@ namespace Legion
         }
         public bool SweepReward(int index,string transaction=null,bool voucher=false)
         {
-            RefreshDay(DateTime.UtcNow);if(index<0||index>=8||(Profile.stageStars[index]&1)==0||Profile.sweepsToday>=10||Profile.stamina<ProgressionRules.SweepCost)return false;
+            RefreshDay(DateTime.UtcNow);if(index<0||index>=ProgressionRules.StageCount||!Profile.IsStageCleared(index)||Profile.sweepsToday>=10||Profile.stamina<ProgressionRules.SweepCost)return false;
             if(Profile.sweepsToday>=3&&!AcceptAd(transaction,voucher))return false;
             if(!ProgressionRules.ConsumeStamina(Profile,ProgressionRules.SweepCost,DateTime.UtcNow))return false;
             Profile.sweepsToday++;BeginRewards("扫荡完成");Award(RewardKind.Coins,0,Mathf.FloorToInt(config.stages[index].coins*.8f));RandomFragments(2);Commit();return true;
         }
-        public int LatestUnclearedStage(){for(int i=0;i<8;i++)if((Profile.stageStars[i]&1)==0)return i;return 7;}
+        public int LatestUnclearedStage(){for(int i=0;i<ProgressionRules.StageCount;i++)if(!Profile.IsStageCleared(i))return i;return ProgressionRules.StageCount-1;}
         public bool CompleteLatestDeveloperStage()
         {
 #if UNITY_EDITOR || DEVELOPMENT_BUILD

@@ -1,0 +1,292 @@
+{
+  "units": [
+    {
+      "name": "U01_ShieldGuard",
+      "visibleHeight": 0.6307814992025519,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U01_ShieldGuard.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U01_ShieldGuard.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            216,
+            184,
+            1164,
+            1133
+          ],
+          "previousGuid": "491b4666dd375fa4d93969bbc51598d9",
+          "sha256": "43383b32fb3f7fe4f581b9eecd1c77764e8e15ed4e9173000b255fb0a77154d7",
+          "blackFraction": 0.15853184141047352,
+          "accentFraction": 0.008516680594895612,
+          "guid": "491b4666dd375fa4d93969bbc51598d9"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U01_ShieldGuard.png",
+          "destination": "Assets/Resources/Art/Slice01/U01_ShieldGuard.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            133,
+            10,
+            936,
+            1527
+          ],
+          "previousGuid": "f3cdbb8c9bf0eb745a6443831ab9a69b",
+          "sha256": "1528e037e61f7bad20cc2b046c5a20fed63f8a8f2e0d9be09dfcb9ab75159a64",
+          "blackFraction": 0.06881743684971332,
+          "accentFraction": 0.0008427081507776407,
+          "guid": "f3cdbb8c9bf0eb745a6443831ab9a69b"
+        }
+      }
+    },
+    {
+      "name": "U02_Rifleman",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U02_Rifleman.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U02_Rifleman.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            262,
+            190,
+            1131,
+            1121
+          ],
+          "previousGuid": "9030c99137633af428f114390774c0f1",
+          "sha256": "b4b50b80b93ecc7922ce92d199cd5194db83d250ff36c57ec7d886c78e67915a",
+          "blackFraction": 0.28000174981954984,
+          "accentFraction": 0.007204881996544107,
+          "guid": "9030c99137633af428f114390774c0f1"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U02_Rifleman.png",
+          "destination": "Assets/Resources/Art/Slice01/U02_Rifleman.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            145,
+            9,
+            986,
+            1527
+          ],
+          "previousGuid": "0a1eca37ed89db444b604fb5389031fa",
+          "sha256": "d6f5f7bd8445ba5232267c38e36bcce77ee2a7a8c1fc3cb2d548b04d7e80ba5f",
+          "blackFraction": 0.15838793822103103,
+          "accentFraction": 0.0006238851190849685,
+          "guid": "0a1eca37ed89db444b604fb5389031fa"
+        }
+      }
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "visibleHeight": 0.580542264752791,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U03_ArmorBreaker.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U03_ArmorBreaker.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            154,
+            234,
+            1218,
+            1095
+          ],
+          "previousGuid": "4f82ea67e1c13994c9a4b1178d692942",
+          "sha256": "e8b5d40083193e8bee1985da547681a6020ca2896aed01df6660bab5d7f07ece",
+          "blackFraction": 0.31275781280006143,
+          "accentFraction": 0.0059609007924823,
+          "guid": "4f82ea67e1c13994c9a4b1178d692942"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U03_ArmorBreaker.png",
+          "destination": "Assets/Resources/Art/Slice01/U03_ArmorBreaker.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            61,
+            8,
+            1016,
+            1525
+          ],
+          "previousGuid": "26eb348303fe2c84cb69062756b210a9",
+          "sha256": "eb17a4cbc82d16f0551fc5cd6dbf444e7a61dc84a84df0fcc044284512614743",
+          "blackFraction": 0.1057464172283763,
+          "accentFraction": 0.0011940722524686,
+          "guid": "26eb348303fe2c84cb69062756b210a9"
+        }
+      }
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "visibleHeight": 0.5119617224880383,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U04_GrenadeMech.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U04_GrenadeMech.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            117,
+            205,
+            1174,
+            1104
+          ],
+          "previousGuid": "e3730c356df226d45a9b50bf0a00f58e",
+          "sha256": "107fc928f0dc30c3c89470b72ee3c7b3b19439c53050fd15687da5921cd49c62",
+          "blackFraction": 0.24701726059497614,
+          "accentFraction": 0.005543965936044352,
+          "guid": "e3730c356df226d45a9b50bf0a00f58e"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U04_GrenadeMech.png",
+          "destination": "Assets/Resources/Art/Slice01/U04_GrenadeMech.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            33,
+            16,
+            1013,
+            1519
+          ],
+          "previousGuid": "30252066b8610a640aaec8b8f6463552",
+          "sha256": "4667c3727f61b573865e27d6f25ad3091304eddcb8459375478aafe0197ac875",
+          "blackFraction": 0.15390328561572955,
+          "accentFraction": 0.0008677561228009658,
+          "guid": "30252066b8610a640aaec8b8f6463552"
+        }
+      }
+    },
+    {
+      "name": "U05_Medic",
+      "visibleHeight": 0.5558213716108453,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U05_Medic.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U05_Medic.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            287,
+            26,
+            976,
+            1231
+          ],
+          "previousGuid": "c73d8be712de8f84b9f244656bfe648c",
+          "sha256": "4ad9e724e47184ef74aac37d007f497166a64e74641d1335f0bb9eba670d1cd7",
+          "blackFraction": 0.19863069583932433,
+          "accentFraction": 0.0,
+          "guid": "c73d8be712de8f84b9f244656bfe648c"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U05_Medic.png",
+          "destination": "Assets/Resources/Art/Slice01/U05_Medic.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            196,
+            16,
+            801,
+            1527
+          ],
+          "previousGuid": "7efbfa21eebe8b94599e5703b4bd997b",
+          "sha256": "e6c4aa6c71b4dbd494ffde4f5776f27abad6cddf3026213d531f3a05c30bd4be",
+          "blackFraction": 0.029049751448173865,
+          "accentFraction": 0.0,
+          "guid": "7efbfa21eebe8b94599e5703b4bd997b"
+        }
+      }
+    },
+    {
+      "name": "U06_Engineer",
+      "visibleHeight": 0.539872408293461,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U06_Engineer.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U06_Engineer.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            265,
+            10,
+            1126,
+            1239
+          ],
+          "previousGuid": "18095958938e58248ad6941a74747df8",
+          "sha256": "fdb237d01dfc1ce1616893a3fd33fff8cf16751501caa36aa97ccec4b2f3bfca",
+          "blackFraction": 0.2273569692581926,
+          "accentFraction": 0.006237929941886708,
+          "guid": "18095958938e58248ad6941a74747df8"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U06_Engineer.png",
+          "destination": "Assets/Resources/Art/Slice01/U06_Engineer.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            122,
+            8,
+            1004,
+            1521
+          ],
+          "previousGuid": "13d116b19acadf949aee17dbbb3b7893",
+          "sha256": "ab2ae4c68753a1c0f28a04a6aefd7f55ef2d6346bd240486ab8b37761b383d15",
+          "blackFraction": 0.07933456057816868,
+          "accentFraction": 0.0011060354688908584,
+          "guid": "13d116b19acadf949aee17dbbb3b7893"
+        }
+      }
+    },
+    {
+      "name": "U07_Blade",
+      "visibleHeight": 0.5215311004784688,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Field/U07_Blade.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/U07_Blade.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            155,
+            47,
+            1222,
+            1209
+          ],
+          "previousGuid": "72ae39623e7378046b199007491617c5",
+          "sha256": "b214f61eb9db60504649a4933bc7e95017453c1b4c28ec136b965c6be2018cff",
+          "blackFraction": 0.2524560625491912,
+          "accentFraction": 0.00478228039265039,
+          "guid": "72ae39623e7378046b199007491617c5"
+        },
+        "Portrait": {
+          "source": "ArtProduction/AlliedIndustrial08/Final/Portrait/U07_Blade.png",
+          "destination": "Assets/Resources/Art/Slice01/U07_Blade.png",
+          "width": 1024,
+          "height": 1536,
+          "opaqueBounds": [
+            56,
+            11,
+            1013,
+            1523
+          ],
+          "previousGuid": null,
+          "sha256": "0e78fbafc19e4cad821de63adcf833752b1b0739cbdfdb73668893dbf605e32c",
+          "blackFraction": 0.11709137142150498,
+          "accentFraction": 0.0007574352315587708,
+          "guid": "38d1f85b55a782c41a1a0a411c3b264f"
+        }
+      }
+    }
+  ],
+  "transparent": true,
+  "pixelEdits": false,
+  "unchangedBalance": true,
+  "unchangedEnemies": true,
+  "assetCount": 14,
+  "existingGuidsPreserved": true,
+  "postImportBalanceUnchanged": true,
+  "postImportEnemiesUnchanged": true
+}

@@ -1,0 +1,6 @@
+58/58 passed: Boss82Tests + SceneUiPersistenceTests + Progression75Tests
+Unity EditMode job: dde0cef57b0e406dab7d4aecf472e634
+Duration: 20.742 seconds
+Console errors after test run: 0
+Two preview resolutions: 540x960, 360x800. Research/codex/results text overflow: 0.
+No EXE build.

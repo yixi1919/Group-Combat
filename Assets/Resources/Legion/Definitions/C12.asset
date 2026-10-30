@@ -28,6 +28,6 @@ MonoBehaviour:
     undoRule: run_end
     visibleText: "\u6269\u5927\u69B4\u5F39\u7206\u7834\u534A\u5F84\u3002"
     operation: 0
-    value: 0.25
+    value: 0.125
     duration: 0
     maxStacks: 2

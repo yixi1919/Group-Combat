@@ -1,0 +1,54 @@
+{
+  "tool": "built-in image_gen",
+  "common": "Use case: ui-mockup. Create ONE complete high fidelity portrait smartphone GAME UI target mockup for an existing Chinese mobile game 军团幸存者. Flat colorful 2D cartoon mobile game illustration, very thick crisp BLACK outlines around icons and panels, clean simple flat fills, only two-tone cel shading, restrained tiny bottom-edge shadow, NO realistic metal, no glossy 3D beveled UI, no neon cyberpunk, no generic web dashboard. Match chibi faceless round-helmet soldiers: red shield guard with cyan visor and large rectangular red shield; blue rifleman cyan visor black rifle; white green medic with green cross; purple armor-piercer; orange grenadier; yellow engineer. Large legible Simplified Chinese white lettering with crisp black outline, numeric quantities prominent, generous spacing, hierarchy and phone readability. Compact shared dark resource chips, yellow primary buttons, green positive/claim actions, muted dark gray disabled buttons. Consistent professionally art-directed native game UI, not a wireframe. 9:20 full-screen portrait, no physical phone frame, no desktop chrome, no logos or watermarks. Respect top notch and bottom gesture breathing room. Illustrate actual game art and UI icons. No feature invention; example values are illustrative. ",
+  "screens": [
+    {
+      "id": "01-rewards",
+      "title": "获得奖励",
+      "prompt": "Screen: REWARD CLAIM POPUP. Dimmed mint green supply-page backdrop visible behind one centered warm ivory panel with simple dark teal frame and thick black outline. Gold sunburst behind a large orange gold chest above the title 获得奖励. Display six well spaced square reward cards in 3 columns 2 rows: shiny flat gold coins ×300, blue diamonds ×20, red shield guard portrait puzzle fragment ×5, blue rifleman portrait puzzle fragment ×3, green medic portrait puzzle fragment ×2, blue ad ticket ×1. Fragment cards must contain actual colored soldier portrait inset and a tiny yellow puzzle badge, not just anonymous puzzle pieces. Each card has short Chinese name and a bold large quantity. Green large primary button 收下 at bottom of panel. Clear outer padding; panel fits rewards rather than huge empty rectangle. Bright reward focus, modest warm glow around chest, readable compact pop-up.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/01-rewards.png"
+    },
+    {
+      "id": "02-battle-hud",
+      "title": "局内 HUD",
+      "prompt": "Screen: actual IN-BATTLE HUD, very unobtrusive, low HUD screen coverage. Most of screen is a flat sandy ruined battlefield with rocks, short broken walls, tiny chibi blue/red/green allies in a squad near center and separated purple/green cartoon enemies approaching. No changes to gameplay arena design implied. Top safe area: small gold coin chip 战币 260 upper left, compact pause icon upper right, centered small clear stage label 边境废墟 1, timer 03:42 / 10:00. Thin experience bar just below, no huge top dark slab. Bottom: compact slim dark navy deck base, status 人口 9/12 | 生还 9 | Lv.6. THREE upright command cards with mostly square large colorful illustrations and only short names below, no levels: green syringe 兴奋剂, red armored fist 铁拳, orange blast 轰炸. Leave battlefield >70% screen unobstructed. A small selected command information card immediately above deck shows 铁拳 对重甲伤害 +20% · 持续12秒 with small 取消瞄准 button, subtle cyan aiming circle on sand. Interface crisp and flat, not tiny.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/02-battle-hud.png"
+    },
+    {
+      "id": "03-battle-shop",
+      "title": "战地商店",
+      "prompt": "Screen: BATTLE SHOP. Warm dark blue-gray background with simple military-cartoon motifs. Large header 战地商店, small Lv.6. Resource row left aligned big yellow 战币 260 and far right 人口 9/12. Three generous full-width horizontal merchandise cards vertically stacked, NOT three narrow columns. Each has square illustrated icon at left, bold name and one short benefit in middle, distinct price button bottom right, tiny rarity badge upper right with rarity text BLUE 普通, PURPLE 稀有, YELLOW 传奇. Card1 red guard 招募盾卫, 人口 +1, yellow price button 90 战币, 普通. Card2 blue shield 战地护甲, 全军生命 +8%, black semi-transparent sold overlay over ENTIRE card with prominent RED 已售罄, 稀有. Card3 green syringe 兴奋剂, 攻速 +40% · 6秒, RED 战币不足 next to 300 战币, 传奇. Clearly distinguish sold vs unaffordable. Large full-width yellow 继续战斗 below cards. Final row THREE buttons: 刷新 100战币; video icon 广告刷新 3/3; gift/video icon 全都要 1/1. No text 保留剩余战币 or 战币仅本局有效. Attractive crisp thick-outlined cards, easy phone reading.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/03-battle-shop.png"
+    },
+    {
+      "id": "04-stage-confirm",
+      "title": "确认出征",
+      "prompt": "Screen: CONFIRM START MODAL over dimmed olive-green expedition page. Center warm ivory rounded panel black outline, dark olive header 确认出征. Wide flat desert ruin banner showing red shield guard, blue rifleman, green medic. Stage name 第1章 · 荒原防线 and 边境废墟 3 prominent. Separate clean energy-cost strip with yellow lightning icon 消耗体力 10, smaller 当前体力 70/100. Rewards preview four square icons gold coins, soldier portrait puzzle shards, cyan diamond, victory giftbox, heading 胜利奖励; avoid invented exact reward numbers. Two wide bottom buttons muted bluegray 取消 and yellow 确认出征. Small simple X close at upper right of popup. Full dialog should be medium-height with proper breathing room, no wall of prose. Backdrop is subdued existing expedition level list, not another full competing screen.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/04-stage-confirm.png"
+    },
+    {
+      "id": "05-battle-results",
+      "title": "战斗结算",
+      "prompt": "Screen: BATTLE VICTORY RESULTS. Warm cream parchment-like flat panel over darkened sandy battlefield, olive frame, bright gold ribbon title 通关成功 and three large GOLD stars with small labels 通关 生还 指令 (three distinct conditions). Stage 边境废墟 1. Upper heroes group: red shield guard, blue rifleman, whitegreen medic, victorious but simple faceless helmets. Clear two large stat chips 存活 10:00 and 生还 9. Rewards horizontal row coins +300, diamonds +10, red soldier portrait fragment ×3, victory blindbox ×1. Below a compact clear unit statistics table with column headers 兵种 生还 伤害 治疗; 3 illustrated rows blue rifleman 4 12500 0, red guard 3 6800 0, green medic 2 1200 8600. Two smaller yellow buttons side by side 同种子再战 and 新战局, each small lightning cost10, then one large green 返回基地 bottom. No social rankings, no new functions, polished all elements fit safe area.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/05-battle-results.png"
+    },
+    {
+      "id": "06-unit-research",
+      "title": "单位研究",
+      "prompt": "Screen: UNIT RESEARCH SUBPAGE, same lavender family as existing research home. Header left back arrow 返回, bold 单位研究; top coins 48250 and diamonds3260 chips. Main scroll list of four spacious wide rows, each has a real detailed chibi armored soldier portrait on a square muted class-color background left, center bold unit name + Lv.6 and 3 GOLD stars, simple two stat icon values and a shard progress bar, right two well separated buttons. Rows: red shieldguard 盾卫 with heart 220 and gun12, shard 18/20; blue 步枪手 heart90 gun24 shard26/20; purple 破甲手 heart75 gun40 shard8/20; orange 榴弹机兵 heart130 gun32 shard12/20. Right buttons gold 升级 coin300 and green 升星 or muted disabled 升星 if insufficient fragments. Clear labels and costs, don't combine everything into paragraphs. Bottom fixed compact relic equipment card with gold core icon 轻量化核心 移速+8% · 生命-5% and a green 装备 button. Small scroll indicator, no main four-tab navigation in this subpage, no extra currencies or systems.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/06-unit-research.png"
+    },
+    {
+      "id": "07-enhancement-research",
+      "title": "强化研究",
+      "prompt": "Screen: ENHANCEMENT RESEARCH SUBPAGE in subdued lavender background, back arrow 返回, large 强化研究, top coin and diamond resource chips. Small single helper line 升级提升全军能力. Four spacious list cards vertically stacked with strong square art icon at left, readable bold title, level badge, concise current->next effect strip, shard progress and clear price button at right or lower right. Cards: blue shield 战地护甲 Lv.4 当前生命 +8% -> +10%; redblue squad silhouettes 扩编许可 Lv.9 当前人口上限 +0 -> +1; black rifle with yellow flash 步枪专精 Lv.3 攻速 +6% -> +8%; purple armor-piercing bullet 穿甲校准 Lv.2 对重甲伤害 +4% -> +6%. These are visual illustrative values, no claim new gameplay. Fragment bar with small yellow puzzle icon 12/3, price coin450; gold upgrade button 升级; one insufficient cost red 战币 not use battlecurrency instead RED 金币不足 on disabled gray button for one card. Existing permanent upgrade uses 金币, NOT 战币. Clear full-width rows, no giant unused empty gaps, four cards plus scroll affordance. No fake maximum-level cap shown for continuous enhancements. Flat thick black outline, simple art.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/07-enhancement-research.png"
+    },
+    {
+      "id": "08-command-research",
+      "title": "指令研究",
+      "prompt": "Screen: COMMAND RESEARCH SUBPAGE, lavender background with amber accent, back arrow 返回, big 指令研究, top coin48250 and diamond3260. Four generous list cards with mostly square vivid command illustration left, name and level center, 1-2 line clear effect, fragment progress below, gold action button right. Cards: GREEN SYRINGE 兴奋剂 Lv.2, 攻速提高 · 持续6秒; red armored fist 铁拳 Lv.1, 对重甲伤害 +20% · 持续12秒; orange explosion 轨道轰炸 Lv.3, 指定区域造成伤害; blue-green map with red flag 集结旗, 固定效果, title state 未解锁 and green 解锁 button with puzzle icon10片. First three upgrade buttons show yellow puzzle fragment requirement and coin cost, yellow 升级; one insufficient fragments muted gray with RED 碎片不足. Distinguish permanent research coin costs from battle coins. Small clear chip 等级上限 5 for growth commands only, fixed effect flag card uses 固定效果 instead. Compact top switch 强化研究 link button. No meaningless dense paragraphs, all text legible blackoutlined white, generous card interior spacing.",
+      "path": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/UI54/Targets/08-command-research.png"
+    }
+  ]
+}

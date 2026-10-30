@@ -1,0 +1,132 @@
+{
+    "runs": [
+        {
+            "stage": 1,
+            "kills": 1205,
+            "allies": 16,
+            "peak": 90,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 300.0,
+            "outcome": "Running",
+            "spawned": [
+                1175,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "stage": 2,
+            "kills": 1245,
+            "allies": 15,
+            "peak": 86,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 300.0,
+            "outcome": "Running",
+            "spawned": [
+                1164,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "stage": 3,
+            "kills": 361,
+            "allies": 0,
+            "peak": 169,
+            "lanternPeak": 1,
+            "mushroomPeak": 0,
+            "seconds": 207.90000915527345,
+            "outcome": "Defeat",
+            "spawned": [
+                411,
+                62,
+                1,
+                0
+            ]
+        },
+        {
+            "stage": 4,
+            "kills": 19,
+            "allies": 0,
+            "peak": 142,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 61.04999923706055,
+            "outcome": "Defeat",
+            "spawned": [
+                108,
+                37,
+                0,
+                0
+            ]
+        },
+        {
+            "stage": 5,
+            "kills": 61,
+            "allies": 0,
+            "peak": 158,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 82.8499984741211,
+            "outcome": "Defeat",
+            "spawned": [
+                163,
+                38,
+                0,
+                0
+            ]
+        },
+        {
+            "stage": 6,
+            "kills": 24,
+            "allies": 0,
+            "peak": 138,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 61.95000076293945,
+            "outcome": "Defeat",
+            "spawned": [
+                92,
+                58,
+                0,
+                0
+            ]
+        },
+        {
+            "stage": 7,
+            "kills": 1144,
+            "allies": 16,
+            "peak": 144,
+            "lanternPeak": 2,
+            "mushroomPeak": 2,
+            "seconds": 300.0,
+            "outcome": "Running",
+            "spawned": [
+                786,
+                386,
+                2,
+                2
+            ]
+        },
+        {
+            "stage": 8,
+            "kills": 9,
+            "allies": 0,
+            "peak": 77,
+            "lanternPeak": 0,
+            "mushroomPeak": 0,
+            "seconds": 41.60000228881836,
+            "outcome": "Defeat",
+            "spawned": [
+                49,
+                25,
+                0,
+                0
+            ]
+        }
+    ]
+}

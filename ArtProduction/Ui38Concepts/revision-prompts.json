@@ -1,0 +1,20 @@
+{
+  "tool": "built-in image_gen",
+  "edits": [
+    {
+      "i": 1,
+      "name": "02_出征",
+      "prompt": "Edit this exact complete game UI screenshot. Preserve every layout position, character, color, wording, all 8 rows, all top counters and bottom navigation. Make ONLY the row numbered 03 rightmost 扫荡 button disabled: change its gold fill to the same neutral gray fill and readable off-white text as the disabled 扫荡 button in row04. The row03 mission remains selected with yellow outline, still 待挑战 and unopened first-clear chest. First two rows retain their enabled gold 扫荡 buttons. Do not change rows04-08, do not change style, do not resize or crop the screen. Return the entire final screenshot."
+    },
+    {
+      "i": 2,
+      "name": "03_研发",
+      "prompt": "Edit this exact complete game UI screenshot, preserving its full composition, typography, soldiers, all buttons and numeric values, purple palette, and all four bottom navigation tabs. In the two half-width research cards below the large 单位研究 banner, delete the small explanatory subtitle line under 强化研究 and delete the small explanatory subtitle line under 指令研究. Keep their LARGE titles exactly 强化研究 and 指令研究, and keep their big icons and chevrons. Removing the redundant subtitles must leave clean original solid card backgrounds and ample spacing. Do not write 战术 anywhere. All other details unchanged. Return entire screenshot with no crop."
+    },
+    {
+      "i": 3,
+      "name": "04_补给",
+      "prompt": "Edit this exact complete mint-green game UI screenshot. Preserve all sections, quantities, prices, header, nine daily reward cards, bottom navigation, chest draw panel, and overall dimensions and style. Improve ONLY the nine items in 限时商店: every item card needs a readable short Chinese name along its TOP edge INSIDE the card, above its colored puzzle-piece icon, so players can identify what they are purchasing. Names in reading order left-to-right top-to-bottom EXACTLY: 盾卫碎片, 步枪手碎片, 医疗兵碎片 / 工程师碎片, 破甲手碎片, 榴弹机兵碎片 / 诱饵碎片, 防爆碎片, 扩编碎片. Use a clean bold Chinese font about 25-28px at this image scale, black text on the quiet pale card background or white with thin black stroke. Slightly reduce those puzzle icons if needed to fit the short name + icon/quantity + existing currency-price-button, with no overlapping text. Keep all existing x3/x4/x5 quantities and currency amounts unchanged. Leave EVERY OTHER section unchanged including 所有每日补给9格, 限时商店9格, 设置, and 4 navigation tabs. Return the entire screenshot, not a closeup. No new ornamentation or 3D effects."
+    }
+  ]
+}

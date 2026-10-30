@@ -1,30 +1,44 @@
-using UnityEngine;
+﻿using UnityEngine;
 namespace Legion
 {
     public sealed partial class CombatWorld
     {
-        private readonly int[] fusionGroup=new int[4],fusionCandidates=new int[6];
+        private readonly int[] fusionGroup=new int[4],fusionCandidates=new int[7];
         public bool FindFusionPair(out UnitRuntime a,out UnitRuntime b)
         {
             int count=FindFusionGroup(Vector2.zero,float.PositiveInfinity);a=count>0?Entities[fusionGroup[0]]:null;b=count>0?Entities[fusionGroup[1]]:null;return count>0;
         }
         private int FindFusionGroup(Vector2 point,float radius)
         {
-            for(int tier=2;tier>=1;tier--)for(int kind=0;kind<6;kind++)
+            UnitRuntime best=null;float bestDistance=float.PositiveInfinity;
+            foreach(var candidate in Entities)
             {
-                int count=0,required=tier==2?4:2;
-                foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy&&u.fusion==tier&&(int)u.definition.kind==kind&&(u.position-point).sqrMagnitude<=radius*radius){fusionGroup[count++]=u.slot;if(count==required)return count;}
+                if(!candidate.Alive||candidate.IsEnemy||candidate.isDecoy||candidate.fusion>=3)continue;
+                float distance=(candidate.position-point).sqrMagnitude;if(distance>radius*radius)continue;
+                int matches=0;foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy&&u.fusion==candidate.fusion&&u.definition.kind==candidate.definition.kind&&(u.position-point).sqrMagnitude<=radius*radius)matches++;
+                if(matches<3)continue;
+                if(best==null||distance<bestDistance||distance==bestDistance&&candidate.entityId<best.entityId){best=candidate;bestDistance=distance;}
             }
-            return 0;
+            if(best==null)return 0;
+            int count=0;
+            foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy&&u.fusion==best.fusion&&u.definition.kind==best.definition.kind&&(u.position-point).sqrMagnitude<=radius*radius)
+            {
+                int index=count;float distance=(u.position-point).sqrMagnitude;
+                for(int i=0;i<count;i++){var selected=Entities[fusionGroup[i]];float other=(selected.position-point).sqrMagnitude;if(distance<other||distance==other&&u.entityId<selected.entityId){index=i;break;}}
+                if(index>=3)continue;for(int i=Mathf.Min(count,2);i>index;i--)fusionGroup[i]=fusionGroup[i-1];fusionGroup[index]=u.slot;count=Mathf.Min(3,count+1);
+            }
+            return count;
         }
+        public UnitRuntime FusionPreview(Vector2 point,out int count)
+        {count=FindFusionGroup(point,CommandGeometry("C26",point).radius);return count==0?null:Entities[fusionGroup[0]];}
         public void ApplyCard(CardOffer offer)
         {
             var card=offer.definition;
             if(card!=null)
             {
-                if(card.category==CardCategory.Recruit){Spawn(Config.Unit(card.requiredUnit),SafePosition(Anchor+new Vector2((AllyCount%3)-1,-1.5f)));return;}
+                if(card.category==CardCategory.Recruit){if(!Cards.CanApply(offer))return;for(int i=0;i<offer.Quantity;i++)Spawn(Config.Unit(card.requiredUnit),SafePosition(Anchor+new Vector2((AllyCount%3)-1,-1.5f)));return;}
                 if(card.FixedEnhancement&&Build.Stack(card.id)>0)return;
-                Build.Add(card.id);
+                Build.Add(offer);
             }
             else switch(offer.id)
             {
@@ -37,15 +51,16 @@ namespace Legion
             }
             foreach(var u in Entities)if(u.Alive&&!u.IsEnemy)StatResolver.Resolve(u,Build,Profile,Stage.multiplier,GameTime);
         }
-        public bool IsGlobalCommand(string id)=>id=="C25"||id=="C30"||id=="C32"||id=="C35";
+        public bool IsGlobalCommand(string id)=>id=="C25"||id=="C30"||id=="C32"||id=="C35"||id=="C38"||id=="C41";
         public SkillGeometry CommandGeometry(string id,Vector2 point)
         {
+            if(id=="C25")return Circle(SafePosition(point),.4f);
             if(IsGlobalCommand(id)){float radius=3;foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)radius=Mathf.Max(radius,Vector2.Distance(u.position,Anchor)+.5f);return Circle(Anchor,radius);}
-            return Circle(SafePosition(point),3*(1+.05f*Mathf.Max(0,Profile.CommandLevel(id)-1)));
+            return Circle(SafePosition(point),(id=="C26"?1.5f:3f)*(1+.05f*Mathf.Max(0,Profile.CommandLevel(id)-1)));
         }
         public int CommandTargetCount(string id,Vector2 point)
         {
-            if(id=="C25"||id=="C27"||id=="C30")return AllyCount;
+            if(id=="C25"||id=="C27"||id=="C30"||id=="C38"||id=="C41")return AllyCount;
             if(id=="C35")return Count(UnitKind.ArmorBreaker);
             if(id=="C32")return Population<Build.PopulationCap&&AllyCount<60?1:0;
             if(id=="C26")return FindFusionGroup(point,CommandGeometry(id,point).radius);
@@ -70,8 +85,8 @@ namespace Legion
             }
             else if(id=="C32")
             {
-                int minimum=int.MaxValue;for(int i=0;i<6;i++)if(counts[i]>0)minimum=Mathf.Min(minimum,counts[i]);int matches=0;for(int i=0;i<6;i++)if(counts[i]>0&&counts[i]==minimum)fusionCandidates[matches++]=i;
-                if(matches==0)return false;int kind=fusionCandidates[dropRandom.Range(matches)];if(Spawn(Config.Data.units[kind],SafePosition(Anchor+Vector2.down))==null)return false;
+                int minimum=int.MaxValue;for(int i=0;i<ProgressionRules.UnitCount;i++)if(Count(Config.Unit("U0"+(i+1)).kind)>0)minimum=Mathf.Min(minimum,Count(Config.Unit("U0"+(i+1)).kind));int matches=0;for(int i=0;i<ProgressionRules.UnitCount;i++)if(Count(Config.Unit("U0"+(i+1)).kind)>0&&Count(Config.Unit("U0"+(i+1)).kind)==minimum)fusionCandidates[matches++]=i;
+                if(matches==0)return false;int kind=fusionCandidates[dropRandom.Range(matches)];if(Spawn(Config.Unit("U0"+(kind+1)),SafePosition(Anchor+Vector2.down))==null)return false;
             }
             else if(id=="C35")
             {
@@ -79,7 +94,9 @@ namespace Legion
                 {u.focusUntil=GameTime+CommandDuration(id,8);u.nextAcquire=GameTime;StatResolver.Resolve(u,Build,Profile,Stage.multiplier,GameTime);}
             }
             else if(id=="C30"){foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)u.stationedUntil=GameTime+10;}
-            else if(id=="C25")rallyUntil=GameTime+CommandDuration(id,5);
+            else if(id=="C41"){foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)u.ironFistUntil=GameTime+CommandDuration(id,12);}
+            else if(id=="C25")BeginRally(point);
+            else if(id=="C38"){healingRayUntil=GameTime+Build.Duration(id,30);healingRayNextVisual=GameTime;}
             else if(id=="C27")
             {
                 UnitRuntime decoy=null;foreach(var u in Entities)if(!u.active){decoy=u;break;}if(decoy==null)return false;
@@ -92,8 +109,8 @@ namespace Legion
                 switch(id)
                 {
                     case "C19":if(!u.Mechanical){u.hp=Mathf.Max(1,u.hp*(1+Build.Value(id,-.1f,1)));u.stimulantUntil=GameTime+CommandDuration(id,6);}break;
-                    case "C20":if(!u.Mechanical)Heal(null,u,u.maxHp*Build.Value(id,.25f)*CommandPower(id));break;
-                    case "C21":if(u.Mechanical)Heal(null,u,u.maxHp*Build.Value(id,.3f)*CommandPower(id));break;
+                    case "C20":if(!u.Mechanical)Heal(null,u,u.maxHp*Build.Value(id,.15f)*CommandPower(id));break;
+                    case "C21":if(u.Mechanical)Heal(null,u,u.maxHp*Build.Value(id,.15f)*CommandPower(id));break;
                     case "C22":if(u.IsBoss)u.slowUntil=GameTime+1;else{u.frozenUntil=GameTime+CommandDuration(id,3);if(u.isArmed)Intervened=true;}break;
                     case "C23":u.armorBreakUntil=GameTime+CommandDuration(id,6);break;
                     case "C24":u.smokeUntil=GameTime+CommandDuration(id,5);break;
@@ -101,6 +118,17 @@ namespace Legion
                 }
             }
             Cards.ConsumeCommand(slot);TraceEvent("command",id+";point="+point);return true;
+        }
+        private void HealingRayTick(float dt)
+        {
+            // Absolute healing follows the base rifleman's HP, rather than each recipient's HP.
+            float active=Mathf.Clamp(healingRayUntil-(GameTime-dt),0,dt);if(active<=0)return;
+            float duration=Build.Duration("C38",30);if(duration<=0)return;
+            float amount=Config.Unit("U02").hp*Build.Value("C38",1.5f)*CommandPower("C38")/duration*active;
+            UnitRuntime origin=null;foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy){origin=u;break;}
+            bool visual=GameTime>=healingRayNextVisual;if(visual)healingRayNextVisual=GameTime+.5f;
+            foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)
+            {float before=u.hp;Heal(null,u,amount);if(visual&&u.hp>before)Healed?.Invoke(origin,u);}
         }
         private float CommandPower(string id)=>1+.05f*Mathf.Max(0,Profile.CommandLevel(id)-1);
         private float CommandDuration(string id,float fallback)=>Build.Duration(id,fallback)*CommandPower(id);

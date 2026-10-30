@@ -1,0 +1,202 @@
+[
+  {
+    "name": "01_Wasteland",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "8bb12bfb3af97c5125673b53b18b1949dcdc20d23fd9ea93699d828e1c162835"
+  },
+  {
+    "name": "01_Wasteland",
+    "kind": "Obstacle",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "a41e9bf1d01ca865e306e95067e5596f96b6c41b662034678bf12d95519bb69b"
+  },
+  {
+    "name": "02_RustFrontier",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "ed8aed08c46a1270e1cf36daa0e6c2702c52d8577c1f14b586e0fa7241b3754a"
+  },
+  {
+    "name": "02_RustFrontier",
+    "kind": "Obstacle",
+    "size": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "20e83c41a4bd707f1cb91febe2e2e0518439a314bf860950cd6af00d331eae1f"
+  },
+  {
+    "name": "03_RuinedCity",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "3c0153083e271328dc64ca026dae4b33bfe833651e2e24c99b8991d8b53baf33"
+  },
+  {
+    "name": "03_RuinedCity",
+    "kind": "Obstacle",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "6b1954783435cf86feb3ce63c3abf3da05cc26bf1001268e5f472c7c354203c3"
+  },
+  {
+    "name": "04_ToxicMarsh",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "822927aff0f36a72e66eb7efc3afe0a74c2304e384ff71ad3c09151c03ebab89"
+  },
+  {
+    "name": "04_ToxicMarsh",
+    "kind": "Obstacle",
+    "size": [
+      1368,
+      1149
+    ],
+    "mode": "RGBA",
+    "sha256": "ca8811cd46629b3e764bddf90113159329e888ae42fcde8f546105366a726bf4"
+  },
+  {
+    "name": "05_SteelBase",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "4717cdf7fd5871ab2d4712d1a82e63aeb979db6aac9ae2e7712cb5051910a8cf"
+  },
+  {
+    "name": "05_SteelBase",
+    "kind": "Obstacle",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "c6276dd54a30c766a690977d9d9f8f4db8fe5b8272998446ae39963d03dff1fb"
+  },
+  {
+    "name": "06_DeepMine",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "56aeb319dc4375cb53ee63228248a49bd0c8c2b53dcac896f4fb87601cdd86ec"
+  },
+  {
+    "name": "06_DeepMine",
+    "kind": "Obstacle",
+    "size": [
+      1402,
+      1122
+    ],
+    "mode": "RGBA",
+    "sha256": "9039988c0487b1fafa910f6e57668e0836324a0285721ae3ad9124c7cbc27dc1"
+  },
+  {
+    "name": "07_Frozen",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "3af8d872108498a104d69cf8b033877f1b3ff9d269584e52ac7598833162b2f7"
+  },
+  {
+    "name": "07_Frozen",
+    "kind": "Obstacle",
+    "size": [
+      1402,
+      1122
+    ],
+    "mode": "RGBA",
+    "sha256": "437017e35150497f2080d576a0e8892e8720a4260d88f1a7ae1a92ce427ee4de"
+  },
+  {
+    "name": "08_Molten",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "6084c3cda2ee7bbe5de552e108c0c7e37e40f4760ba5b10ac6a221951c15d345"
+  },
+  {
+    "name": "08_Molten",
+    "kind": "Obstacle",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "8335ed057f8df8ed544bd84d681d4cdc43834ee615b153b7f12d5ca687776b57"
+  },
+  {
+    "name": "09_Hive",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "8c59afc4decc5b4a7341e76f2e2468a7c198a6ad887a0bcbf07be0b0ad341bf8"
+  },
+  {
+    "name": "09_Hive",
+    "kind": "Obstacle",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "cc9adac20d9edde1119aa3e5519ce4103aa5f345d68d701f763b9effe2351976"
+  },
+  {
+    "name": "10_LastFront",
+    "kind": "Ground",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "91e13864d96f4d8363979702b791055c01ae635e660dc32e3140f5f27268fe82"
+  },
+  {
+    "name": "10_LastFront",
+    "kind": "Obstacle",
+    "size": [
+      1375,
+      1144
+    ],
+    "mode": "RGBA",
+    "sha256": "11fa8e86a6ed644735aae6b701e05d536c7796976d77b56d8b6bdedbd3900b81"
+  }
+]

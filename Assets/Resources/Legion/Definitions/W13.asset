@@ -22,3 +22,28 @@ MonoBehaviour:
   - 0.15
   - 0.15
   - 0.05
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  enemyIds:
+  - E01
+  - E02
+  - E03
+  - E04
+  - E05
+  - E06
+  - E07
+  - E08
+  - E09
+  - E10
+  hordeIds: []
+  eliteIds: []
+  summonIds: []
+  hordeRatios: []
+  eliteRatios: []
+  summonRatios: []
+  hordeCount: 0
+  lanternLimit: 0
+  mushroomLimit: 0

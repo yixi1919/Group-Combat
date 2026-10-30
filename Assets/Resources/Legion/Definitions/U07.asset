@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f93fd1d564c12e458ef971c5dca74db, type: 3}
+  m_Name: U07
+  m_EditorClassIdentifier: 
+  id: U07
+  displayName: "\u88C2\u950B\u5175"
+  prefabKey: Legion/Units/U07_Blade
+  spriteKey: Art/FieldScifi02/U07_Blade
+  description: "\u53CC\u5203\u8FD1\u6218\uFF0C\u751F\u547D\u4E0E\u9632\u5FA1\u4F4E\u4E8E\u76FE\u536B\uFF1B33\u7EA7\u8D77\u6BCF\u7EA7\u989D\u5916\u589E\u52A08%\u57FA\u7840\u653B\u51FB\u500D\u7387\uFF0C\u6700\u9AD860\u7EA7\u300233\u7EA7\u89E3\u9501\u72C2\u66B4\u5F3A\u5316\u3002"
+  kind: 14
+  damageType: 1
+  heavy: 0
+  mechanical: 0
+  hp: 90
+  attack: 11
+  interval: 1.1
+  range: 0.85
+  speed: 3
+  armor: 12
+  healing: 0
+  population: 1
+  aoeLimit: 1
+  visualScale: 1

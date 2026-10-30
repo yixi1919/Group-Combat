@@ -1,0 +1,389 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/ArtProduction/Ui38Concepts/01_任务.png",
+  "assets": [
+    {
+      "name": "Panel",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain white-filled rounded rectangle panel, frontal, 1000x600 proportion, generous absolutely plain white center. Thin 8px solid black outer border at 1000px scale, 24px radius corners, no inner border, no decorations. Intended for nine-slice and tinting; white face and black contour only.",
+      "transparent": true
+    },
+    {
+      "name": "Inset",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain ivory-white filled rounded rectangle inset panel, frontal 1000x600 proportions. 6px black outline, 18px rounded corners, no decorative graphics, completely plain center; nine-slice tintable.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonBlue",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain white-filled rounded rectangular button, frontal 1000x320 proportions, 9px black outline, 22px radius corners, tiny flat charcoal bottom lip 6px only. White face, no blue color. Intentionally neutral white for runtime color tint, no inner highlight.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonGold",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain butter-yellow rounded rectangular button, frontal 1000x320 proportions, 9px black outline, 22px rounded corners, flat slightly darker ochre bottom lip 6px. Solid matte yellow face, absolutely no bevel, no glow, no gradient or internal symbols.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonGreen",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain leaf-green rounded rectangular button, frontal 1000x320 proportions, 9px black outline, 22px corner radius, flat darker green bottom lip6px. Solid flat green center without symbols or highlights.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonDisabled",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain medium slate-gray rounded rectangular button, frontal 1000x320 proportions, 9px black outline, 22px radius corners, flat darker gray bottom lip6px. Opaque neutral gray face without symbols, readable disabled UI base.",
+      "transparent": true
+    },
+    {
+      "name": "TabIdle",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain dark charcoal square-ish bottom navigation tab background, frontal width250 height220, black 8px outline, 16px corner radius, no internal graphics. MATTE FLAT charcoal face, no highlights or metallic corner decorations.",
+      "transparent": true
+    },
+    {
+      "name": "TabSelected",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain warm-yellow square-ish bottom navigation tab background, frontal width250 height220, black8px outline, 16px corner radius, no internal graphics. MATTE FLAT yellow face, no highlights or bevels.",
+      "transparent": true
+    },
+    {
+      "name": "CardCommon",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain deep muted blue rectangular game card background, frontal width1000 height550, black8px outline, radius20px, very simple narrow lighter blue flat band along top edge. Dark empty plain center, no patterns, no corner ornaments, no glow. Must support nine-slice.",
+      "transparent": true
+    },
+    {
+      "name": "CardRare",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain deep muted purple rectangular game card background, frontal width1000 height550, black8px outline, radius20px, narrow lavender flat band along top edge. Dark empty plain center, no patterns or ornaments. Supports nine-slice.",
+      "transparent": true
+    },
+    {
+      "name": "CardLegendary",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain deep warm brown rectangular game card background, frontal width1000 height550, black8px outline, radius20px, narrow yellow flat band along top edge. Dark empty center, no patterns or ornaments. Supports nine-slice.",
+      "transparent": true
+    },
+    {
+      "name": "HudBar",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain flat dark charcoal rounded rectangle status bar, frontal1000x240, black6px outline, radius25px, no shine or graphics, quiet dark center suitable for white resource numbers.",
+      "transparent": true
+    },
+    {
+      "name": "ProgressTrack",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. An empty simple charcoal rectangular progress track, frontal1000x110, rounded10px corners, 7px black outline, opaque darkgray empty center, no ticks.",
+      "transparent": true
+    },
+    {
+      "name": "ProgressFill",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A plain solid WHITE rounded rectangle progress fill, frontal1000x110, radius8px, absolutely no contour or highlights. White for native runtime color tint.",
+      "transparent": true
+    },
+    {
+      "name": "SliderHandle",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple pale cream circular slider thumb, black8px outline, tiny flat gray bottom shadow, no internal graphic.",
+      "transparent": true
+    },
+    {
+      "name": "Divider",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple flat black horizontal divider line with a small warm cream diamond in the center, transparent outside, width1000 height30, no ornate details.",
+      "transparent": true
+    },
+    {
+      "name": "Background",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. FULL BLEED opaque 1080x2160 portrait game-menu BACKGROUND ONLY in muted heather/lavender-gray #91849D. Subtle large flat technical-paper squares in neighboring gray-purple at very low contrast. Completely matte quiet flat fill, no UI panels, no icons, no text, no borders, no highlights or blue.",
+      "transparent": false
+    },
+    {
+      "name": "BackgroundTasks",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. FULL BLEED opaque1080x2160 portrait game-menu BACKGROUND ONLY in muted warm terracotta #B97450. Very subtle widely spaced flat clipboard silhouettes at low contrast. Matte quiet flat color, no UI panels, no text, no borders, no gradients.",
+      "transparent": false
+    },
+    {
+      "name": "BackgroundExpedition",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. FULL BLEED opaque1080x2160 portrait game-menu BACKGROUND ONLY in muted sage/olive green #94AA7B. Very subtle large flat contour-map irregular shapes at low contrast. Matte quiet colors, no UI, no text, no borders.",
+      "transparent": false
+    },
+    {
+      "name": "BackgroundSupply",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. FULL BLEED opaque1080x2160 portrait game-menu BACKGROUND ONLY in dusty mint/teal-green #78A99A. Very subtle widely spaced flat small plus marks and soft geometric patches at extremely low contrast. No UI, text, borders, gradients.",
+      "transparent": false
+    },
+    {
+      "name": "SupplyChest",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A compact yellow-and-teal supply chest with black straps and a single small star latch. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Coins",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Two chunky gold coins, one upright showing a simple star embossed in flat two-tone yellow. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Diamonds",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple cyan diamond with only four broad flat facets and black contour. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Research",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Crossed gray wrench and yellow gear. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Tasks",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A beige clipboard with three black checklist marks and a small green check. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Expedition",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A folded green and beige tactical map with one bold red location pin. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Enhancement",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Three bold green upward arrows, center arrow taller. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Command",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A stack of three warm yellow command cards with one black star. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Unit",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A tiny blue armored chibi soldier helmet with cyan visor, chunky simple silhouette. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Attack",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A stubby charcoal assault rifle with one small yellow muzzle star. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Defense",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A chunky blue shield, simple lighter-blue inner inset. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Population",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Three small red blue and green soldier helmets grouped with one yellow plus. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Slots",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A fan of three square card slots, first warm yellow with star and remaining charcoal. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Codex",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. An open beige field notebook, one simple black horned alien silhouette on left, two thick list marks on right. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Stamina",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One chunky yellow lightning bolt. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Heal",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One green medical kit with white plus. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Target",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A simple red target reticle and yellow dart. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Blast",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A compact orange grenade with black pin. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Frost",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A bold simple light-blue snowflake. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Fusion",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Two simple small blue helmets merging upwards into one yellow chevron. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Flag",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A red rally flag on a short black pole. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Repair",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A simple gray wrench crossing a small yellow gear. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Skull",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple ivory cartoon alien skull with two red eye sockets, no ornate metal. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Chain",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Two chunky blue chain links. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Rage",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A chunky red clenched armored fist with a small yellow impact star. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Scope",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A compact purple rifle scope with simple cyan lens. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Pulse",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A red heart with one simple green heartbeat line. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Core",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple cyan energy orb enclosed in three flat gold arcs, no glow or shine. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Settings",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A simple white gear with charcoal center. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Trophy",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A chunky flat gold trophy cup with simple star. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "AdTicket",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Two simple blue paper tickets with one white play triangle, no text. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Fragment",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One chunky golden-yellow puzzle piece. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "ChestClosed",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One small closed blue-and-ivory chest, dark latch, simple square silhouette. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "ChestReady",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One small yellow reward chest with orange straps, closed lid and small red notification dot. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "ChestOpen",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One open gray-and-brown chest with empty interior, simple silhouette. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Sweep",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A small yellow broom with charcoal handle. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Syringe",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One chunky green-filled syringe with ivory body, dark plunger, tiny nozzle. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Share",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. Three cyan dots connected by two black diagonal bars, share icon. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Video",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A white video camera with one green play triangle. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Clock",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. A pale cream clock with yellow rim, black hands, no numeric hour labels. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Star",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple yellow five-point star, pure black thick outline. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Lock",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One simple gray padlock with black keyhole. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    },
+    {
+      "name": "Check",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production UI sprite for the SAME original cartoon squad survivor game as reference image. Reference is approved final screen style only, do not reproduce screen, text or layout. Extremely simple MATTE FLAT VECTOR-LIKE TWO-TONE CEL SHADING, bold pure BLACK outer contour, cheerful practical mobile game art. Clean silhouette readable at 48px. NO gradients, sheen, gloss, bevels, metallic ornaments, jewelry, glows, realistic materials, soft shadows, perspective UI frames. No letters, numbers, words, logo, watermark. Isolated single asset with transparent background, completely opaque face/interior. One large bold green checkmark. Centered icon fills 85% of a square canvas, no surrounding badge or UI frame.",
+      "transparent": true
+    }
+  ],
+  "integration": {
+    "Panel": "Shares solid Inset raster with independent native theme tint; rejected hollow frame retained in Iterations.",
+    "TabSelected": "Regenerated with opaque gold center.",
+    "native_import": "Unity Sprite Editor rectangles and nine-slice metadata; alpha analysis only in Python."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "uniquePassed": 27,
+  "failed": 0,
+  "firstPassPassed": 25,
+  "retestPassed": 2,
+  "note": "Two fixture corrections: definition-driven display name; isolate physical input for guard test."
+}

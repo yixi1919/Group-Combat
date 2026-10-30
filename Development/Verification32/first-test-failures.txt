@@ -1,0 +1,58 @@
+LegionRulesTests.HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates
+  Expected: True
+  But was:  False
+
+at LegionRulesTests.HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates () [0x00168] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:89
+
+LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels
+  Expected: less than 20
+  But was:  21
+
+at LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels () [0x00149] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:55
+
+LegionRulesTests
+One or more child tests had errors
+
+LevelChoiceRegressionTests.StaleButtonCannotConsumeTheNextQueuedLevelOrReroll
+  Expected: True
+  But was:  False
+
+at LevelChoiceRegressionTests.StaleButtonCannotConsumeTheNextQueuedLevelOrReroll () [0x0007b] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LevelChoiceRegressionTests.cs:31
+
+LevelChoiceRegressionTests
+One or more child tests had errors
+
+Shop16Tests.AimToggleSwitchEmptySlotAndRepeatedAdCallbacksWorkThroughController
+System.Reflection.TargetInvocationException : Exception has been thrown by the target of an invocation.
+  ----> System.NullReferenceException : Object reference not set to an instance of an object
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+  at Shop16Tests.Call (System.Object o, System.String n, System.Object[] args) [0x00000] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Shop16Tests.cs:14 
+  at Shop16Tests.AimToggleSwitchEmptySlotAndRepeatedAdCallbacksWorkThroughController () [0x002a2] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Shop16Tests.cs:76 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+--NullReferenceException
+  at Legion.LegionUi.Portrait (UnityEngine.Transform parent, System.String key, System.Single x, System.Single y, System.Single w, System.Single h) [0x00001] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\LegionUi.cs:60 
+  at Legion.LegionCardArt.CardArt (Legion.LegionUi ui, UnityEngine.Transform parent, Legion.CardDefinitionSO card, System.Single x, System.Single y, System.Single w, System.Single h) [0x00036] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\LegionCardArt.cs:40 
+  at Legion.LegionGameController.ShowChoices () [0x008b4] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\LegionGameController.cs:185 
+  at Legion.LegionGameController.RequestShopAd (System.Boolean takeAll) [0x000a5] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\LegionGameController.cs:219 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+Shop16Tests.BothBomberDetonationsStopAtHalfTheOldRadius(True)
+  Expected: less than 165.0f
+  But was:  165.0f
+
+at Shop16Tests.BothBomberDetonationsStopAtHalfTheOldRadius (System.Boolean natural) [0x0017d] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Shop16Tests.cs:60
+
+Shop16Tests.BothBomberDetonationsStopAtHalfTheOldRadius
+One or more child tests had errors
+
+Shop16Tests
+One or more child tests had errors
+
+D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Game.Tests.dll
+One or more child tests had errors
+
+军团幸存者
+One or more child tests had errors
+

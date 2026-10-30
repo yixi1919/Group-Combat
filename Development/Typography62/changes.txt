@@ -1,0 +1,43 @@
+ShopItem0 title: 46 -> 47, Regular
+ShopItem1 title: 46 -> 47, Regular
+ShopItem2 title: 46 -> 47, Regular
+ShopItem3 title: 46 -> 47, Regular
+ShopItem4 title: 46 -> 47, Regular
+ShopItem5 title: 46 -> 47, Regular
+ShopItem6 title: 46 -> 47, Regular
+ShopItem7 title: 46 -> 47, Regular
+ShopItem8 title: 46 -> 47, Regular
+LegionEnhancements/C08: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C09: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C10: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C11: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C12: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C13: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C14: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C15: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C16: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C17: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C18: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C29: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C31: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C33: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C34: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C37: description 28 -> 34; effect 25 -> 31
+LegionEnhancements/C39: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C19: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C20: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C21: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C22: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C23: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C24: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C25: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C26: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C27: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C28: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C30: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C32: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C35: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C38: description 28 -> 34; effect 25 -> 31
+LegionCommandLibrary/C41: description 28 -> 34; effect 25 -> 31
+
+Final supply title: maximum 52, minimum 36, FontStyles.Normal, FontWeight.Regular. Title width expanded to 97%.

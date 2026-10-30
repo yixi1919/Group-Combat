@@ -1,0 +1,10 @@
+[
+  {
+    "file": "creatures",
+    "prompt": "Create production game sprites, not a concept board. TRUE TRANSPARENT background, EXACT 2 columns by 2 rows equal grid. Four isolated full-body creatures each centered within 75 percent of its own cell, generous empty transparent gutters, no overlap, no labels, no soldiers, NO ground shadow. VERY SIMPLE flat mobile cartoon, extremely thick black outlines, bright flat cel colors, maximum 3 tone levels. Three-quarter view facing lower left. Match provided reference identities. Top left: peach orange soft bean larva with cream belly, two short antennae, four tiny brown feet, dark large eyes. Top right: same larva with blue-purple segmented carapace and 3 large yellow plates. Bottom left: purple three-foot organic turret bug with lavender round abdomen and big tubular snout pointing left-up, glowing pink white mouth. Bottom right: purple broad mushroom cap with 3 lime spore sacs, cream stalk face and stubby dark root feet. These will render at 24-48 pixels, keep shapes bold, no tiny detail."
+  },
+  {
+    "file": "effects",
+    "prompt": "Production game VFX atlas, TRUE TRANSPARENT background, EXACT 4 columns x 3 rows equal grid, 12 isolated centered sprites, 12 percent gutters no overlap. Thick black mobile cartoon outlines, simple flat colors and translucent soft edges. NO lettering, no creatures, no background or grid lines. Row major: 1 glowing magenta energy orb dark purple rim bright pink white core; 2 same orb brighter with larger white core; 3 same orb pink dimmer but still bright; 4 purple pink directional arrow pointer; 5 hollow RED elliptical ground warning ring with transparent center; 6 same red elliptical ring brighter and thicker; 7 low translucent green spore fog puff in horizontal ellipse; 8 same fog slightly shifted left swirling; 9 same fog spreading upward spore particles; 10 same fog contracting; 11 thin fading green elliptical fog; 12 tiny orange squash pop spark burst. Frames 7 through 11 should be a coherent loop/dissipation sequence, sufficiently transparent to see units."
+  }
+]

@@ -1,0 +1,1 @@
+8 enemy field sprites, 8 independent codex illustrations; existing GUIDs retained, collision and battle stats unchanged.

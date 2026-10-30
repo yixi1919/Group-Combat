@@ -19,6 +19,19 @@ public sealed class FieldScifiArtImporter : AssetPostprocessor
         public float pixelsPerUnit;
         public float pivotX;
         public float pivotY;
+        public float bodyScale;
+    }
+
+    // Sprite geometry already determines the drawn height; avoid rescaling padded canvases.
+    public static float BodyScale(string spriteKey,Sprite sprite,bool boss)
+    {
+        if(spriteKey.StartsWith("Art/FieldScifi02/",StringComparison.Ordinal)&&File.Exists(GeometryPath))
+        {
+            var geometry=JsonUtility.FromJson<GeometryFile>(File.ReadAllText(GeometryPath));
+            if(geometry!=null&&geometry.entries!=null)foreach(var entry in geometry.entries)
+                if(entry.name==Path.GetFileName(spriteKey)&&entry.bodyScale>0)return entry.bodyScale;
+        }
+        return (boss?2.2f:1)/sprite.bounds.size.y;
     }
 
     private void OnPreprocessTexture()

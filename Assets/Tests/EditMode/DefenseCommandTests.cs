@@ -43,7 +43,7 @@ public sealed class DefenseCommandTests
     [Test]public void ExistingTwelveCommandSaveMigratesWithoutLosingGrowth()
     {
         var p=new LegionProfile{commandLevels=new int[12],commandFragments=new int[12]};p.commandLevels[9]=5;p.commandFragments[11]=75;p.levels[0]=17;
-        ProgressionRules.Migrate(p,DateTime.UtcNow);Assert.That(p.commandLevels.Length,Is.EqualTo(13));Assert.That(p.commandLevels[9],Is.EqualTo(5));Assert.That(p.commandFragments[11],Is.EqualTo(75));Assert.That(p.commandLevels[12],Is.Zero);Assert.That(p.levels[0],Is.EqualTo(17));Assert.True(LegionMetaService.IsValid(p));
+        ProgressionRules.Migrate(p,DateTime.UtcNow);Assert.That(p.commandLevels.Length,Is.EqualTo(ProgressionRules.CommandCount));Assert.That(p.commandLevels[9],Is.EqualTo(5));Assert.That(p.commandFragments[11],Is.EqualTo(75));Assert.That(p.commandLevels[12],Is.Zero);Assert.That(p.levels[0],Is.EqualTo(17));Assert.True(LegionMetaService.IsValid(p));
         Assert.That(ProgressionRules.CommandId(12),Is.EqualTo("C35"));Assert.That(ProgressionRules.CommandIndex("C35"),Is.EqualTo(12));
     }
     [Test]public void SmallFootDisksAllowCloserPackingAndCompactFormation()
@@ -55,11 +55,12 @@ public sealed class DefenseCommandTests
     [TestCase(false)][TestCase(true)]public void KilledAndNaturalBombersBothUseTenfoldBlastDamage(bool natural)
     {
         var w=World();Freeze(w);foreach(var u in w.Entities)if(u.Alive)u.position=u.previousPosition=new Vector2(50+u.slot,50);
-        var target=w.Entities[0];target.position=target.previousPosition=new Vector2(1.5f,0);var bomber=w.Spawn(w.Config.Unit("E04"),Vector2.zero);bomber.isArmed=true;
+        var target=w.Entities[0];target.position=target.previousPosition=new Vector2(.6f,0);var bomber=w.Spawn(w.Config.Unit("E04"),Vector2.zero);bomber.isArmed=true;
         float before=target.hp,attack=bomber.attack;
         if(natural){var h=w.Hazards[0];h.active=true;h.kind=HazardKind.Bomber;h.sourceSlot=bomber.slot;h.sourceGeneration=bomber.generation;h.trigger=0;h.end=1;}
         else w.QueueDamage(bomber,target,10000,DamageKind.Piercing);
-        w.Tick();float expected=CombatMath.Damage(attack*10*CombatWorld.ExplosionFalloff(1.5f,1.8f),DamageKind.Explosive,true,target.armor);
+        w.Tick();float expected=CombatMath.Damage(attack*10*CombatWorld.ExplosionFalloff(.6f,CombatWorld.BomberExplosionRadius),DamageKind.Explosive,true,target.armor);
         Assert.That(before-target.hp,Is.EqualTo(expected).Within(.001));Assert.False(bomber.Alive);
     }
 }
+

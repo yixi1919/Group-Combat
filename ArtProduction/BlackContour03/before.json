@@ -1,0 +1,353 @@
+{
+  "units": [
+    {
+      "name": "B01_CorrosiveHive",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        261,
+        308,
+        995,
+        947
+      ],
+      "visibleHeight": 1.1210526315789475,
+      "oldGeometry": {
+        "name": "B01_CorrosiveHive",
+        "pixelsPerUnit": 290.9090909090909,
+        "pivotX": 0.5003987240829346,
+        "pivotY": 0.24481658692185004
+      },
+      "metaHash": "aa1390499fbc3a50ccff2329af5601e5de66a382190e4db708ab528416578f1a"
+    },
+    {
+      "name": "B02_IronWarlord",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        185,
+        256,
+        1140,
+        1044
+      ],
+      "visibleHeight": 1.3824561403508773,
+      "oldGeometry": {
+        "name": "B02_IronWarlord",
+        "pixelsPerUnit": 358.6363636363636,
+        "pivotX": 0.5283094098883573,
+        "pivotY": 0.16746411483253587
+      },
+      "metaHash": "99a86ad44c17c956da6c5af91cb1eb531d91e3a69bbc046bfdf4596825825853"
+    },
+    {
+      "name": "E01_Crawler",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        254,
+        370,
+        1036,
+        931
+      ],
+      "visibleHeight": 0.4473684210526316,
+      "oldGeometry": {
+        "name": "E01_Crawler",
+        "pixelsPerUnit": 563,
+        "pivotX": 0.5143540669856459,
+        "pivotY": 0.25677830940988833
+      },
+      "metaHash": "7086fd2950938d4e7962a1af358f0ac95d5ebb60d1e03f171f0918c3c9544399"
+    },
+    {
+      "name": "E02_IronShell",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        267,
+        351,
+        1034,
+        972
+      ],
+      "visibleHeight": 0.49521531100478466,
+      "oldGeometry": {
+        "name": "E02_IronShell",
+        "pixelsPerUnit": 623,
+        "pivotX": 0.5191387559808612,
+        "pivotY": 0.22408293460925044
+      },
+      "metaHash": "dbcb80f27168b2f2aaf6ad02f876f30c870365a34a1f94f729cbe276e8bfb3ee"
+    },
+    {
+      "name": "E03_Stinger",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        317,
+        240,
+        997,
+        1075
+      ],
+      "visibleHeight": 0.6658692185007975,
+      "oldGeometry": {
+        "name": "E03_Stinger",
+        "pixelsPerUnit": 835,
+        "pivotX": 0.5239234449760766,
+        "pivotY": 0.14274322169059006
+      },
+      "metaHash": "7e685b527007aaa850a2ef293e27689e91a836d5defeebbb362fbfdf64069088"
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        308,
+        301,
+        976,
+        989
+      ],
+      "visibleHeight": 0.5486443381180224,
+      "oldGeometry": {
+        "name": "E04_ToxicBomber",
+        "pixelsPerUnit": 689,
+        "pivotX": 0.5119617224880383,
+        "pivotY": 0.2113237639553429
+      },
+      "metaHash": "415dcd9b6129f8a13153a6b19f98adacd285a353255d8e59613a98f14319808c"
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        180,
+        221,
+        1081,
+        1056
+      ],
+      "visibleHeight": 0.6658692185007975,
+      "oldGeometry": {
+        "name": "E05_ShieldDrone",
+        "pixelsPerUnit": 836,
+        "pivotX": 0.5027910685805422,
+        "pivotY": 0.15709728867623607
+      },
+      "metaHash": "5461899ac76829fe742b9b617a912fbba9b31556b8f1c40c908afe351b56f71f"
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "width": 1536,
+      "height": 1024,
+      "opaqueBounds": [
+        250,
+        137,
+        1330,
+        867
+      ],
+      "visibleHeight": 0.712890625,
+      "oldGeometry": {
+        "name": "E06_SiegeBeast",
+        "pixelsPerUnit": 1024,
+        "pivotX": 0.55,
+        "pivotY": 0.16
+      },
+      "metaHash": "2596fd6b57752ff83ef7139a90528c82288b1d0ba4c158fe3eec9f0568b714cb"
+    },
+    {
+      "name": "U01_ShieldGuard",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        352,
+        239,
+        1000,
+        1030
+      ],
+      "visibleHeight": 0.6307814992025519,
+      "oldGeometry": {
+        "name": "U01_ShieldGuard",
+        "pixelsPerUnit": 793,
+        "pivotX": 0.5390749601275917,
+        "pivotY": 0.17783094098883567
+      },
+      "metaHash": "50e2e9231f1752769a3530cf4c997e1f3ca68d5d04aaf3a74869c2cec8e5fc76"
+    },
+    {
+      "name": "U02_Rifleman",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        381,
+        311,
+        928,
+        965
+      ],
+      "visibleHeight": 0.5215311004784688,
+      "oldGeometry": {
+        "name": "U02_Rifleman",
+        "pixelsPerUnit": 656,
+        "pivotX": 0.5219298245614035,
+        "pivotY": 0.2296650717703349
+      },
+      "metaHash": "b3b95ef5286b225d51b9e02e426afb9a8b102e864cf304f3c3ea0ed608ab0cae"
+    },
+    {
+      "name": "U03_ArmorBreaker",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        246,
+        306,
+        1085,
+        1034
+      ],
+      "visibleHeight": 0.580542264752791,
+      "oldGeometry": {
+        "name": "U03_ArmorBreaker",
+        "pixelsPerUnit": 729,
+        "pivotX": 0.5307017543859649,
+        "pivotY": 0.17543859649122806
+      },
+      "metaHash": "3873bc479136958df2a17a671a0d48c465b687005b608ef017e5015617700d86"
+    },
+    {
+      "name": "U04_GrenadeMech",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        345,
+        308,
+        1001,
+        950
+      ],
+      "visibleHeight": 0.5119617224880383,
+      "oldGeometry": {
+        "name": "U04_GrenadeMech",
+        "pixelsPerUnit": 644,
+        "pivotX": 0.5366826156299841,
+        "pivotY": 0.2416267942583732
+      },
+      "metaHash": "82b7e307a00ae5b3996fb4cba46368187709e7f6c97a70d3b058202f46fd53e9"
+    },
+    {
+      "name": "U05_Medic",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        361,
+        324,
+        888,
+        1021
+      ],
+      "visibleHeight": 0.5558213716108453,
+      "oldGeometry": {
+        "name": "U05_Medic",
+        "pixelsPerUnit": 698,
+        "pivotX": 0.49800637958532695,
+        "pivotY": 0.18580542264752786
+      },
+      "metaHash": "174a57f6504eb0a79d40cd522a99a928ac23745992f67cbbb82a7fd7f17eaf46"
+    },
+    {
+      "name": "U06_Engineer",
+      "width": 1254,
+      "height": 1254,
+      "opaqueBounds": [
+        349,
+        306,
+        1092,
+        983
+      ],
+      "visibleHeight": 0.539872408293461,
+      "oldGeometry": {
+        "name": "U06_Engineer",
+        "pixelsPerUnit": 678,
+        "pivotX": 0.5745614035087719,
+        "pivotY": 0.215311004784689
+      },
+      "metaHash": "2450f9d93efbb358f3699e25e1d22584dfdd5e398220f74b99230fd7b618802f"
+    }
+  ],
+  "soHashes": {
+    "Assets\\Resources\\Legion\\Definitions\\B01.asset": "f07dde8c3a05da795767920e45667daad7add0e276c6b5bb6e3741c7f6b6b583",
+    "Assets\\Resources\\Legion\\Definitions\\B02.asset": "fecc8ce683de420a09e870b5e337edd360ffc3a62f5e7150558e792d111b9eda",
+    "Assets\\Resources\\Legion\\Definitions\\C01.asset": "a3ae306e130672ea10291fdc3ab5a72df3a0ba07683938c53e9b1dc34d5cca79",
+    "Assets\\Resources\\Legion\\Definitions\\C02.asset": "ac78e4e472a6390c591f590e6f01d06efaef3d2456e405f99734d863756cd6a5",
+    "Assets\\Resources\\Legion\\Definitions\\C03.asset": "2e40b7e1e42d1e5c84d2152fcad46cd24d01481cffbeedb687c85443407ff3a9",
+    "Assets\\Resources\\Legion\\Definitions\\C04.asset": "ae99f675bc046a924e66054645a7f07c378a520c18c27eb5c86b186dce312854",
+    "Assets\\Resources\\Legion\\Definitions\\C05.asset": "436cbb877cc6fc4f0873bbb4713fa752855e245d30913a6be8d0d857a66899b7",
+    "Assets\\Resources\\Legion\\Definitions\\C06.asset": "6b73d0e970d47df5eaf0d9321d5870cde65ebe265e069aaea4f8151a6c1cc657",
+    "Assets\\Resources\\Legion\\Definitions\\C08.asset": "a7c4199c397dc2271c7db6491e95db58b840551d8557e7b2607dadecb73065b6",
+    "Assets\\Resources\\Legion\\Definitions\\C09.asset": "0ac6060fc71dd913d1aee66492749cc99a3c56c8d40ff057cadbd0311b3ededa",
+    "Assets\\Resources\\Legion\\Definitions\\C10.asset": "d26480849693a89753794b80992ead4bb2796f106971075c3ffd8910d03c0b67",
+    "Assets\\Resources\\Legion\\Definitions\\C11.asset": "0358cf694ea8421c261b17ccd23afbffad599fa7bda484eb200882e360d40d8e",
+    "Assets\\Resources\\Legion\\Definitions\\C12.asset": "a730d78f2830d2dc2e5a94e3ba4a6e12f343fe40e42b25717018c253bf04a357",
+    "Assets\\Resources\\Legion\\Definitions\\C13.asset": "601c564016dc3411fd192ccda322eb52a75038815873880b3ba938bf69ee6d94",
+    "Assets\\Resources\\Legion\\Definitions\\C14.asset": "75c3313e4d04006bcc50d3a80f92ce8334908081833d08bba5d1ae88e3a273bd",
+    "Assets\\Resources\\Legion\\Definitions\\C15.asset": "bcda6d2a2413bb130b6372995847d24295a5225999c5e1ae7e1cf69e1bf71280",
+    "Assets\\Resources\\Legion\\Definitions\\C16.asset": "017a895b07d5b07c163757ad691e3fd7b947ca1e7ca117da08f9d41a1f04389b",
+    "Assets\\Resources\\Legion\\Definitions\\C17.asset": "d7489df780ae45130da8f806cb80d7ff1a4086ef4f7e2094f20aa771023f332b",
+    "Assets\\Resources\\Legion\\Definitions\\C18.asset": "c0d538e21f6b1becdd8a1ac486468caeca4975b714b07d5aa18ad98533c4b8b5",
+    "Assets\\Resources\\Legion\\Definitions\\C19.asset": "e4e21fd13b9e0f51ad0ccc8f29722ba241e968fdcac6793ad23e2de3e9a75cd5",
+    "Assets\\Resources\\Legion\\Definitions\\C20.asset": "41d9a4e2bb4177ef6573706cd3884308cdb3df6ed06449dc475451c0a0862735",
+    "Assets\\Resources\\Legion\\Definitions\\C21.asset": "cf775429ab4f81a2f4e1ea0b77a0ea985ce00660ae8c52efd182d560efaa5f7d",
+    "Assets\\Resources\\Legion\\Definitions\\C22.asset": "65f7c2164d66d6e03748ffb9cf47370e7b596e0ba7a88a7acc63da11f71ac662",
+    "Assets\\Resources\\Legion\\Definitions\\C23.asset": "de8d505fcf6c1873b7c6ec311882ecfedee32625ff16805808e3ffdcb589e934",
+    "Assets\\Resources\\Legion\\Definitions\\C24.asset": "2f0d88146d601cbc9251b2c5214b47d94145fa0164ef61919ab7c074cbbda0af",
+    "Assets\\Resources\\Legion\\Definitions\\C25.asset": "457332c3168fa46cf9a5ceff99cab2b7b7046538de9ec329731d834d437139a8",
+    "Assets\\Resources\\Legion\\Definitions\\C26.asset": "c8dd690071d7057d0396630bd165c8ac1eb769a4ea53df0c6394566cdbf04bc7",
+    "Assets\\Resources\\Legion\\Definitions\\C27.asset": "9b0cea90fa9978a08d363803fb491dcda9694dd17b0e1f658bf540248694d262",
+    "Assets\\Resources\\Legion\\Definitions\\C28.asset": "c201c4cacdae3f38b9b75991535a9b72b77243585543ef6f185046e530f8faed",
+    "Assets\\Resources\\Legion\\Definitions\\C29.asset": "aa466b6e91c6cdf401192348b4deda09d8385386803bf9010bb535dc0bc1b4b9",
+    "Assets\\Resources\\Legion\\Definitions\\C30.asset": "947ff764f7b56db282cf7e148e1c6707450b1ff7c594c1b10251e7451cd814a9",
+    "Assets\\Resources\\Legion\\Definitions\\C31.asset": "615226983488aa5f5cc946cd8ac6dc4baa7e95d4206796e5cf710a8f0a4ec5ff",
+    "Assets\\Resources\\Legion\\Definitions\\C32.asset": "99b9fe132589305c66dfc81ac64bc395d9bf7c1f21d675ed14e1fd5ead8d0a9d",
+    "Assets\\Resources\\Legion\\Definitions\\C33.asset": "2a3dc3177faaa5e399c74b371775893c8e451f8380de44758afcb006656136b0",
+    "Assets\\Resources\\Legion\\Definitions\\C34.asset": "aa99e811958e35972c99f16a0c5a0da6facc89b931543e13e373db839d2cda40",
+    "Assets\\Resources\\Legion\\Definitions\\C35.asset": "9a5705f1f64ea2984224815306aebedc9ac438431c2c16ce3bd6e050fd6ded88",
+    "Assets\\Resources\\Legion\\Definitions\\E01.asset": "b7d26410334bc84bb2448aba398d7ca27590837f67dd88f8355e92eae488c9f3",
+    "Assets\\Resources\\Legion\\Definitions\\E02.asset": "768c977602cb43cf5e9a7543e58bdf12c4be098d084fc2c6224f27ad6ce9760e",
+    "Assets\\Resources\\Legion\\Definitions\\E03.asset": "7949dbe7e23972f1dbfc48422f2fb8b3c441969456ab5179ca64b8a81eb1ea8d",
+    "Assets\\Resources\\Legion\\Definitions\\E04.asset": "9a8166e4d54f959e6dad266b8827effb4f4307a9e638559bdfbf9d1e27217bf5",
+    "Assets\\Resources\\Legion\\Definitions\\E05.asset": "25a7ebcaab54b3cc8897955c798cd8d2bb30281a995d8164bad84443fbdbaff3",
+    "Assets\\Resources\\Legion\\Definitions\\E06.asset": "d56966a71b52d1b91ceda5974daf151558f8f2f15f39ff4a3616bb48e3711577",
+    "Assets\\Resources\\Legion\\Definitions\\L01.asset": "1caadbdbda03f5a7b905998dba29a5263871d6a6efb82d8458c84921f0d625e9",
+    "Assets\\Resources\\Legion\\Definitions\\L02.asset": "0b7dde5b1697bec2bf296ddf83bacf063bd857b95e55c7b0a0518e5ff798e75b",
+    "Assets\\Resources\\Legion\\Definitions\\L03.asset": "a82e710e416b6e164f96f1acb6e5f96ae8d4c0f2237903fe02a42aef7b4b3476",
+    "Assets\\Resources\\Legion\\Definitions\\L04.asset": "66ca7e4d85712e4492d8b1abb60b2277f9c5b9e7b3f3816babc0f80ba4ad9d3e",
+    "Assets\\Resources\\Legion\\Definitions\\S0101.asset": "24f73689fe79c33fc4ccb26208802d472528f215b5050d38e4b977d638e2fe13",
+    "Assets\\Resources\\Legion\\Definitions\\S0102.asset": "f5e0b889082bdf817eaa6590f5981f09cd1b522eca0fd5c66575b447f2e46b27",
+    "Assets\\Resources\\Legion\\Definitions\\S0103.asset": "676604b12e7b8d12663eae159bba62766a52e254d330aa00ac9df3dd6f55c4f3",
+    "Assets\\Resources\\Legion\\Definitions\\S0104.asset": "a3237af71f52ff1cd69de5290542adc4c579ebb17d54ef7af9857c717af1836f",
+    "Assets\\Resources\\Legion\\Definitions\\S0105.asset": "0a488920a993c35014c8fbdf207dbf5d0999d91b187660efd8aeceb9300a6711",
+    "Assets\\Resources\\Legion\\Definitions\\S0106.asset": "7dfc818c0f16cb1a5b9d21d47e1f53c6e535eec14a7df6deddc874d66e7affd0",
+    "Assets\\Resources\\Legion\\Definitions\\S0107.asset": "fb3aa3678214accc6098f4e3dd9df8816f07b6dda2ebe59f27faf9100efebd2b",
+    "Assets\\Resources\\Legion\\Definitions\\S0108.asset": "6e71ec53c8ffc11ad3f273e7b4147714eb7ed4365f4099064e63f28c247766a4",
+    "Assets\\Resources\\Legion\\Definitions\\U01.asset": "8e27d58179ecda08d988d091553635c245b7e2e6c6e223c3c28d423e5ebf3662",
+    "Assets\\Resources\\Legion\\Definitions\\U02.asset": "34999173157eb8c7620500f88dffa65b473491d539e89ba5da143b0cb81765dc",
+    "Assets\\Resources\\Legion\\Definitions\\U03.asset": "10327a5ef72dbf7fbd8edc993e4b6335e1c071a5823f32a73cd8ae615a14eea3",
+    "Assets\\Resources\\Legion\\Definitions\\U04.asset": "b75f7169b15a453a9cd81d01d844bf0316f9443529b8bea455c2e4c0e95c9737",
+    "Assets\\Resources\\Legion\\Definitions\\U05.asset": "7da939521822b7098caafa3abb455f6eca7d8433322a5e2f4db856c4b7e01ded",
+    "Assets\\Resources\\Legion\\Definitions\\U06.asset": "290ed1fb04e4d372d0609319b080a745ac9816a3b802f40ffaa80c6f71ad1609",
+    "Assets\\Resources\\Legion\\Definitions\\W01.asset": "4344e44e43f8b65adc99a62bd6f126e9ce310a2befb23547a192bc5bde2cec60",
+    "Assets\\Resources\\Legion\\Definitions\\W02.asset": "3e4c369f03e810e3d225eae097d53b607a4d69823823cb28ed65d75d95810cce",
+    "Assets\\Resources\\Legion\\Definitions\\W03.asset": "35bb4f745af706f02c974a2377e856a19a64f648f8c88723d0f439b83b683119",
+    "Assets\\Resources\\Legion\\Definitions\\W04.asset": "572d973728c783eefa7c407f7e9828b27f35a2844697e1ec76cee2314c6b721f",
+    "Assets\\Resources\\Legion\\Definitions\\W05.asset": "81d30907a283caec49cc2963574898096966b33d2dbbce199ed61008c9d333bd",
+    "Assets\\Resources\\Legion\\Definitions\\W06.asset": "ddd5e63ff30fd1673cfd365386849711c67d5972caf2c99d91b668b9050107d2",
+    "Assets\\Resources\\Legion\\Definitions\\W07.asset": "8ebe0f91147827fea17a40f16f14c814959defa83ca9fb6e9d42d80f19821bf9",
+    "Assets\\Resources\\Legion\\Definitions\\W08.asset": "6cab5b0883669e6750d1442f2a0b232dfc197a0aa654d1b50dae6bc076c3f5ce",
+    "Assets\\Resources\\Legion\\Definitions\\W09.asset": "504976babe028f9068cd6dfd8f08e8df541ebe113d1579fc4166542c9a966dfb",
+    "Assets\\Resources\\Legion\\Definitions\\W10.asset": "d9032c9936a532769b667bc8a343f015d717a824be762bbc3df45d06831e6e86",
+    "Assets\\Resources\\Legion\\Definitions\\W11.asset": "db9b1c44c103d5e377c1aa7effbf167605b517eaf96c4a07add7777a06b2b203",
+    "Assets\\Resources\\Legion\\Definitions\\W12.asset": "ecd54b0a4e8b531500061a6892c21f8c7cc432a364a34a1940826dc5c72c0719",
+    "Assets\\Resources\\Legion\\Definitions\\W13.asset": "48338f3ca5fb30eff1b238358fcfb0264247653c4ed35aa60aaea4dfc7d762ef",
+    "Assets\\Resources\\Legion\\Definitions\\W14.asset": "908e6d75612dc420e0dea1d2e232ffc7029fbf392a8a502cec0eeca03ad90c25",
+    "Assets\\Resources\\Legion\\Definitions\\W15.asset": "58d76361a42d14cbb7373ca967b2c9cb50c992c9901b6f3e78b79cca08bcf733",
+    "Assets\\Resources\\Legion\\Definitions\\W16.asset": "809075db3a78fbd631daaaa3794e34402e3d056a06e0344051fae63e6c5f0f4c",
+    "Assets\\Resources\\Legion\\Definitions\\W17.asset": "1f7a0bbdf8d4e9fdd226ffe822b046f74d943b173c6665b5b0b5b21c26d43ea5",
+    "Assets\\Resources\\Legion\\Definitions\\W18.asset": "a0908ed11c7a94eeacff46298ee276224752630d13e424ddb5b9ff17358b0574",
+    "Assets\\Resources\\Legion\\Definitions\\W19.asset": "3b8c59a16b4023ba6a4e87ce72621fde4cf12841dfaa8fdd736a9290c472102a",
+    "Assets\\Resources\\Legion\\Definitions\\W20.asset": "e9d90429636e0da7ff074c377f7c28e80051e992a291c795c1e372412ba22be4",
+    "Assets/Resources/Legion/GameConfig.asset": "eb052bcf1eb33692a920b93f1293d6aa2241909c636bc6a2fe47f16e984d54dc"
+  }
+}

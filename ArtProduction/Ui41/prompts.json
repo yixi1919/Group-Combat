@@ -1,0 +1,22 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "C:/Users/yixi/Desktop/新建文件夹/exec-aa203e3a-9c55-46dc-a793-90e2cffbf2ff.png",
+  "assets": [
+    {
+      "name": "ExpeditionBanner",
+      "transparent": false,
+      "prompt": "Wide 4:1 landscape banner illustration for a mobile cartoon military survivor game. Match attached reference expedition preview landscape: golden sandy wasteland, layered terracotta mesas left, simple ruined fort right, angular charcoal rocks in foreground edges, a few dead leafless shrubs, pale blue sky and cream clouds. Flat cel shaded simple cartoon with thick clean black outlines. Leave open ground in lower middle for three characters added by Unity. NO characters, soldiers, UI, frame, letters, numbers, logos. Full bleed landscape, readable at small size."
+    },
+    {
+      "name": "StageBadge",
+      "transparent": true,
+      "prompt": "Single isolated neutral light IVORY filled shield badge for cartoon mobile game UI. Front facing compact vertical hexagonal shield, broad flat top corners, pointed bottom, thick pure black outer contour. Completely OPAQUE light ivory solid center, 2 flat shading planes maximum. No cutout. No numbers, letters, decorations, metallic texture, glow, gradients or background. Intended to be tinted gold, bronze or gray and overlaid with editable stage numbers. Aspect ratio 0.85:1."
+    },
+    {
+      "name": "ChapterArrow",
+      "transparent": true,
+      "prompt": "Single isolated dark navy blue solid triangular play-arrow pointing RIGHT, rounded corners, thick pure black outer contour. Simple flat cartoon mobile UI icon, opaque navy blue interior. NO button background, no frame, no shadow, no sheen, no words. Icon fills 80 percent of square transparent canvas."
+    }
+  ],
+  "badgeRevision": "Flat cartoon game UI: a SINGLE SOLID GOLDEN YELLOW SHIELD. Compact vertical shield silhouette with six polygon corners and pointed bottom. Entire center filled with opaque vivid GOLD YELLOW (#FFD13A). Thick black outside outline. TWO FLAT COLORS only yellow face and ochre edge, no gradients or big bevels. NO hole, no transparent center, no letters, no text, no numbers, no logo. Transparent outside only. Reference only for overall shield shape in numbered mission list."
+}

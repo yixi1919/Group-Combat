@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E08
+  m_EditorClassIdentifier: 
+  id: E08
+  displayName: "\u786C\u58F3\u5DE5\u866B"
+  prefabKey: Legion/Units/E08_ShellWorker
+  spriteKey: Art/Enemies66/creatures
+  description: "\u8F7B\u7532\u8FD1\u6218\u5DE5\u866B\uFF1B\u6BD4\u5E7C\u866B\u8010\u6253\uFF0C\u7B2C\u4E00\u7AE0\u540E\u534A\u6BB5\u602A\u6F6E\u9010\u6E10\u589E\u591A\u3002"
+  kind: 16
+  damageType: 1
+  heavy: 0
+  mechanical: 0
+  hp: 26
+  attack: 7
+  interval: 1.6
+  range: 0.55
+  speed: 1.8
+  armor: 8
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  visualScale: 0.6
+  threat: 2
+  experience: 2
+  teachingWarning: 1
+  teachingDuration: 4.5
+  teachingProjectileSpeed: 2.4
+  teachingProjectileLife: 6
+  teachingRadiusX: 1.4
+  teachingRadiusY: 0.9

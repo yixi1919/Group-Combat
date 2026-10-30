@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: GameConfig
   m_EditorClassIdentifier: 
   schemaVersion: 1
-  balanceVersion: 0.3.4
-  contentHash: e9dbcb80973d077f93b4e8c7df9a107e6898bb703abbc2b64188abeae74b1865
-  sourceHash: d27aa0089fcda805241e4772f866f82827c9322bde13238464000379982e9b4b
+  balanceVersion: 0.7.0
+  contentHash: 1f143384578c436371f65063dda9622ec76a4ec39e4872dceed77f66641309a4
+  sourceHash: 288503a3d0fa1b02077f7bafb08f140cef86ddb9325131094854180486f11612
   units:
   - {fileID: 11400000, guid: c6ebb0283d0df174a9a50eae73c499e9, type: 2}
   - {fileID: 11400000, guid: f7e5ad1a54b52ee4dab4cdce6d7f070a, type: 2}
@@ -30,6 +30,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ef0743ef4fbe05542a56b426718b0fce, type: 2}
   - {fileID: 11400000, guid: 637fb26ef0b83e34eb0c92b62e2f932e, type: 2}
   - {fileID: 11400000, guid: 0a46d4209e0dc9f4480c99629f5feb6a, type: 2}
+  - {fileID: 11400000, guid: edf8597d531a4c447af0cf7924c2c1ab, type: 2}
+  - {fileID: 11400000, guid: bf606387ade5d7f4ea2e80db7f7bfd16, type: 2}
+  - {fileID: 11400000, guid: 02edd788102d64346bc2683af92aefb8, type: 2}
+  - {fileID: 11400000, guid: e1f3d2c3480eaf8458e0ccb58b1d6122, type: 2}
+  - {fileID: 11400000, guid: 3efe53eb077e7e2488f71988dd03a826, type: 2}
+  - {fileID: 11400000, guid: b7a6a9bf76119f346b2c1ba5892b529f, type: 2}
   cards:
   - {fileID: 11400000, guid: 4e4eccef435fac24a8d56d19bf64f2ab, type: 2}
   - {fileID: 11400000, guid: 9fadf03e6a713a04fbe69ffb2e69bbff, type: 2}
@@ -69,6 +75,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1d557383348a24c44926124b0dcfe46e, type: 2}
   - {fileID: 11400000, guid: c3c5f5f5ab2a6404d9755c7ebd1a0560, type: 2}
   - {fileID: 11400000, guid: 9cb8faeedeca88841b43c7d6f6cb25c9, type: 2}
+  - {fileID: 11400000, guid: cf58af5c301723a49b2c81f8ed8c7e1a, type: 2}
+  - {fileID: 11400000, guid: 2e746558d5b0a6f4ba3eca1ddd5d4d15, type: 2}
+  - {fileID: 11400000, guid: 86910324abceed04da013cf5ae094142, type: 2}
+  - {fileID: 11400000, guid: b98eabaeac634584e91915c472b1a136, type: 2}
+  - {fileID: 11400000, guid: 45a1cd135aa73344d90be389e46ac5c6, type: 2}
+  - {fileID: 11400000, guid: 0a3d859c80757234cafaa89bb819e939, type: 2}
+  - {fileID: 11400000, guid: 3441c58e6536fef4aa236b0ef1d2a366, type: 2}
   waves:
   - {fileID: 11400000, guid: df49812c6613c1b4d90bf5ff5551548b, type: 2}
   - {fileID: 11400000, guid: 1b8be8cf350d5744a851d8ff08ed5aa3, type: 2}
@@ -99,7 +112,79 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4762acb84989b5e48a99f2634b0a7f08, type: 2}
   - {fileID: 11400000, guid: 4c24205bf1191694f85d1185eb4413a5, type: 2}
   - {fileID: 11400000, guid: 7d8fea9de02b0af4ea9aee7a2095506c, type: 2}
-  levelCosts: 3c0000009900000008010000860100000f020000a20200003e030000e20300008d0400003f050000f8050000b60600007a0700004408000012090000e5090000be0a00009a0b00007b0c0000600d0000490e0000360f0000271000001c110000141200000f1300000e140000111500001616000000000000
+  - {fileID: 11400000, guid: b601e680f08da7e4a93875ba63f4550f, type: 2}
+  - {fileID: 11400000, guid: 995d6ec4094ae5a488585fe1178b9249, type: 2}
+  - {fileID: 11400000, guid: 61d827b7ef54e6d4ea12ed53a950b434, type: 2}
+  - {fileID: 11400000, guid: 6ccd6a1046718a348a7a7fae38487928, type: 2}
+  - {fileID: 11400000, guid: 479dd4fe25e6d8843bcfc32fcc4937c2, type: 2}
+  - {fileID: 11400000, guid: 50e1c4e2199637148b7b2233b050f54c, type: 2}
+  - {fileID: 11400000, guid: 1a31fe3cb4e739a49ae786c756435340, type: 2}
+  - {fileID: 11400000, guid: 4bf728400feb69645a1dd618a57b0cb5, type: 2}
+  - {fileID: 11400000, guid: 88f4c70f142104f44a0e9e06e7ee7ad0, type: 2}
+  - {fileID: 11400000, guid: 4c3a9c354f2dcbc4e883eec9743da636, type: 2}
+  - {fileID: 11400000, guid: c103f247f3e8cd1469c5629ce55d4c54, type: 2}
+  - {fileID: 11400000, guid: d384d40879c9f2c49ad3d90b0bec4f7e, type: 2}
+  - {fileID: 11400000, guid: 6e04c456923c11940a66dcfb9f2cda65, type: 2}
+  - {fileID: 11400000, guid: 6084061041a591b4e9e1818e88533546, type: 2}
+  - {fileID: 11400000, guid: 034c7541f31b48e46b82d3e5a2f32d7f, type: 2}
+  - {fileID: 11400000, guid: c63002ff2981c624ab28043f85c7a1d5, type: 2}
+  - {fileID: 11400000, guid: 7da46452a6baccc4eae05408ec805e10, type: 2}
+  - {fileID: 11400000, guid: c7d47761522963c4892a1386d51a5db4, type: 2}
+  - {fileID: 11400000, guid: a67df48d7f8ba52468ed563d80a3e652, type: 2}
+  - {fileID: 11400000, guid: 4e448613689ceae41ad570fc1df2e13d, type: 2}
+  - {fileID: 11400000, guid: 59f1801c954c76645ba67a46c5ee3bb2, type: 2}
+  - {fileID: 11400000, guid: c84f03415e1465b41af65dfa933fec80, type: 2}
+  - {fileID: 11400000, guid: da89f18a0cc29684491997de927f0edd, type: 2}
+  - {fileID: 11400000, guid: 81ecf7c95b356134ea5cd0b88e3a3d95, type: 2}
+  - {fileID: 11400000, guid: 283349321d9014043a31cb25be60c9ea, type: 2}
+  - {fileID: 11400000, guid: 5d55f6ef803d3b9439c630063f91b4ed, type: 2}
+  - {fileID: 11400000, guid: cae202b1003ad194ebd80058f1e66862, type: 2}
+  - {fileID: 11400000, guid: c1eb06bf85d72b04e87bdc7380ce55a4, type: 2}
+  - {fileID: 11400000, guid: 9351ec44b3914ff4e9bf3fb583896b09, type: 2}
+  - {fileID: 11400000, guid: 02d79d177e30d33499a6d30b4bcc5383, type: 2}
+  - {fileID: 11400000, guid: 8b995f01b79a36e4e9db109cddeff068, type: 2}
+  - {fileID: 11400000, guid: 0362612aac4556f40a99733d4917ea9e, type: 2}
+  - {fileID: 11400000, guid: 5d1092116f381184b87b458ff299943d, type: 2}
+  - {fileID: 11400000, guid: f5f160d4b7369a847abaab358c68e53b, type: 2}
+  - {fileID: 11400000, guid: 6e4c7b27d4887094780f0cb8557dc9f5, type: 2}
+  - {fileID: 11400000, guid: f07986b2da5ae784d99c499b195b5647, type: 2}
+  - {fileID: 11400000, guid: b458b33680bef534ab9089d70a5d15cd, type: 2}
+  - {fileID: 11400000, guid: ee285dabcebe8064fa2c05bf0e111858, type: 2}
+  - {fileID: 11400000, guid: 7ae27037f77405b4e94c25bb9e82a31f, type: 2}
+  - {fileID: 11400000, guid: 8691acd9e23652d4e8760912bb875b45, type: 2}
+  - {fileID: 11400000, guid: 0beb5bc2dd84bee4184a162d8262c785, type: 2}
+  - {fileID: 11400000, guid: 2d5cab698e734f94b8139bb0eb9ee947, type: 2}
+  - {fileID: 11400000, guid: 18465a6dcf9df51458bf87a3385c0225, type: 2}
+  - {fileID: 11400000, guid: 89697b02baeae3b459ee14e2cafa70a4, type: 2}
+  - {fileID: 11400000, guid: 8b02783a08a34ee4681447a8755bf77d, type: 2}
+  - {fileID: 11400000, guid: ca706055cd1567147b8feeaef81bdf34, type: 2}
+  - {fileID: 11400000, guid: ddda46197acaa6e4fba9b10dad1a1b31, type: 2}
+  - {fileID: 11400000, guid: 270dee3577feded4aa795c5bb375ec88, type: 2}
+  - {fileID: 11400000, guid: 902663276292f3a458855affc51f7158, type: 2}
+  - {fileID: 11400000, guid: 34e42af28a1599d46be88f06f636454b, type: 2}
+  - {fileID: 11400000, guid: 488cd84c296068c45bf45a31a2d7f16c, type: 2}
+  - {fileID: 11400000, guid: 7320331d1d2eed04aa9357c670e5baea, type: 2}
+  - {fileID: 11400000, guid: 3ccc0824a5ee16341a8fd3c4f9dc2db0, type: 2}
+  - {fileID: 11400000, guid: 94a86e0dc09bec94cb888c8d25312617, type: 2}
+  - {fileID: 11400000, guid: 1472f3cce26d33841a9f6b02d6a57bac, type: 2}
+  - {fileID: 11400000, guid: 7de858f1cdfd6ab418d71e950d89c12c, type: 2}
+  - {fileID: 11400000, guid: 64487547dbf5b0c4dbfad541a776e785, type: 2}
+  - {fileID: 11400000, guid: b332c96a01644ca4fb9ac99f505fd5e5, type: 2}
+  - {fileID: 11400000, guid: 19592c6365214df4ca336499b38600f6, type: 2}
+  - {fileID: 11400000, guid: aa5369ac8fdc9c740964659ce9cbfa51, type: 2}
+  - {fileID: 11400000, guid: 4e964c970fda2364c9e1c22fd0265a5a, type: 2}
+  - {fileID: 11400000, guid: ec8c4245063ef12418c2e6dc48d4ea18, type: 2}
+  - {fileID: 11400000, guid: aed571bab03c44b42a36405b55ce691c, type: 2}
+  - {fileID: 11400000, guid: 434b0fd5054565240a4b074fc2c10928, type: 2}
+  - {fileID: 11400000, guid: 3e45b9cb53d411c46aae659f062626c7, type: 2}
+  - {fileID: 11400000, guid: 43a996621a12f0147b7da2892342c66b, type: 2}
+  - {fileID: 11400000, guid: de159944eb7197047bd1d7046b0a6f81, type: 2}
+  - {fileID: 11400000, guid: 2a2fdb658627c7f4eabafa4e9bfe1317, type: 2}
+  - {fileID: 11400000, guid: e99f03ac4011d294081ba0c8d8a21873, type: 2}
+  - {fileID: 11400000, guid: 587870727b66c314e870d1892cb58b8f, type: 2}
+  - {fileID: 11400000, guid: 7d8fc3c677f78ab4a8347eda7e5dffab, type: 2}
+  - {fileID: 11400000, guid: 1493242a67468c744b8c8a1290372a8e, type: 2}
+  levelCosts: 3c0000009900000008010000860100000f020000a20200003e030000e20300008d0400003f050000f8050000b60600007a0700004408000012090000e5090000be0a00009a0b00007b0c0000600d0000490e0000360f0000271000001c110000141200000f1300000e1400001115000016160000ac0d0000100e0000740e0000d80e00003c0f0000a00f00000410000068100000cc1000003011000094110000f81100005c120000c01200002413000088130000ec13000050140000b4140000181500007c150000e015000044160000a81600000c17000070170000d4170000381800009c1800000019000000000000
   starFragments: 000000001400000028000000500000008c000000
   starCoins: 00000000f4010000e8030000d0070000a00f0000
   starMultipliers:

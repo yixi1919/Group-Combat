@@ -1,0 +1,86 @@
+[
+  {
+    "name": "U01_ShieldGuard",
+    "size": [
+      1402,
+      1122
+    ],
+    "opaqueBounds": [
+      375,
+      150,
+      1120,
+      1005
+    ],
+    "sha256": "4d898ff23df098156a24506e42e2d16c5f13c3f5ac35689ec35452b415c69730"
+  },
+  {
+    "name": "U02_Rifleman",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaqueBounds": [
+      340,
+      220,
+      1009,
+      1066
+    ],
+    "sha256": "d071834c7fbad716f4c443307c36ff968ec37c9373b678e26838df65963744d9"
+  },
+  {
+    "name": "U03_ArmorBreaker",
+    "size": [
+      1536,
+      1024
+    ],
+    "opaqueBounds": [
+      304,
+      95,
+      1473,
+      935
+    ],
+    "sha256": "b4eeca4c8e5fd0eb9ab10a1c831e3715a37cbbecb27f9d0659f7c923aaf5fd09"
+  },
+  {
+    "name": "U04_GrenadeMech",
+    "size": [
+      1312,
+      1199
+    ],
+    "opaqueBounds": [
+      223,
+      67,
+      1067,
+      1108
+    ],
+    "sha256": "d3bb394dae6bd1f16d972b55f591a0e099cfbd8da84cacfbb905584a20b13a73"
+  },
+  {
+    "name": "U05_Medic",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaqueBounds": [
+      355,
+      275,
+      904,
+      1047
+    ],
+    "sha256": "d580761921d3a607009fe7ddecce88944e7af860f35f6e57f7f15fb118e4e7ad"
+  },
+  {
+    "name": "U06_Engineer",
+    "size": [
+      1402,
+      1122
+    ],
+    "opaqueBounds": [
+      340,
+      98,
+      1255,
+      1044
+    ],
+    "sha256": "5909ef37223c9024e18f6b05619e8de16126aee509296a8d6d712985a94a18cf"
+  }
+]

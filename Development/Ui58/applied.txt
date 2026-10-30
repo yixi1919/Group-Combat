@@ -1,0 +1,1 @@
+Shop fragment names use full-width parentheses for unit, command and enhancement fragments. Updated scene labels: 9

@@ -1,0 +1,328 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "name": "Panel",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE large rectangular dark-navy panel with slightly rounded corners, thick black outer contour, medium-blue metal rim, narrow cyan inner highlight and subtle bottom depth. Blank dark slate-blue interior (high contrast for white text). Front view, exact horizontal and vertical edges, no perspective. Fill nearly entire square canvas with equal 2% transparent margin. Designed for Unity nine-slice scaling: corners and all border details confined to outer 12%, very flat quiet center, no diagonal lines or decorations crossing center. Transparent outside panel."
+    },
+    {
+      "name": "Background",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. Full-bleed portrait 9:16 blue gradient mobile game menu backdrop, deep indigo upper and lower edges, muted medium blue center, very faint sparse tiny geometric squad symbols and soft hexagonal motifs, calm clean center suitable for many UI panels, no borders, no content, no foreground objects.",
+      "transparent": false
+    },
+    {
+      "name": "Inset",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE nine-slice rectangular inset panel, dark slate blue center, thick BLACK outer contour, narrow desaturated blue rim and subtle inward bevel, quiet blank center. Square canvas, equal 2% transparent outer margin, all edge details within outer 12%.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonBlue",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 blank rectangular BLUE button, rounded corners, heavy black outline, simple bright cyan top highlight, cobalt face and darker blue thick bottom lip. All bevel details confined to outer 15%, flat quiet center for white text. No symbols.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonGold",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 blank GOLD YELLOW button, rounded corners, heavy black outline, pale yellow top highlight, golden yellow face, orange thick bottom lip. Subtle low contrast hexagon pattern near left edge only. Outer details confined to 15%, flat clean center for text.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonGreen",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 blank LIME GREEN button, rounded corners, heavy black outline, pale lime top highlight, fresh lime green face and olive green bottom lip. Simple polished cel shading. Flat blank center for white text, edges within 15%.",
+      "transparent": true
+    },
+    {
+      "name": "ButtonDisabled",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 blank disabled button, rounded corners, heavy black outline, muted steel blue-gray face, soft gray top highlight and deep slate bottom lip. Flat quiet center, edges within 15%, no lock symbol.",
+      "transparent": true
+    },
+    {
+      "name": "TabIdle",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE square bottom navigation tab tile, dark indigo blue face, thick black outer contour, rounded upper corners, simple beveled border with desaturated blue rim, subtly lighter top edge, clean center for a large icon and text, equal 2% transparent margin.",
+      "transparent": true
+    },
+    {
+      "name": "TabSelected",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE portrait 3:4 selected navigation tab tile, golden yellow face, thick black contour, slightly rounded upper corners, light gold inner highlight and orange bottom edge, quiet blank center reserved for a large icon and text. No symbols. Equal 2% transparent margin, nine-slice edge design.",
+      "transparent": true
+    },
+    {
+      "name": "CardCommon",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE square nine-slice collectible card panel for COMMON BLUE rarity: thick black outer outline, strong cyan blue broad rim and paler blue inset line, simple subtle circuitry along edges only, dark navy center for white text and separate icons. Flat centered front view, 2% transparent margin, border details within outer 12%, no badge, text or portrait.",
+      "transparent": true
+    },
+    {
+      "name": "CardRare",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE square nine-slice collectible card panel for RARE PURPLE rarity: thick black outer outline, vivid violet broad rim and pale lavender inset line, simple subtle angular circuitry along edges only, dark navy center for white text and separate icons. Flat centered front view, 2% transparent margin, border details within outer 12%, no badge, text or portrait.",
+      "transparent": true
+    },
+    {
+      "name": "CardLegendary",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE square nine-slice collectible card panel for LEGENDARY GOLD rarity: thick black outer outline, golden yellow broad rim and pale yellow inset line, small sturdy corner bevels, dark navy center for white text and separate icons. Flat centered front view, 2% transparent margin, border details within outer 12%, no badge, crown, text or portrait.",
+      "transparent": true
+    },
+    {
+      "name": "HudBar",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 dark navy resource or HUD bar, slightly rounded corners, thick black contour, narrow muted blue-gray beveled top rim, quiet very dark indigo center, neat lower dark lip. No icons or text. Equal transparent margins, nine-slice.",
+      "transparent": true
+    },
+    {
+      "name": "ProgressTrack",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 empty progress bar track, dark charcoal navy recessed center, thick black border and narrow blue-gray inner bevel, rounded corners, flat front view. No fill, symbols or text. Nine-slice outer 15% borders, transparent outside.",
+      "transparent": true
+    },
+    {
+      "name": "ProgressFill",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 solid bright CYAN progress meter fill sprite, rectangular with softly rounded corners, a narrow pale cyan highlight along upper edge and deep teal lower lip, no thick border, center flat and saturated. No symbols, text or numeric values. Transparent outside, nine-slice.",
+      "transparent": true
+    },
+    {
+      "name": "SliderHandle",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE compact square slider knob, chunky rounded rectangle, ivory-white face, blue-gray lower bevel, thick black contour, small central cyan inset, polished simple cel shading, frontal view. No text, equal 10% transparent margins.",
+      "transparent": true
+    },
+    {
+      "name": "Divider",
+      "folder": "Skins",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE wide 3:1 decorative section separator horizontal banner, very dark navy center, thick black outline, narrow blue rim, small simple cyan diamond shapes at left and right ends, empty dark center to overlay a section heading. Nine-slice ends confined to outer 15%, no text.",
+      "transparent": true
+    },
+    {
+      "name": "SupplyChest",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a blue and yellow metal reward chest with a gold lock. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Coins",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a thick golden coin with a simple star emboss. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Diamonds",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one large faceted bright cyan diamond. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Research",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a compact blue gear with yellow wrench. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Tasks",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a yellow clipboard with a large green check mark. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Expedition",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a folded expedition map with a red destination pin. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Enhancement",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a green upward arrow on a compact blue upgrade chip. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Command",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: three overlapping command cards with a yellow lightning symbol. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Unit",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a simple blue armored helmet with cyan visor. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Attack",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: two chunky crossed rifles with orange highlights. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Defense",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a stout blue shield with a bright silver central plate. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Population",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: three simplified blue helmets grouped together with a green plus. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Slots",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: two stacked blue card slots with a yellow plus. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Codex",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a dark blue military field manual with a small cyan insect silhouette. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Stamina",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one vivid lime green lightning bolt. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Heal",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a chunky white medical case with a large green cross. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Target",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a bold red target reticle with a small yellow center. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Blast",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a single orange grenade with a little stylized orange burst behind it. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Frost",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one large icy blue snowflake. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Fusion",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: two small blue units merging into a large golden upward chevron. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Flag",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a red rally flag on a stout yellow pole. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Repair",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one crossed yellow wrench and silver screwdriver. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Skull",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one bold white mechanical skull with a red warning glow. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Chain",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: two heavy interlocked metallic blue chain links. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Rage",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one chunky red armored fist punching forward with small yellow impact spikes. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Scope",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one compact purple sniper scope with a cyan glass lens. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Pulse",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a red heart crossed by a vivid green healing pulse. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Core",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a blue protective energy core wrapped in a thick golden shield ring. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Settings",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one white gear with a blue center. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Trophy",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one golden trophy cup with tiny blue accents. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "AdTicket",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: two blue video tickets with a white play triangle. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Fragment",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one large gold-edged blue jigsaw puzzle fragment. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "ChestClosed",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a compact blue gold reward chest CLOSED, clearly shut lid and front lock. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "ChestReady",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a compact blue gold reward chest AVAILABLE TO CLAIM, lid ajar and a bright golden gleam above it. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "ChestOpen",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a compact blue gold reward chest ALREADY OPENED, open lid and empty interior, no gleam. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Sweep",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: a yellow lightning bolt across a compact blue fast-forward arrow. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    },
+    {
+      "name": "Syringe",
+      "folder": "Icons",
+      "prompt": "Use case: stylized-concept. Production transparent UI sprite for an original colorful commercial mobile squad game. Inspired by reference only in broad visual language: thick clean black outlines, simple cel shading, glossy bevel, bold readable shape, blue/cyan and warm gold accents. No text, letters, numbers, logos, watermark, characters, scenery or extra props. ONE inventory icon: one chunky green stimulant syringe pointing upper-right, white barrel and bright emerald liquid. Original flat 2D cartoon cel shaded icon, bold black contour, 2-3 clean tones per material, minimal bright highlights, simplified and readable at 48px. Centered square canvas, object fills 80%, generous clear alpha margin. Transparent background. No tile, frame, shadow plane, text or extra items.",
+      "transparent": true
+    }
+  ]
+}

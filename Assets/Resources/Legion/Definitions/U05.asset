@@ -30,3 +30,4 @@ MonoBehaviour:
   healing: 13.5
   population: 1
   aoeLimit: 1
+  visualScale: 1

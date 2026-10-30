@@ -33,3 +33,7 @@ sysinfo.txt
 *.jks
 .DS_Store
 Thumbs.db
+**/node_modules/
+**/__pycache__/
+Development/Balance/ImportBackups/
+~$*.xlsx

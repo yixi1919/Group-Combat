@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "C:/Users/yixi/Desktop/新建文件夹/exec-9603835a-ef7e-48e2-88b7-2f8f211e7f08.png",
+  "output": "Assets/Resources/Art/Ui44",
+  "assets": [
+    {
+      "name": "TaskChallenge",
+      "transparent": false,
+      "prompt": "Wide 4:1 mobile cartoon squad game UI banner, matching attached reference daily challenge banner. Flat orange and golden yellow background with simple yellow angular burst on LEFT. In LEFT 38 percent only: three very simple chibi helmeted sci-fi soldiers with thick BLACK contours, white and green medic, larger central red shield soldier with red flag behind, blue rifle soldier. Characters grounded at bottom edge, simplified flat colorful shapes. RIGHT 62 percent must be plain warm golden-orange empty space for editable title and buttons in Unity. NO text, digits, logos, borders, UI controls, coins or diamonds. Full bleed banner illustration."
+    },
+    {
+      "name": "TaskRibbon",
+      "transparent": true,
+      "prompt": "Single isolated horizontal 5:1 flat peach-cream PAPER RIBBON for a simple cartoon mobile game section title. Completely solid opaque warm light tan fill (#E8C391), thick black outer contour, straight left end with rounded corners, slanted right cut. One small darker tan fold on right, no gradients, no texture, no writing, no words, no holes. Transparent OUTSIDE only. Broad entirely opaque plain center for editable text."
+    },
+    {
+      "name": "ActivityChest",
+      "transparent": true,
+      "prompt": "Single isolated small gold reward chest icon matching the attached game's daily activity chest row. Straight frontal view. Bright yellow gold lid and body, chunky light silver-gray horizontal band and two vertical bands, thick pure BLACK contour. Closed chest, small orange rectangular clasp in center. Flat simple 2-tone cel shading, very legible at 48px. NO padlock, keyhole, checkmark, star, red dot, particles, glow or surrounding badge. Transparent background. Entire chest face opaque."
+    },
+    {
+      "name": "ChestGlow",
+      "transparent": true,
+      "prompt": "Single isolated golden radiant HALO sprite for a claimable game treasure chest. Alternating long and short warm yellow angular sunburst rays around a bright golden center, soft transparent outer fade, luminous cartoon reward effect, clean simplified design. Symmetric round radial silhouette. NO chest, objects, text, UI frame, sparkles outside halo, black background or border. True transparent background; rays glow yellow, fade to transparent at edge. Designed as an additive-looking UI sprite behind a small treasure chest."
+    }
+  ]
+}

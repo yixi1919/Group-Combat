@@ -1,0 +1,30 @@
+{
+  "fullEditModeRun": {
+    "total": 149,
+    "passed": 148,
+    "failed": 1,
+    "failure": "Old repair test expected 30%, updated to requested 15%"
+  },
+  "afterUpdatingObsoleteExpectation": {
+    "groups": [
+      "LegionRulesTests",
+      "ResearchCommand046Tests"
+    ],
+    "total": 37,
+    "passed": 37,
+    "failed": 0
+  },
+  "targetedFirstRun": {
+    "total": 56,
+    "passed": 56,
+    "failed": 0
+  },
+  "uiPreviews": [
+    "research",
+    "units",
+    "commands",
+    "choices"
+  ],
+  "isolatedResearchPurchases": "passed",
+  "playerSavesAccessed": false
+}

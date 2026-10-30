@@ -1,0 +1,312 @@
+{
+  "units": [
+    {
+      "name": "B01_CorrosiveHive",
+      "visibleHeight": 1.1210526315789475,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/B01_CorrosiveHive.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/B01_CorrosiveHive.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            16,
+            92,
+            1239,
+            1185
+          ],
+          "previousGuid": "a46a1568dcfce604793874e777829287",
+          "sha256": "6e1e5ac99f95653215a767368573f194b376e3968018cfb9b86a08778f8773ac",
+          "blackFraction": 0.07506732746082055,
+          "accentFraction": 0.02327617136383328
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/B01_CorrosiveHive.png",
+          "destination": "Assets/Resources/Art/Slice01/B01_CorrosiveHive.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            15,
+            12,
+            1522,
+            1009
+          ],
+          "previousGuid": "5b6c43254ed76bf4daa71f84067c41ed",
+          "sha256": "e9d19ef7d3f8d12ca0d3a1190e457bd70a6d6d7b779e16f9c19062390a571a6c",
+          "blackFraction": 0.03347693125574275,
+          "accentFraction": 0.007400553859444428
+        }
+      }
+    },
+    {
+      "name": "B02_IronWarlord",
+      "visibleHeight": 1.3824561403508773,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/B02_IronWarlord.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/B02_IronWarlord.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            35,
+            46,
+            1240,
+            1212
+          ],
+          "previousGuid": "4ec6611be93bc6b40938efc70a25b32a",
+          "sha256": "484aa539fcc4059230600cabebf26838520a425910633d129691b1336290c0f0",
+          "blackFraction": 0.1500808135709586,
+          "accentFraction": 0.003636610693137283
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/B02_IronWarlord.png",
+          "destination": "Assets/Resources/Art/Slice01/B02_IronWarlord.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            12,
+            6,
+            1302,
+            1190
+          ],
+          "previousGuid": null,
+          "sha256": "5506a5e01f1f24a405f599289d2728c1a223ec8983c4d0d8feb6d7194e9db16d",
+          "blackFraction": 0.11550107649785932,
+          "accentFraction": 0.00516620437201007
+        }
+      }
+    },
+    {
+      "name": "E01_Crawler",
+      "visibleHeight": 0.4473684210526316,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E01_Crawler.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E01_Crawler.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            54,
+            279,
+            1209,
+            1004
+          ],
+          "previousGuid": "000cedb09f5bec94382c3c50a68ad6b2",
+          "sha256": "3e41d421553c8a0d050468ce553c00909377ded63ecd73009ec5a7fb10e00909",
+          "blackFraction": 0.14408115509726527,
+          "accentFraction": 0.002355452125949831
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E01_Crawler.png",
+          "destination": "Assets/Resources/Art/Slice01/E01_Crawler.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            37,
+            76,
+            1500,
+            946
+          ],
+          "previousGuid": "615b6e64cc738554c8d34f33d911decc",
+          "sha256": "ee4384e230d52985600e5e42de3f360ec1db44bc9c4f3808d7d16b9666dd3b6b",
+          "blackFraction": 0.09195870822355885,
+          "accentFraction": 0.0007539228844592467
+        }
+      }
+    },
+    {
+      "name": "E02_IronShell",
+      "visibleHeight": 0.49521531100478466,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E02_IronShell.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E02_IronShell.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            29,
+            258,
+            1233,
+            1018
+          ],
+          "previousGuid": "fd691ba3d7bcb9443b677035cecf2cba",
+          "sha256": "e4f7e1d25d340d76c45ec6622167b53194fbf3143013ab61797e428eefb1dda3",
+          "blackFraction": 0.1365877683682406,
+          "accentFraction": 0.003041331056646947
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E02_IronShell.png",
+          "destination": "Assets/Resources/Art/Slice01/E02_IronShell.png",
+          "width": 1402,
+          "height": 1122,
+          "opaqueBounds": [
+            38,
+            164,
+            1380,
+            983
+          ],
+          "previousGuid": "b12760c6eab02a445b97a1c695adc028",
+          "sha256": "d43e97b1d7c884ac8513857fb6d27e47834ff09853f313cf38da2cf25011cce1",
+          "blackFraction": 0.09107328700439789,
+          "accentFraction": 0.002736092926444422
+        }
+      }
+    },
+    {
+      "name": "E03_Stinger",
+      "visibleHeight": 0.6658692185007975,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E03_Stinger.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E03_Stinger.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            225,
+            20,
+            1148,
+            1230
+          ],
+          "previousGuid": "7cf0d91a23c04b04caec0100710566b6",
+          "sha256": "b96a9bf72812beac4665910425d46984ca29dcffccc072da98613b68a4b8d051",
+          "blackFraction": 0.14351859346921594,
+          "accentFraction": 0.0023272191552396833
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E03_Stinger.png",
+          "destination": "Assets/Resources/Art/Slice01/E03_Stinger.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            52,
+            8,
+            1283,
+            1189
+          ],
+          "previousGuid": "e5f8c9bcf9190d149b21f594ced91995",
+          "sha256": "1b2cde73bd2edff936bc6debe41eba1eae1ede64db105e75d53a05f765f79094",
+          "blackFraction": 0.09406043814296366,
+          "accentFraction": 0.005668505514777341
+        }
+      }
+    },
+    {
+      "name": "E04_ToxicBomber",
+      "visibleHeight": 0.5486443381180224,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E04_ToxicBomber.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E04_ToxicBomber.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            123,
+            144,
+            1175,
+            1174
+          ],
+          "previousGuid": "5cee0d9f17abc8c48a4c26ad508d810b",
+          "sha256": "083f4c95883f19252aac40253c2557ae2b91d689d738a4fbc24a0003e41b8f3f",
+          "blackFraction": 0.13181810431550411,
+          "accentFraction": 0.1017084690276049
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E04_ToxicBomber.png",
+          "destination": "Assets/Resources/Art/Slice01/E04_ToxicBomber.png",
+          "width": 1402,
+          "height": 1122,
+          "opaqueBounds": [
+            26,
+            30,
+            1385,
+            1099
+          ],
+          "previousGuid": "45f003ceae6bd0743904c36eefee26f7",
+          "sha256": "3b58a4449e2023c2948650ba09db05a22a4e5eeaaa14665d7e71950d5a9f8f16",
+          "blackFraction": 0.04488866747642,
+          "accentFraction": 0.052561636694665646
+        }
+      }
+    },
+    {
+      "name": "E05_ShieldDrone",
+      "visibleHeight": 0.6658692185007975,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E05_ShieldDrone.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E05_ShieldDrone.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            169,
+            93,
+            1145,
+            1152
+          ],
+          "previousGuid": "813f48ed57371874191476aa1b6d2e77",
+          "sha256": "fa0a4d4fb6d4b8826b012b2bed78ebfe796fffe4c6914f489b1663950dc2b287",
+          "blackFraction": 0.09708571028519179,
+          "accentFraction": 0.034955777557614344
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E05_ShieldDrone.png",
+          "destination": "Assets/Resources/Art/Slice01/E05_ShieldDrone.png",
+          "width": 1312,
+          "height": 1199,
+          "opaqueBounds": [
+            45,
+            16,
+            1272,
+            1183
+          ],
+          "previousGuid": "1ea897a81daba514180d9ef8163fcc69",
+          "sha256": "981c1a6fd25f07522e5607322a0b47fc95ac190e9fc78fd936ae884b71d049e8",
+          "blackFraction": 0.07962382546119874,
+          "accentFraction": 0.035377092587641455
+        }
+      }
+    },
+    {
+      "name": "E06_SiegeBeast",
+      "visibleHeight": 0.7128906250000001,
+      "images": {
+        "Field": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Field/E06_SiegeBeast.png",
+          "destination": "Assets/Resources/Art/FieldScifi02/E06_SiegeBeast.png",
+          "width": 1254,
+          "height": 1254,
+          "opaqueBounds": [
+            24,
+            148,
+            1226,
+            1102
+          ],
+          "previousGuid": "947dd1f9a2fdcdc408cb4882ea7f680a",
+          "sha256": "decbd1f173d8ab7984b314ac44d888a2bd59cbca2f5b86075e783d30aa9e0dbc",
+          "blackFraction": 0.11969993868939567,
+          "accentFraction": 0.0035809600519336885
+        },
+        "Portrait": {
+          "source": "ArtProduction/EnemyIndustrial09/Final/Portrait/E06_SiegeBeast.png",
+          "destination": "Assets/Resources/Art/Slice01/E06_SiegeBeast.png",
+          "width": 1536,
+          "height": 1024,
+          "opaqueBounds": [
+            23,
+            87,
+            1517,
+            944
+          ],
+          "previousGuid": null,
+          "sha256": "646298ecaf9ad0284d85df637e0af27ba4e59124dbfb94cecae91c87a47eb80d",
+          "blackFraction": 0.10313017023045015,
+          "accentFraction": 0.0024359708206242044
+        }
+      }
+    }
+  ],
+  "transparent": true,
+  "pixelEdits": false,
+  "unchangedBalance": true,
+  "unchangedAllies": true
+}
