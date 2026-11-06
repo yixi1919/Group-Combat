@@ -1,0 +1,14 @@
+test_activating_blank_row_reports_specific_required_field (__main__.DecoderTests.test_activating_blank_row_reports_specific_required_field) ... ok
+test_blank_status_does_not_silently_drop_a_nonempty_row (__main__.DecoderTests.test_blank_status_does_not_silently_drop_a_nonempty_row) ... ok
+test_complete_fixture_exports_six_enemy_weights_and_decoder_envelope (__main__.DecoderTests.test_complete_fixture_exports_six_enemy_weights_and_decoder_envelope) ... ok
+test_draft_enemy_cannot_silently_get_spawn_weight (__main__.DecoderTests.test_draft_enemy_cannot_silently_get_spawn_weight) ... ok
+test_duplicate_unit_id_is_rejected (__main__.DecoderTests.test_duplicate_unit_id_is_rejected) ... ok
+test_iron_fist_exports_twenty_percent_and_twelve_seconds (__main__.DecoderTests.test_iron_fist_exports_twenty_percent_and_twelve_seconds) ... ok
+test_missing_art_is_rejected_before_export (__main__.DecoderTests.test_missing_art_is_rejected_before_export) ... ok
+test_real_xlsx_round_trips_current_so_values (__main__.DecoderTests.test_real_xlsx_round_trips_current_so_values) ... ok
+test_zero_hp_is_not_treated_as_missing_or_valid (__main__.DecoderTests.test_zero_hp_is_not_treated_as_missing_or_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.478s
+
+OK

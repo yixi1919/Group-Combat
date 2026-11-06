@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1266972771163832544
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5963714797872289629}
+  m_Layer: 0
+  m_Name: FirePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5963714797872289629
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266972771163832544}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.26008934, y: 0.26600716, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1205384991764331711}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2808535382313359200
 GameObject:
   m_ObjectHideFlags: 0
@@ -55,6 +86,7 @@ MonoBehaviour:
   health: {fileID: 207861165964796781}
   shield: {fileID: 7650682715880095771}
   tierMarker: {fileID: 6051254089111738678}
+  firePoint: {fileID: 5963714797872289629}
   shadow: {fileID: 5745524499939470050}
   tierOutline: {fileID: 1751047002502354184}
   healthOutline: {fileID: 7595724596448381481}
@@ -63,6 +95,7 @@ MonoBehaviour:
   - {fileID: 2180469681987304561}
   - {fileID: 8435883289678783173}
   - {fileID: 6096029414320826242}
+  healthTopOverride: 0
 --- !u!1 &3731685685999365146
 GameObject:
   m_ObjectHideFlags: 0
@@ -882,7 +915,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 5963714797872289629}
   m_Father: {fileID: 9070639134703586397}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6153035724691360629

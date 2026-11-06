@@ -21,7 +21,7 @@ MonoBehaviour:
   damageType: 1
   heavy: 1
   mechanical: 1
-  hp: 20800
+  hp: 6864
   attack: 25
   interval: 1
   range: 1.2
@@ -30,7 +30,7 @@ MonoBehaviour:
   healing: 0
   population: 0
   aoeLimit: 1
-  visualScale: 2
+  visualScale: 1.4
   spawnCount: 1
   threat: 0
   experience: 50

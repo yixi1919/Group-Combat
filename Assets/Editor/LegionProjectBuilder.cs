@@ -68,7 +68,7 @@ public static class LegionProjectBuilder
         LegionConfigRepository.Validate(config);EditorUtility.SetDirty(config);
         var catalog=Asset<LevelCatalog>("Assets/Resources/LevelCatalog.asset");catalog.chapters=new List<LevelCatalog.ChapterDefinition>();for(int i=0;i<ProgressionRules.ChapterCount;i++){var chapter=new LevelCatalog.ChapterDefinition{chapterId="chapter-"+(i+1),displayNameKey=ProgressionRules.ChapterNames[i],sceneName="GamePlay"};foreach(var stage in config.stages)if(stage.index/8==i)chapter.levels.Add(new LevelCatalog.LevelDefinition{levelId=stage.id,displayNameKey=stage.displayName,unlockedByDefault=stage.index==0});catalog.chapters.Add(chapter);}EditorUtility.SetDirty(catalog);
         AssetDatabase.DeleteAsset(Root+"/Definitions/C07.asset");
-        var white=CreateWhite();CreatePrefabs(config,white);if(rebuildScenes)CreateAudio();AssetDatabase.SaveAssets();if(rebuildScenes)BuildScenes();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
+        var white=CreateWhite();CreatePrefabs(config,white,!rebuildScenes);if(rebuildScenes)CreateAudio();AssetDatabase.SaveAssets();if(rebuildScenes)BuildScenes();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
         Debug.Log("Legion content ready: "+config.units.Length+" unit prefabs, "+config.cards.Length+" cards, 20 waves, 8 stages; balance "+config.balanceVersion+" / "+config.contentHash);
     }
     private static T Asset<T>(string path)where T:ScriptableObject
@@ -94,12 +94,13 @@ public static class LegionProjectBuilder
         }
         mesh.vertices=vertices;mesh.colors=colors;mesh.triangles=triangles;mesh.RecalculateBounds();EditorUtility.SetDirty(mesh);return mesh;
     }
-    private static void CreatePrefabs(LegionGameConfig config,Sprite white)
+    private static void CreatePrefabs(LegionGameConfig config,Sprite white,bool preserveExisting=false)
     {
         var shadowMesh=CreateFootShadow();string shadowPath=Root+"/Effects/FootShadow.mat";var shadowMaterial=AssetDatabase.LoadAssetAtPath<Material>(shadowPath);
         if(shadowMaterial==null){shadowMaterial=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(shadowMaterial,shadowPath);}shadowMaterial.mainTexture=white.texture;shadowMaterial.color=Color.white;EditorUtility.SetDirty(shadowMaterial);
         foreach(var d in config.units)
         {
+            if(preserveExisting&&File.Exists("Assets/Resources/"+d.prefabKey+".prefab"))continue;
             var root=new GameObject(d.id+"_"+d.displayName);var view=root.AddComponent<LegionUnitView>();var body=new GameObject("Body");body.transform.SetParent(root.transform,false);view.body=body.AddComponent<SpriteRenderer>();view.body.sprite=(d.kind>=UnitKind.SoftLarva?Enemy66Art.Creature(d.id):AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/"+d.spriteKey+".png"));
             if(view.body.sprite==null)throw new InvalidDataException("Missing art "+d.spriteKey);var flash=AssetDatabase.LoadAssetAtPath<Material>(Root+"/Effects/HitFlash.mat");if(flash!=null)view.body.sharedMaterial=flash;float height=d.IsBoss?2.2f:1;body.transform.localScale=Vector3.one*(d.kind>=UnitKind.SoftLarva?1/view.body.sprite.bounds.size.y:FieldScifiArtImporter.BodyScale(d.spriteKey,view.body.sprite,d.IsBoss));
             var shade=new GameObject("FootShadow");shade.transform.SetParent(root.transform,false);shade.transform.localScale=Vector3.one*(d.IsBoss?2.2f:1);
@@ -107,6 +108,7 @@ public static class LegionProjectBuilder
             view.health=Bar(root,"Health",white,new Vector3(0,height+0.15f,0),new Color(0.4f,0.7f,0.6f));view.shield=Bar(root,"Shield",white,new Vector3(0,height+0.24f,0),Color.cyan);view.tierMarker=Bar(root,"FusionTier",white,new Vector3(0,height+.4f,0),Color.white);view.tierMarker.transform.localRotation=Quaternion.Euler(0,0,45);
             PrefabUtility.SaveAsPrefabAsset(root,"Assets/Resources/"+d.prefabKey+".prefab");UnityEngine.Object.DestroyImmediate(root);
         }
+        if(preserveExisting&&File.Exists(Root+"/Effects/Effect.prefab"))return;
         var effect=new GameObject("Effect");var ev=effect.AddComponent<LegionEffectView>();ev.sprite=effect.AddComponent<SpriteRenderer>();ev.sprite.sprite=white;ev.sprite.sortingOrder=26000;
         ev.line=effect.AddComponent<LineRenderer>();ev.line.useWorldSpace=true;ev.line.widthMultiplier=0.055f;ev.line.numCapVertices=2;ev.line.sortingOrder=25000;
         string materialPath=Root+"/Effects/Warning.mat";var material=AssetDatabase.LoadAssetAtPath<Material>(materialPath);if(material==null){material=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(material,materialPath);}ev.line.sharedMaterial=material;PrefabUtility.SaveAsPrefabAsset(effect,Root+"/Effects/Effect.prefab");UnityEngine.Object.DestroyImmediate(effect);

@@ -4,6 +4,14 @@ namespace Legion
     public sealed class LegionUnitView:MonoBehaviour,IPoolable
     {
         public SpriteRenderer body,health,shield,tierMarker;
+        [Tooltip("Move this child in the prefab to position projectiles. Author for right-facing; X mirrors automatically.")]public Transform firePoint;
+        public Vector2 FireOrigin(UnitRuntime source)
+        {
+            if(firePoint==null||body==null)return source.position;
+            var local=body.transform.InverseTransformPoint(firePoint.position);
+            if(source.direction.x<-.001f||(Mathf.Abs(source.direction.x)<=.001f&&body.flipX))local.x=-local.x;
+            return source.position+(Vector2)(body.transform.TransformPoint(local)-transform.position);
+        }
         public MeshRenderer shadow;
         private UnitRuntime unit;private int generation;
         private Vector3 bodyRestScale,bodyRestPosition,shadowRestScale;private bool poseCached;
@@ -24,6 +32,7 @@ namespace Legion
             if(!poseCached){bodyRestScale=body.transform.localScale;bodyRestPosition=body.transform.localPosition;shadowRestScale=shadow!=null?shadow.transform.localScale:Vector3.one;poseCached=true;}
             body.transform.localScale=bodyRestScale;body.transform.localPosition=bodyRestPosition;
         }
+        void OnDrawGizmosSelected(){if(firePoint==null)return;Gizmos.color=Color.yellow;Gizmos.DrawWireSphere(unit!=null?(Vector3)FireOrigin(unit):firePoint.position,.06f);}
         public float healthTopOverride;
         public void Bind(UnitRuntime value){RestoreBodyPose();body.flipX=false;unit=value;generation=value.generation;gaitPhase=value.entityId*2.399963f%(Mathf.PI*2);hasRenderTime=false;transform.localScale=Vector3.one*value.VisualScale;}
         public void Present(float alpha,float time,float sortOriginY=0,Vector2 squadVelocity=default(Vector2))
@@ -51,8 +60,9 @@ namespace Legion
                 if(Mathf.Abs(unit.direction.x)>.001f)body.flipX=unit.direction.x<0;
             }
             else body.flipX=unit.targetSlot>=0&&(unit.definition.kind>=UnitKind.SoftLarva?unit.direction.x>0:unit.direction.x<0);
-            if(flash==null)flash=new MaterialPropertyBlock();body.GetPropertyBlock(flash);flash.SetTexture("_MainTex",body.sprite.texture);flash.SetColor("_FlashColor",unit.IsEnemy?Color.white:new Color(1,.08f,.06f,1));flash.SetFloat("_Flash",unit.Alive&&unit.lastDamageTime>0&&time-unit.lastDamageTime<(unit.IsEnemy?.1f:.05f)?1:0);body.SetPropertyBlock(flash);
+            if(flash==null)flash=new MaterialPropertyBlock();body.GetPropertyBlock(flash);flash.SetTexture("_MainTex",body.sprite.texture);flash.SetColor("_FlashColor",unit.IsEnemy?Color.white:new Color(1,.08f,.06f,1));flash.SetFloat("_Flash",unit.Alive&&unit.lastDamageTime>0&&time-unit.lastDamageTime<(unit.IsBoss?.05f:unit.IsEnemy?.1f:.05f)?1:0);body.SetPropertyBlock(flash);
             body.color=unit.frozenUntil>time?new Color(0.48f,0.71f,0.78f):unit.isDecoy?new Color(0.45f,0.8f,0.8f,0.65f):unit.isElite?new Color(1,.86f,.65f):Color.white;
+            if(unit.frozenUntil<=time&&CampaignProgression.VariantChapter(unit.definition.id)>0)body.color*=CampaignProgression.VariantColor(unit.definition.id);
             float healthFraction=Mathf.Clamp01(unit.hp/unit.maxHp);
             health.transform.localScale=new Vector3(healthFraction*(unit.IsEnemy?(unit.IsBoss?1.6f:.45f)/unit.VisualScale:.35f),unit.IsEnemy?(unit.IsBoss?.10f:.04f)/unit.VisualScale:.0275f,1);health.color=unit.IsEnemy?new Color(1,.22f,.18f):healthFraction>=.5f?Color.Lerp(new Color(1,.9f,.05f),new Color(.1f,.9f,.25f),(healthFraction-.5f)*2):Color.Lerp(new Color(1,.08f,.06f),new Color(1,.9f,.05f),healthFraction*2);health.sortingOrder=unit.IsEnemy?30000:body.sortingOrder+1;health.enabled=unit.hp>0&&(unit.IsBoss||unit.hp<unit.maxHp);
             // Hide temporary-shield indicators on every unit; shield absorption stays in combat logic.

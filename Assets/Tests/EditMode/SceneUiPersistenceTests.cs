@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using System.Reflection;
 using Legion;
@@ -65,7 +65,7 @@ public sealed class SceneUiPersistenceTests
     }
     [Test]public void RebindingAnUpgradeNeverAccumulatesPurchaseCallbacks()
     {
-        Bind();for(int i=0;i<6;i++)Draw(2);int coins=profile.coins;ui.Root.Find("Content/武器升级").GetComponentInChildren<Button>().onClick.Invoke();Assert.AreEqual(1,profile.technology);Assert.AreEqual(coins-5000,profile.coins);
+        Bind();for(int i=0;i<6;i++)Draw(2);int price=meta.TechnologyCost;int coins=profile.coins;ui.Root.Find("Content/武器升级").GetComponentInChildren<Button>().onClick.Invoke();Assert.AreEqual(1,profile.technology);Assert.AreEqual(coins-price,profile.coins);
     }
     [Test]public void RewardListExpandsFromSceneTemplateAndBindsEveryKind()
     {
@@ -100,9 +100,9 @@ public sealed class SceneUiPersistenceTests
     {
         profile.discovered.AddRange(new[]{"E01","E02","E03","E04","E05","B02"});Bind();Draw(2);Call(controller,"ShowCodex");ui.Flush();var book=ui.Root.Find("LegionCodexList").GetComponent<Ui56Codex>();Assert.AreEqual(12,book.entries.Length);Assert.IsTrue(book.entries.All(e=>e.button.gameObject.activeSelf));Assert.That(book.found.text,Does.Contain("6"));
         var crawler=book.entries.First(e=>e.definition.id=="E01");Assert.That(AssetDatabase.GetAssetPath(crawler.art.sprite),Does.Contain("Art/Codex56/Enemies/E01_Crawler.png"));Assert.GreaterOrEqual(crawler.art.sprite.texture.width,512);Assert.True(crawler.button.interactable);var unknown=book.entries.First(e=>e.definition.id=="E06");Assert.False(unknown.button.interactable);Assert.AreEqual("未发现",unknown.title.text);Assert.True(unknown.question.gameObject.activeSelf);Assert.False(unknown.boss.activeSelf);
-        var boss=book.entries.First(e=>e.definition.id=="B02");Assert.True(boss.boss.activeSelf);Assert.That(AssetDatabase.GetAssetPath(boss.art.sprite),Does.Contain("Art/Boss82/B02.png"));crawler.button.onClick.Invoke();ui.Flush();var detail=ui.Root.Find("LegionCodex").GetComponent<Ui56Codex>();Assert.AreEqual("E01",detail.selectedId);Assert.AreEqual("低",detail.health.text);Assert.AreEqual("无甲",detail.armor.text);Assert.AreEqual("中等",detail.attack.text);Assert.AreEqual("快",detail.speed.text);Assert.AreEqual(crawler.art.sprite,detail.portrait.sprite);
+        Assert.NotNull(book.nextPage);book.nextPage.onClick.Invoke();book.nextPage.onClick.Invoke();var boss=book.entries.First(e=>e.definition!=null&&e.definition.id=="B02");Assert.True(boss.boss.activeSelf);Assert.That(AssetDatabase.GetAssetPath(boss.art.sprite),Does.Contain("Art/Boss82/B02.png"));book.previousPage.onClick.Invoke();book.previousPage.onClick.Invoke();crawler.button.onClick.Invoke();ui.Flush();var detail=ui.Root.Find("LegionCodex").GetComponent<Ui56Codex>();Assert.AreEqual("E01",detail.selectedId);Assert.AreEqual("低",detail.health.text);Assert.AreEqual("无甲",detail.armor.text);Assert.AreEqual("中等",detail.attack.text);Assert.AreEqual("快",detail.speed.text);Assert.AreEqual(crawler.art.sprite,detail.portrait.sprite);
         for(int i=0;i<5;i++)detail.transform.Find("CodexNext").GetComponent<Button>().onClick.Invoke();ui.Flush();Assert.AreEqual("E06",detail.selectedId);Assert.False(detail.portrait.enabled);Assert.True(detail.unknown.activeSelf);Assert.AreEqual("—",detail.health.text);Assert.AreEqual("未发现",detail.enemyName.text);
-        for(int i=0;i<6;i++)detail.transform.Find("CodexNext").GetComponent<Button>().onClick.Invoke();ui.Flush();Assert.AreEqual("B02",detail.selectedId);Assert.True(detail.portrait.enabled);Assert.True(detail.bossTag.activeSelf);detail.transform.Find("CodexNext").GetComponent<Button>().onClick.Invoke();ui.Flush();Assert.AreEqual("E01",detail.selectedId);
+        for(int i=6;i<Resources.Load<LegionGameConfig>("Legion/GameConfig").units.Count(u=>u.IsEnemy);i++)detail.transform.Find("CodexNext").GetComponent<Button>().onClick.Invoke();ui.Flush();Assert.AreEqual("B02",detail.selectedId);Assert.True(detail.portrait.enabled);Assert.True(detail.bossTag.activeSelf);detail.transform.Find("CodexNext").GetComponent<Button>().onClick.Invoke();ui.Flush();Assert.AreEqual("E01",detail.selectedId);
     }
     [Test]public void CodexNavigationClosesBothLayersAndReturnsToRequestedHomePage()
     {

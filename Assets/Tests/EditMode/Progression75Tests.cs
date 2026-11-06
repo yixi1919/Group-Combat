@@ -1,5 +1,6 @@
 using System;
 using System.Reflection;
+using System.Linq;
 using Legion;
 using NUnit.Framework;
 using UnityEngine;
@@ -17,15 +18,15 @@ public sealed class Progression75Tests
         for(int n=1;n<=100;n++)Assert.AreEqual(15+13*(n-1),CombatMath.ExperienceNeeded(n));
         Assert.AreEqual(43,CombatMath.ExperienceNeeded(1)+CombatMath.ExperienceNeeded(2));
     }
-    [TestCase(-60,1)][TestCase(0,1)][TestCase(150,2.25f)][TestCase(300,3.5f)][TestCase(450,4.75f)][TestCase(600,6)][TestCase(900,6)]
+    [TestCase(-60,1)][TestCase(0,1)][TestCase(150,1.625f)][TestCase(300,2.25f)][TestCase(450,2.875f)][TestCase(600,3.5f)][TestCase(900,3.5f)]
     public void ProgressPriceCoefficientIsLinearAndClamped(float seconds,float expected)
     {Assert.AreEqual(expected,BattleShopSettings.ProgressPriceMultiplier(seconds),.0001f);}
     [Test]public void AllItemVariantsUseTheSameProgressCoefficientOnTheirOpeningPrice()
     {
-        var w=World();foreach(var card in w.Config.Data.cards)foreach(CardRarity rarity in Enum.GetValues(typeof(CardRarity)))if(card.SupportsRarity(rarity))
+        var w=World();var settings=new BattleShopSettings{priceMultiplier=1,itemPriceScale=4,prices=w.Config.Data.cards.Select(c=>new BattleShopPrice{id=c.id,coins=100}).ToArray()};foreach(var card in w.Config.Data.cards)foreach(CardRarity rarity in Enum.GetValues(typeof(CardRarity)))if(card.SupportsRarity(rarity))
         {
-            var offer=new CardOffer(card,card.id,1,rarity);int opening=w.ShopSettings.Price(offer);
-            foreach(float seconds in new[]{0,150,300,450,600})Assert.AreEqual(Mathf.RoundToInt(opening*(1+5f*seconds/600)),w.ShopSettings.Price(offer,seconds),offer.VariantId+" @ "+seconds);
+            var offer=new CardOffer(card,card.id,1,rarity);int opening=settings.Price(offer);
+            foreach(float seconds in new[]{0,150,300,450,600})Assert.AreEqual(card.id=="C42"||card.id=="C44"?opening:Mathf.RoundToInt(opening*(1+2.5f*seconds/600)),settings.Price(offer,seconds),offer.VariantId+" @ "+seconds);
         }
     }
     [Test]public void DisplayedShopPriceIsAlsoThePurchasePriceWhileLootRemainsFree()
@@ -55,22 +56,22 @@ public sealed class Progression75Tests
         }
         finally{w.SpawnSchedule.windows=previous;UnityEngine.Object.DestroyImmediate(wave);}
     }
-    [TestCase(60,10)][TestCase(240,20)][TestCase(480,40)]
-    public void RealHordeSpawningUsesHalfUnchangedAndDoubleDraws(float seconds,int expectedEnemies)
+    [TestCase(60,12)][TestCase(240,0)][TestCase(480,0)]
+    public void ChapterOneHordeUsesBoostAndStopsAfterStageDuration(float seconds,int expectedEnemies)
     {WithWave(seconds,0,w=>{Call(w,"SpawnHorde");Assert.AreEqual(expectedEnemies,w.EnemyCount);});}
     static void IsolateRegularSpawning(CombatWorld w)
     {
         typeof(CombatWorld).GetField("nextHorde",F).SetValue(w,999f);typeof(CombatWorld).GetField("nextElite",F).SetValue(w,3);
         typeof(CombatWorld).GetField("finalBossSpawned",F).SetValue(w,true);typeof(CombatWorld).GetField("legendaryMilestoneGranted",F).SetValue(w,true);
     }
-    [TestCase(60,.5f)][TestCase(240,1)][TestCase(480,2)]
+    [TestCase(60,.575f)][TestCase(240,0)][TestCase(480,0)]
     public void RegularSpawnBudgetUsesTheSamePhaseMultiplier(float seconds,float scale)
     {
         WithWave(seconds,12,w=>{IsolateRegularSpawning(w);w.SpawnSchedule.windows[0].ratios[0]=0;Call(w,"SpawnTick");Assert.AreEqual(12*w.Stage.multiplier*w.Stage.budgetScale/6*scale,w.Budget,.0001f);Assert.AreEqual(0,w.EnemyCount);});
     }
-    [TestCase(60,26)][TestCase(240,52)][TestCase(480,64)]
+    [TestCase(60,30)][TestCase(240,0)][TestCase(480,0)]
     public void RegularBirthCeilingAlsoScalesSoItDoesNotCancelTheQuantityChange(float seconds,int expectedEnemies)
     {WithWave(seconds,10000,w=>{IsolateRegularSpawning(w);Call(w,"SpawnTick");Assert.AreEqual(expectedEnemies,w.EnemyCount);Assert.LessOrEqual(w.EnemyCount,160);});}
-    [Test]public void LateHordeStillRespectsTheConcurrentEnemyLimit()
-    {WithWave(480,0,w=>{for(int i=0;i<155;i++)w.Spawn(w.Config.Unit("E07"),Vector2.one*20);Call(w,"SpawnHorde");Assert.AreEqual(160,w.EnemyCount);});}
+    [Test]public void BoostedHordeStillRespectsTheConcurrentEnemyLimit()
+    {WithWave(120,0,w=>{for(int i=0;i<155;i++)w.Spawn(w.Config.Unit("E07"),Vector2.one*20);Call(w,"SpawnHorde");Assert.AreEqual(160,w.EnemyCount);});}
 }

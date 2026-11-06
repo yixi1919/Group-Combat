@@ -65,9 +65,12 @@ def decode(source):
         require((u['kind'] in (11,12))==u['id'].startswith('B'),r['_cell']+' Boss编号与行为类型不一致')
         u['prefabKey']=resource(r,'prefabKey',None);u['spriteKey']=resource(r,'spriteKey','.png');units.append(u)
     require(len(units)>=13,'不能移除基础13种单位；新单位可先设为草稿')
-    require(len({u['kind'] for u in units})==len(units),'当前行为类型必须各自唯一，新增类型需要代码先支持')
+    originals=[u for u in units if not (u['id'].startswith('E') and u['id'][1:].isdigit() and int(u['id'][1:])>=11)]
+    require(len({u['kind'] for u in originals})==len(originals),'基础单位行为类型不可重复；敌人变种请使用E11起的新编号')
+    for u in units:
+        if u not in originals:require(u['kind']>=6 and u['kind'] not in (11,12,14),'变种只能复用已有小怪行为')
     # Preserve legacy indices used by the six playable roles and two bosses, then append additions.
-    units.sort(key=lambda u:u['kind']);by_id={u['id']:u for u in units}
+    units.sort(key=lambda u:(u not in originals,u['kind'],u['id']));by_id={u['id']:u for u in units}
     require([u['id'] for u in units[:13]]==['U01','U02','U03','U04','U05','U06','E01','E02','E03','E04','E05','B01','B02'],'基础单位编号、行为类型或顺序被更改')
     cards=[]
     for r in records(book,'卡牌'):
@@ -94,7 +97,7 @@ def decode(source):
     stages=[]
     for r in records(book,'关卡'):
         s={k:text(r,k) for k in ('id','name','mechanic')}
-        s.update({k:number(r,k,integer=True) for k in ('index','coins','fragments')});s.update({k:number(r,k,positive=True) for k in ('multiplier','enemyHealthScale','enemyDamageScale','bossHealthScale','budgetScale','enemyDamageTakenMultiplier')});stages.append(s)
+        s.update({k:number(r,k,integer=True) for k in ('index','coins','fragments')});s.update({k:number(r,k,positive=True) for k in ('multiplier','enemyHealthScale','enemyDamageScale','bossHealthScale','budgetScale','enemyDamageTakenMultiplier')});s['enemyStrength']=number(r,'enemyStrength',positive=True) if r.get('enemyStrength') is not None else 1;stages.append(s)
     unique(stages,'关卡');stages.sort(key=lambda s:s['index']);require([s['index'] for s in stages]==list(range(80)),'关卡序号必须为0～79')
     growth=records(book,'单位升级');require([r['level'] for r in growth]==list(range(1,61)),'单位升级页必须为等级1～60（仅裂锋兵可超过30级，60级为占位）')
     levels=[number(r,'coins',integer=True,positive=r['level']<60) for r in growth]

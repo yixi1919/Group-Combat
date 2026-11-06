@@ -26,6 +26,8 @@ namespace Legion
                 if(card.id=="C35")extra+=" · 射程+"+(world.Build.Value(card.id,.5f)*power*100).ToString("0")+"% / "+(world.Build.Duration(card.id,8)*power).ToString("0.#")+"秒";
                 return "获得"+offer.Quantity+"张指令 · 每张效果相同\n"+card.description+"\n"+extra;
             }
+            if(card.id=="C44")return card.description+"\n已叠加 "+world.Build.Stack("C44")+" / 5 层 · 当前拾取范围 "+world.PickupRadius.ToString("0.00")+"米\n固定价格23战币";
+            if(card.id=="C43")return card.description+"\n已叠加 "+world.Build.Stack("C43")+" / "+card.maxStacks+" 层 · 当前射程倍率 "+(1+world.Build.Stack("C43")*.1f).ToString("0.0")+"倍";
             if(card.FixedEnhancement)return card.description+"\n固定效果 · 每局限选1次";
             string stat="";int count=0;float before=0,after=0,value=world.Build.OfferValue(offer,0),total=world.Build.Stack(card.id)*world.Build.Value(card.id,0);
             foreach(var u in world.Entities)if(u.Alive&&!u.IsEnemy&&!u.isDecoy)
@@ -36,6 +38,7 @@ namespace Legion
                 count++;if(count>1)continue;
                 switch(card.id)
                 {
+                    case "C43":stat="步枪兵射程/米";before=u.range;after=before+u.definition.range*value;break;
                     case "C16":stat="附近步枪火力/%";before=total*100;after=before+value*100;break;
                     case "C17":stat="治疗距离/米";before=u.range;after=before+value;break;
                     case "C18":stat="招募护盾/%";before=total*100;after=before+value*100;break;

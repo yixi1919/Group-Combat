@@ -2,8 +2,8 @@ from pathlib import Path
 import csv,json,hashlib
 root=Path(__file__).resolve().parents[2];folder=root/'Development/ConfigSource'
 changes={
- 'B01':{'hp':9600,'visualScale':2,'spriteKey':'Art/Boss82/B01','description':'巨型腐蚀母巢。保留酸液扇形、召唤与半血毒池，额外周期旋转扫射10发子弹。'},
- 'B02':{'hp':20800,'visualScale':2,'spriteKey':'Art/Boss82/B02','description':'巨型钢铁督军。保留冲锋、三点炮击与半血召唤，额外周期旋转扫射10发子弹。'}
+ 'B01':{'hp':9600,'visualScale':1.4,'spriteKey':'Art/Boss82/B01','description':'巨型腐蚀母巢。保留酸液扇形、召唤与半血毒池，额外周期旋转扫射10发子弹。'},
+ 'B02':{'hp':6864,'visualScale':1.4,'spriteKey':'Art/Boss82/B02','description':'巨型钢铁督军。保留冲锋、三点炮击与半血召唤，额外周期旋转扫射10发子弹。'}
 }
 env=json.loads((folder/'balance.json').read_text(encoding='utf-8-sig'));data=json.loads(env['payload'])
 for unit in data['units']:

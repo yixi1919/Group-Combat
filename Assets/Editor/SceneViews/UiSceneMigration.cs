@@ -201,7 +201,7 @@ public static class UiSceneMigration
     {
         if(EditorApplication.isPlayingOrWillChangePlaymode||GameBootstrap.Instance!=null)throw new InvalidOperationException("Idle editor required.");
         var setup=EditorSceneManager.GetSceneManagerSetup();var context=EditorSceneManager.NewPreviewScene();var fake=new GameObject("Read-only UI binding verification");SceneManager.MoveGameObjectToScene(fake,context);fake.SetActive(false);
-        string log="Development/UiSceneMigration/binding-check.txt";File.WriteAllText(log,"");
+        Directory.CreateDirectory(PreviewDirectory);string log=PreviewDirectory+"/binding-check.txt";File.WriteAllText(log,"");
         try
         {
             boot=fake.AddComponent<GameBootstrap>();typeof(GameBootstrap).GetProperty("Instance",Flags).GetSetMethod(true).Invoke(null,new object[]{boot});config=new LegionConfigRepository(Resources.Load<LegionGameConfig>("Legion/GameConfig"));meta=fake.AddComponent<LegionMetaService>();Set(meta,"IsReadOnly",true);Field(meta,"config",config.Data);
@@ -251,10 +251,11 @@ public static class UiSceneMigration
         try{foreach(var size in new[]{new Vector2Int(540,960),new Vector2Int(540,1170),new Vector2Int(540,1200),new Vector2Int(768,1024)}){renderWidth=size.x;renderHeight=size.y;ValidateBindings();}}
         finally{renderWidth=renderHeight=0;}
     }
+    public static string PreviewDirectory="Development/UiSceneMigration";
     static void Capture(LegionUi ui,string name)
     {
         if(verificationCamera==null)return;ui.Flush();Canvas.ForceUpdateCanvases();verificationCamera.Render();var previous=RenderTexture.active;RenderTexture.active=verificationTarget;verificationPixels.ReadPixels(new Rect(0,0,renderWidth,renderHeight),0,0);verificationPixels.Apply();RenderTexture.active=previous;
-        string dir="Development/UiSceneMigration/"+renderWidth+"x"+renderHeight;Directory.CreateDirectory(dir);File.WriteAllBytes(dir+"/"+name+".png",verificationPixels.EncodeToPNG());
+        string dir=PreviewDirectory+"/"+renderWidth+"x"+renderHeight;Directory.CreateDirectory(dir);File.WriteAllBytes(dir+"/"+name+".png",verificationPixels.EncodeToPNG());
         var overflow=ui.Root.GetComponentsInChildren<TMP_Text>().Where(t=>t.enabled&&t.isTextOverflowing).Select(t=>t.text.Replace("\n"," ")).ToArray();File.WriteAllLines(dir+"/"+name+"-overflow.txt",overflow);
         ExtraPreview?.Invoke(ui,name);
     }

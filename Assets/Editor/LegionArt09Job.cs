@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using UnityEditor;
 using UnityEngine;
@@ -24,6 +24,19 @@ public static class LegionArt09Job
             switch(action)
             {
                 case "ping":break;
+                case "release95sample":Release95Validation.Start(false);break;
+                case "release95snapshot":Release95Validation.Snapshot();break;
+                case "release95audio":Release95Validation.ImportAudio();break;
+                case "release95preview":Release95Validation.PreviewVariants();break;
+                case "release95codex":Release95CodexPages.Apply();break;
+                case "release95codexpreview":Codex56Verification.Render(360,800);break;
+                case "release95all":Release95Validation.Start(true);break;
+                case "release95sweep":Release95ParallelSweep.Start();break;
+                case "release95stop":Release95ParallelSweep.Stop();break;
+                case "release95import":LegionBalanceWorkbook.ImportDefault();ChapterSpawnWorkbook.Reimport();break;
+                case "release95tests":var r95=ScriptableObject.CreateInstance<TestRunnerApi>();r95.RegisterCallbacks(new TestResults());r95.Execute(new ExecutionSettings(new Filter{testMode=TestMode.EditMode,groupNames=new[]{"Release95Tests"}}));break;
+                case "release95regression":var rr95=ScriptableObject.CreateInstance<TestRunnerApi>();rr95.RegisterCallbacks(new TestResults());rr95.Execute(new ExecutionSettings(new Filter{testMode=TestMode.EditMode,groupNames=new[]{"Release95Tests","CampaignChapterTests","Economy72Tests","Progression75Tests","Boss82Tests","SceneUiPersistenceTests","Experience90Tests"}}));break;
+                case "mobile93tests":var check93=ScriptableObject.CreateInstance<TestRunnerApi>();check93.RegisterCallbacks(new TestResults());check93.Execute(new ExecutionSettings(new Filter{testMode=TestMode.EditMode,groupNames=new[]{"Mobile93Tests","Mobile94Tests","PhoneLayoutTests"}}));break;
                 case "death69animation":Death69Upgrade.AnimationPreview();break;
                 case "death69":Death69Upgrade.Import();break;
                 case "death69tests":var d69=ScriptableObject.CreateInstance<TestRunnerApi>();d69.RegisterCallbacks(new TestResults());d69.Execute(new ExecutionSettings(new Filter{testMode=TestMode.EditMode,groupNames=new[]{"Death69Tests","Combat17Tests","UnitMotionViewTests"}}));break;

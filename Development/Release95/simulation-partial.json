@@ -1,0 +1,103 @@
+{
+    "note": "Stationary bot, seed 9501, no commands/ads, original gameplay tick 0.05s. Trend check, not measured human win-rate.",
+    "rows": [
+        {
+            "stage": 1,
+            "level": 1,
+            "seed": 9501,
+            "ticks": 3621,
+            "steps": 3635,
+            "victory": true,
+            "finished": true,
+            "seconds": 181.0500030517578,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 10,
+            "kills": 620,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 1,
+            "level": 1,
+            "seed": 9501,
+            "ticks": 3621,
+            "steps": 3635,
+            "victory": true,
+            "finished": true,
+            "seconds": 181.0500030517578,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 10,
+            "kills": 620,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 1,
+            "level": 30,
+            "seed": 9501,
+            "ticks": 3624,
+            "steps": 3638,
+            "victory": true,
+            "finished": true,
+            "seconds": 181.1999969482422,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 10,
+            "kills": 620,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 3,
+            "level": 1,
+            "seed": 9501,
+            "ticks": 8883,
+            "steps": 8925,
+            "victory": true,
+            "finished": true,
+            "seconds": 444.1499938964844,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 16,
+            "kills": 1615,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 3,
+            "level": 2,
+            "seed": 9501,
+            "ticks": 8869,
+            "steps": 8911,
+            "victory": true,
+            "finished": true,
+            "seconds": 443.45001220703127,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 16,
+            "kills": 1615,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 3,
+            "level": 30,
+            "seed": 9501,
+            "ticks": 8167,
+            "steps": 8207,
+            "victory": true,
+            "finished": true,
+            "seconds": 408.3500061035156,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 12,
+            "kills": 1625,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 8,
+            "level": 4,
+            "seed": 9501,
+            "ticks": 4637,
+            "steps": 4659,
+            "victory": false,
+            "finished": true,
+            "seconds": 231.85000610351563,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 0,
+            "kills": 745,
+            "reason": "工程兵 阵亡 · 软壳幼虫"
+        }
+    ]
+}

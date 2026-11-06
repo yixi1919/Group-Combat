@@ -6,6 +6,7 @@ namespace Legion
     {
         public static RectTransform Show(LegionUi ui,RewardBundle reward)
         {
+            LegionSfx.Play(Sfx.Reward,.5f);
             int rows=Mathf.Max(1,Mathf.CeilToInt(reward.entries.Count/3f));float cardHeight=Mathf.Clamp(330+rows*180,600,1250);
             RectTransform card;var panel=ui.Popup("LegionRewards",out card,.9f,cardHeight/1920f);
             ui.Text(card,reward.title,.07f,1-140/cardHeight,.86f,110/cardHeight,42);

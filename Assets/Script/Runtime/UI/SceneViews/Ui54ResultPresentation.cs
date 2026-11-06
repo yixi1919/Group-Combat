@@ -20,7 +20,7 @@ namespace Legion
         public void Refresh()
         {
             if(summarySource==null)return;summarySource.enabled=false;starsSource.enabled=false;statsSource.enabled=false;
-            if(outcomeTitle!=null){bool victory=outcomeTitle.text.Contains("成功")||outcomeTitle.text=="胜利";if(victory)outcomeTitle.text="胜利";outcomeTitle.color=victory?new Color(.10f,.12f,.17f):new Color(.78f,.06f,.08f);if(outcomeBanner!=null)outcomeBanner.sprite=Ui54Skin.Art(victory?"VictoryBanner":"PauseBanner");}
+            if(outcomeTitle!=null){bool complete=outcomeTitle.text=="全章通关";bool victory=complete||outcomeTitle.text.Contains("成功")||outcomeTitle.text=="胜利";if(victory&&!complete)outcomeTitle.text="胜利";outcomeTitle.color=victory?new Color(.10f,.12f,.17f):new Color(.78f,.06f,.08f);if(outcomeBanner!=null)outcomeBanner.sprite=Ui54Skin.Art(victory?"VictoryBanner":"PauseBanner");}
             timeValue.text=Value(summarySource.text,@"存活\s+(\d+:\d+)","00:00");aliveValue.text="生还 "+Value(summarySource.text,@"生还\s+(\d+)");
             string[] names={"金币","钻石","随机碎片","胜利盲盒"};int visibleRewards=0;
             for(int i=0;i<rewardValues.Length;i++)
@@ -59,7 +59,7 @@ namespace Legion
         {
             float pulse=.5f+.5f*Mathf.Sin(Time.unscaledTime*3+phase);
             glow.enabled=earned;glow.effectColor=new Color(1,.65f,.04f,.25f+pulse*.45f);glow.effectDistance=Vector2.one*(2+3*pulse);
-            transform.localScale=originalScale*(earned?1+.055f*pulse:1);
+            transform.localScale=originalScale;
         }
         void OnDisable(){transform.localScale=originalScale;if(glow!=null)glow.enabled=false;}
     }

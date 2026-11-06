@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: S0102
   displayName: "\u8FB9\u5883\u5E9F\u589F 2"
-  mechanic: "\u5BBD\u9614\u901A\u9053"
+  mechanic: "\u5EFA\u8BAE\u4E3B\u529BLv.1\u3001\u9632\u5177Lv.0\uFF1B\u8352\u539F\u6DF7\u7F16\uFF1B\u7A33\u6B65\u63A8\u8FDB\u3002\u91D1\u5E01\u53EF\u91CD\u590D\u5237\u53D6\uFF0C\u7B7E\u5230\u52A0\u901F\u517B\u6210\u3002"
   index: 1
-  coins: 103
+  coins: 107
   fragments: 3
   multiplier: 1.045
   enemyHealthScale: 0.12
@@ -24,4 +24,4 @@ MonoBehaviour:
   bossHealthScale: 0.08
   budgetScale: 1
   enemyDamageTakenMultiplier: 1
-  enemyStrength: 1.0471429
+  enemyStrength: 1

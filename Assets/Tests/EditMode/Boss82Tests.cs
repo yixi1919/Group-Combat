@@ -35,7 +35,7 @@ public sealed class Boss82Tests
  }
  [Test]public void BossAssetsAndCodexRatingsAreComplete()
  {
-  var w=World();foreach(var id in new[]{"B01","B02"}){var d=w.Config.Unit(id);Assert.AreEqual(id=="B01"?9600:20800,d.hp);Assert.AreEqual(2,d.visualScale);Assert.AreSame(Resources.Load<Sprite>("Art/Boss82/"+id),Resources.Load<GameObject>(d.prefabKey).GetComponent<LegionUnitView>().body.sprite);}
+  var w=World();foreach(var id in new[]{"B01","B02"}){var d=w.Config.Unit(id);Assert.AreEqual(id=="B01"?9600:6864,d.hp);Assert.AreEqual(1.4f,d.visualScale);Assert.AreSame(Resources.Load<Sprite>("Art/Boss82/"+id),Resources.Load<GameObject>(d.prefabKey).GetComponent<LegionUnitView>().body.sprite);}
   var font=Resources.Load<TMP_FontAsset>("Art/Codex56/Codex56Black SDF");Assert.True(font.HasCharacter('极'));
   foreach(var d in w.Config.Data.units.Where(d=>d.IsEnemy)){foreach(var text in new[]{EnemyRatings82.Health(d),EnemyRatings82.Armor(d),EnemyRatings82.Attack(d),EnemyRatings82.Speed(d)})Assert.False(text.Any(char.IsDigit));}
  }

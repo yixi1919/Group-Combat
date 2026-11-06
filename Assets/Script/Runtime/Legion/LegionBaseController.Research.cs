@@ -8,7 +8,7 @@ namespace Legion
         private void ShowUnits()
         {
             var panel=ui.Modal("LegionUnitResearch");ui.Text(panel,"单位研究",.06f,.89f,.88f,.07f,48);
-            ui.Text(panel,"升级提高属性，升星消耗该兵种碎片。",.06f,.80f,.88f,.06f,27,LegionUi.Muted);
+            ui.Text(panel,"升级提高生命、火力及治疗；升星消耗兵种碎片。",.06f,.80f,.88f,.06f,27,LegionUi.Muted);
             RebuildUnits(panel);
             var p=Meta.Profile;ui.Button(panel,p.RelicUnlocked?(p.relicEquipped?"卸下轻量化核心":"装备核心 +8%移速 / -5%生命"):"遗物 · 通关第一章第8关解锁",.06f,.13f,.88f,.065f,()=>{Meta.ToggleRelic();ClosePanel(panel);ShowUnits();},p.RelicUnlocked,25);
             ui.Button(panel,"返回",.06f,.04f,.88f,.07f,()=>ClosePanel(panel));
@@ -58,6 +58,8 @@ namespace Legion
             var content=ui.Scroll(panel,.06f,.16f,.88f,.58f,total*280);int rowIndex=0;foreach(var card in Data.cards)if(card.category==CardCategory.Upgrade&&(card.id!="C37"||Meta.Profile.IsStageUnlocked(8)))
             {
                 string id=card.id;int index=RunBuild.Index(id),lv=Meta.Profile.EnhancementLevel(id),price=Meta.EnhancementCost(id),pieces=Meta.EnhancementPieces(id);var row=ui.Box(content,id,0,1-(++rowIndex)/(float)total,1,.94f/total,LegionUi.Panel);ui.CardArt(row,card,.015f,.20f,.15f,.60f);
+                if(id=="C44"){ui.Text(row,card.displayName+" · 最多5层\n"+card.description,.18f,.08f,.53f,.84f,31);ui.Button(row,"每层20%",.74f,.1f,.24f,.8f,()=>{},false,30);continue;}
+                if(id=="C43"){ui.Text(row,card.displayName+" · 可叠加\n"+card.description,.18f,.08f,.53f,.84f,31);ui.Button(row,"每层10%",.74f,.1f,.24f,.8f,()=>{},false,30);continue;}
                 if(card.FixedEnhancement){ui.Text(row,card.displayName+" · 固定能力\n"+card.description,.18f,.08f,.53f,.84f,31);ui.Button(row,id=="C33"?"固定10%":"固定能力",.74f,.1f,.24f,.8f,()=>{},false,30);continue;}
                 string effect=id=="C15"?"初始人口上限 +"+((lv-1)/10):"效力 "+Meta.Profile.EnhancementPower(id).ToString("0.00");
                 ui.Text(row,card.displayName+" Lv."+lv+" · "+effect+"\n碎片 "+Meta.Profile.enhancementFragments[index]+" · "+card.description,.18f,.08f,.53f,.84f,31);
@@ -68,7 +70,7 @@ namespace Legion
         private void ShowCodex()
         {
             var panel=ui.Modal("LegionCodexList");ui.Text(panel,"敌军图鉴",.08f,.83f,.84f,.09f,48);ui.Text(panel,"首次击破自动获得20金币",.08f,.75f,.84f,.06f,28,LegionUi.Muted);
-            var enemies=System.Array.FindAll(Data.units,x=>x.IsEnemy).OrderBy(x=>x.IsBoss).ThenBy(x=>x.id,System.StringComparer.Ordinal).ToArray();for(int i=0;i<enemies.Length;i++){var d=enemies[i];ui.Button(panel,Meta.Profile.discovered.Contains(d.id)?d.displayName:"未发现",.08f+i%2*.43f,.62f-i/2*.12f,.40f,.095f,()=>ShowEnemy(d),Meta.Profile.discovered.Contains(d.id));}ui.Button(panel,"返回",.08f,.10f,.84f,.08f,()=>ClosePanel(panel));panel.GetComponent<Ui56Codex>()?.BindList(enemies);ui.Flush();
+            var enemies=System.Array.FindAll(Data.units,x=>x.IsEnemy).OrderBy(x=>x.IsBoss).ThenBy(x=>x.id,System.StringComparer.Ordinal).ToArray();int visible=panel.GetComponent<Ui56Codex>()?.entries?.Length??enemies.Length;for(int i=0;i<Mathf.Min(enemies.Length,visible);i++){var d=enemies[i];ui.Button(panel,Meta.Profile.discovered.Contains(d.id)?d.displayName:"未发现",.08f+i%2*.43f,.62f-i/2*.12f,.40f,.095f,()=>ShowEnemy(d),Meta.Profile.discovered.Contains(d.id));}ui.Button(panel,"返回",.08f,.10f,.84f,.08f,()=>ClosePanel(panel));panel.GetComponent<Ui56Codex>()?.BindList(enemies,ShowEnemy);ui.Flush();
         }
         private void ShowEnemy(UnitDefinitionSO d)
         {

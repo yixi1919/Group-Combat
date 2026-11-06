@@ -20,13 +20,14 @@ namespace Legion
             int cost=challenge?ProgressionRules.ChallengeCost:ProgressionRules.StageCost;
             if(!ProgressionRules.ConsumeStamina(Profile,cost,DateTime.UtcNow)){LastMessage="体力不足，每6分钟自动恢复1点，离线也有效";return false;}
             PendingAdmission=true;PendingStage=index;PendingChallenge=challenge;PendingChallengeDay=Profile.dayStamp;PendingSeed=seed;
+            Profile.pendingAdmissionCost=cost;Profile.pendingAdmissionChallenge=challenge;Profile.pendingAdmissionDay=Profile.dayStamp;
             if(challenge)Profile.challengeDay=Profile.dayStamp;
             Commit();return true;
         }
         public bool ConsumeAdmission(int index,out bool challenge,out string day)
-        {challenge=false;day="";if(!PendingAdmission||PendingStage!=index)return false;challenge=PendingChallenge;day=PendingChallengeDay;PendingAdmission=false;return true;}
+        {challenge=false;day="";if(!PendingAdmission||PendingStage!=index)return false;challenge=PendingChallenge;day=PendingChallengeDay;PendingAdmission=false;Profile.pendingAdmissionCost=0;Commit();return true;}
         public void CancelAdmission()
-        {if(!PendingAdmission)return;Profile.stamina+=PendingChallenge?ProgressionRules.ChallengeCost:ProgressionRules.StageCost;if(PendingChallenge&&Profile.challengeDay==PendingChallengeDay)Profile.challengeDay="";PendingAdmission=false;Commit();}
+        {if(!PendingAdmission)return;Profile.stamina+=PendingChallenge?ProgressionRules.ChallengeCost:ProgressionRules.StageCost;if(PendingChallenge&&Profile.challengeDay==PendingChallengeDay)Profile.challengeDay="";PendingAdmission=false;Profile.pendingAdmissionCost=0;Commit();}
         public void RecordTask(int index,int count=1)
         {RefreshDay(DateTime.UtcNow);if(index>=0&&index<5)Profile.dailyProgress[index]=Mathf.Min(ProgressionRules.TaskTargets[index],Profile.dailyProgress[index]+Math.Max(0,count));}
         public bool SubmitTask(int index)

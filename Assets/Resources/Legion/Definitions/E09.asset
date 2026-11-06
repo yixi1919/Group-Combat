@@ -31,6 +31,7 @@ MonoBehaviour:
   population: 0
   aoeLimit: 1
   visualScale: 0.85
+  spawnCount: 1
   threat: 4
   experience: 4
   teachingWarning: 1

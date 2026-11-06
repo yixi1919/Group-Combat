@@ -176,12 +176,12 @@ namespace Legion
             if(source.definition.kind==UnitKind.ArmorBreaker)SniperFired?.Invoke(source,target);
             ProjectileRuntime p=null;foreach(var candidate in Projectiles)if(!candidate.active){p=candidate;break;}
             float heavy=source.definition.kind==UnitKind.ArmorBreaker?Build.Stack("C11")*Build.Value("C11",.15f):0;
-            if(source.definition.kind==UnitKind.Rifle&&Build.Stack("C16")>0&&Count(UnitKind.Shield)>=2)
+            if(source.definition.kind==UnitKind.Rifle&&Build.Stack("C16")>0&&Count(UnitKind.Shield)>=4)
             {int n=grid.Query(source.position,3,auraQuery);for(int i=0;i<n;i++)if(Entities[auraQuery[i]].definition.kind==UnitKind.Shield&&Entities[auraQuery[i]].Alive){attack*=1+Build.Value("C16",.15f);break;}}
             if(p==null){ProjectilePressure++;Impact(source,target,target.position,attack,source.definition.damageType,source.definition.kind==UnitKind.Grenadier?source.aoeRadius:0,source.aoeLimit,heavy);}
             else
             {
-                p.active=true;p.linear=false;p.spawned=GameTime;p.id=++nextProjectileId;p.sourceSlot=source.slot;p.sourceGeneration=source.generation;p.sourceDefinition=source.definition;p.targetSlot=target.slot;p.targetId=target.entityId;p.targetGeneration=target.generation;p.position=source.position;p.destination=target.position;p.speed=source.definition.kind==UnitKind.Grenadier?9:source.definition.kind==UnitKind.ArmorBreaker?1000:15;p.attack=attack;p.kind=source.definition.damageType;p.radius=source.definition.kind==UnitKind.Grenadier?source.aoeRadius:0;p.aoeLimit=source.aoeLimit;p.heavyBonus=heavy;p.expires=GameTime+3;
+                p.active=true;p.linear=false;p.spawned=GameTime;p.id=++nextProjectileId;p.sourceSlot=source.slot;p.sourceGeneration=source.generation;p.sourceDefinition=source.definition;p.targetSlot=target.slot;p.targetId=target.entityId;p.targetGeneration=target.generation;p.position=FireOrigin(source);p.destination=target.position;p.speed=source.definition.kind==UnitKind.Grenadier?9:source.definition.kind==UnitKind.ArmorBreaker?1000:15;p.attack=attack;p.kind=source.definition.damageType;p.radius=source.definition.kind==UnitKind.Grenadier?source.aoeRadius:0;p.aoeLimit=source.aoeLimit;p.heavyBonus=heavy;p.expires=GameTime+3;
             }
             if(!extra&&!source.IsEnemy&&Build.Stack("L02")>0&&(source.definition.kind==UnitKind.Rifle||source.definition.kind==UnitKind.ArmorBreaker)&&dropRandom.Value()<Build.Value("L02",.2f,1))Shoot(source,target,source.attack*Build.Value("L02",.5f),true);
         }
@@ -211,16 +211,17 @@ namespace Legion
         }
         private void SpawnTick()
         {
+            if(SpawningFinished){if(Stage.index>=2&&!finalBossSpawned){SpawnBoss("B02");foreach(var enemy in Entities)if(enemy.Alive&&enemy.IsBoss)finalBossSpawned=true; }return;}
             if(GameTime>=nextHorde){SpawnHorde();nextHorde+=GameTime>=420?30:60;}
             int eliteCount=Stage.index<2?2:3;float eliteTime=Stage.index<2?(nextElite+1)*180:(nextElite+1)*150;
             if(nextElite<eliteCount&&GameTime>=eliteTime&&SpawnElite())nextElite++;
             if(!legendaryMilestoneGranted&&GameTime>=300){legendaryMilestoneGranted=true;pendingLegendary=true;TraceEvent("milestone","legendary");}
-            if(!finalBossSpawned&&GameTime>=540){SpawnBoss("B02");finalBossSpawned=true;}
+            
             if(Stage.index==6&&nextSupply<2&&GameTime>=(nextSupply==0?180:420)){foreach(var u in Entities)if(u.Alive&&!u.IsEnemy)Heal(null,u,u.maxHp*0.2f);bonusCoins+=30;nextSupply++;TraceEvent("supply","heal20%;coins30");}
             if(GameTime<nextSpawn)return;nextSpawn=GameTime+(GameTime>=420?2.5f:5f);
             int wave=Mathf.Clamp((int)(GameTime/30),0,19);var definition=SpawnSchedule.At(GameTime);
             if(EnemyCount>=160){if(capSince<0)capSince=GameTime;}else capSince=-1;
-            float countMultiplier=CombatMath.EnemyCountMultiplier(GameTime);
+            float countMultiplier=EnemyDensityMultiplier;
             if(capSince<0||GameTime-capSince<10)Budget+=definition.budget*Stage.multiplier*Stage.budgetScale*(IsChallenge?1.2f:1)/6f*(wave>=18?0.35f:1)*countMultiplier;
             int birthLimit=Mathf.Max(1,Mathf.RoundToInt((GameTime<300?26:16)*countMultiplier));
             for(int birth=0;birth<birthLimit&&EnemyCount<160;birth++)
@@ -245,7 +246,7 @@ namespace Legion
         private void SpawnHorde()
         {
             var horde=SpawnSchedule.At(GameTime);int total=horde.hordeCount>0?horde.hordeCount:(GameTime<300?12:18),born=0;float angle=spawnRandom.Value()*Mathf.PI*2;Vector2 center=Anchor+new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*16;
-            total=Mathf.Max(1,Mathf.RoundToInt(total*CombatMath.EnemyCountMultiplier(GameTime)));
+            total=Mathf.Max(1,Mathf.RoundToInt(total*EnemyDensityMultiplier));
             for(int i=0;i<total&&EnemyCount<160;i++)
             {
                 Vector2 point=SafePosition(center+new Vector2((i%4-1.5f)*.7f,(i/4-1)*.7f));
@@ -280,8 +281,12 @@ namespace Legion
             for(int attempt=0;attempt<8;attempt++)
             {
                 float a=Stage.index==5?(spawnRandom.Range(2)==0?0:Mathf.PI)+(spawnRandom.Value()-0.5f)*0.6f:spawnRandom.Value()*Mathf.PI*2;
-                var delta=new Vector2(Mathf.Cos(a),Mathf.Sin(a))*(12+spawnRandom.Value()*4);point=Anchor+delta;
-                if(Mathf.Abs(delta.x)<ViewHalfExtents.x+0.5f&&Mathf.Abs(delta.y)<ViewHalfExtents.y+0.5f)continue;
+                // Intersect a ray with the portrait viewport instead of a large circular spawn ring.
+                // Padding keeps spawns outside the height-60 view at every zoom setting.
+                var direction=new Vector2(Mathf.Cos(a),Mathf.Sin(a));float padding=.8f+spawnRandom.Value()*.8f;
+                var bounds=ViewHalfExtents+Vector2.one*padding;
+                float distance=Mathf.Min(bounds.x/Mathf.Max(.0001f,Mathf.Abs(direction.x)),bounds.y/Mathf.Max(.0001f,Mathf.Abs(direction.y)));
+                var delta=direction*distance+Vector2.down*.4f;point=Anchor+delta;
                 if(delta.y<-ViewHalfExtents.y*0.6f&&Mathf.Abs(delta.x)<ViewHalfExtents.x)continue;
                 if((SafePosition(point)-point).sqrMagnitude>0.01f)continue;
                 bool blocked=false;foreach(var u in Entities)if(u.Alive&&!u.IsEnemy&&(u.position-point).sqrMagnitude<16){blocked=true;break;}

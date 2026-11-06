@@ -27,7 +27,7 @@ class DecoderTests(unittest.TestCase):
         for key in ('levelCosts','starCoins','starFragments','starMultipliers'):self.assertEqual(data[key],src[key])
     def test_iron_fist_exports_twenty_percent_and_twelve_seconds(self):
         data,_=decoder.decode(decoder.DEFAULT);card=next(c for c in data['cards'] if c['id']=='C41')
-        self.assertEqual(card['category'],2);self.assertEqual(card['effects'][0]['value'],.2);self.assertEqual(card['effects'][0]['duration'],12)
+        self.assertEqual(card['category'],2);self.assertAlmostEqual(card['effects'][0]['value'],.2,places=6);self.assertEqual(card['effects'][0]['duration'],12)
     def test_activating_blank_row_reports_specific_required_field(self):
         with self.altered(lambda name,r:r.update(status='生效',hp=None) if name=='单位' and r['id']=='E06' else None):
             with self.assertRaisesRegex(decoder.BalanceError,'hp'):decoder.decode(decoder.DEFAULT)
@@ -53,8 +53,10 @@ class DecoderTests(unittest.TestCase):
                 r.update(status='生效',hp=500,attack=12,interval=2.5,range=2.2,speed=1.2,armor=25,population=0,aoeLimit=1,healing=0,threat=6,xp=8,spawnTime=0,visualScale=1.3)
             if name=='波次':r['E06']=.2
         with self.altered(edit):data,drafts=decoder.decode(decoder.DEFAULT)
-        self.assertEqual(drafts,[]);self.assertEqual(len(data['units']),15);self.assertEqual(data['waves'][0]['enemyIds'][-1],'E06');self.assertAlmostEqual(sum(data['waves'][0]['ratios']),1)
+        self.assertEqual(drafts,[]);self.assertGreaterEqual(len(data['units']),15);self.assertIn('E06',data['waves'][0]['enemyIds']);self.assertAlmostEqual(sum(data['waves'][0]['ratios']),1)
+        self.assertEqual(next(u for u in data['units'] if u['id']=='E06')['hp'],500)
+        self.assertGreater(data['waves'][0]['ratios'][data['waves'][0]['enemyIds'].index('E06')],0)
         with tempfile.TemporaryDirectory() as td:
-            hash=decoder.write_export(data,td,backup=False);envelope=json.loads((Path(td)/'balance.json').read_text(encoding='utf-8'));self.assertEqual(hash,envelope['contentHash']);self.assertEqual(json.loads(envelope['payload'])['units'][-2]['id'],'E06')
+            hash=decoder.write_export(data,td,backup=False);envelope=json.loads((Path(td)/'balance.json').read_text(encoding='utf-8'));self.assertEqual(hash,envelope['contentHash']);self.assertEqual(next(u for u in json.loads(envelope['payload'])['units'] if u['id']=='E06')['hp'],500)
 
 if __name__=='__main__':unittest.main(verbosity=2)

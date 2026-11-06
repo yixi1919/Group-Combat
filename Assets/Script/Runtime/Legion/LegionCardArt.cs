@@ -10,7 +10,7 @@ namespace Legion
         {
             Sprite sprite;
             if(kind==RewardKind.UnitFragment)sprite=GameBootstrap.Instance.Assets.Load<Sprite>(GameBootstrap.Instance.LegionConfig.Unit("U0"+(index+1)).PortraitKey);
-            else if(kind==RewardKind.CommandFragment||kind==RewardKind.EnhancementFragment)sprite=LegionUiAssets.Icon(Symbol(kind==RewardKind.CommandFragment?ProgressionRules.CommandId(index):"C"+(index+1).ToString("00")));
+            else if(kind==RewardKind.CommandFragment||kind==RewardKind.EnhancementFragment)sprite=LegionUiAssets.Icon(Symbol(kind==RewardKind.CommandFragment?ProgressionRules.CommandId(index):index==46?"C43":"C"+(index+1).ToString("00")));
             else sprite=LegionUiAssets.Load(LegionUiAssets.RewardName(kind));
             var image=UiSceneComponent.Get<Image>(ui.Box(parent,"RewardArt",x,y,w,h).gameObject);image.sprite=image.GetComponent<Ui54Art>()!=null?(Ui54Art.Reward(kind,index)??sprite):sprite;image.preserveAspect=true;image.raycastTarget=false;
         }
@@ -49,6 +49,8 @@ namespace Legion
             image.sprite=card==null?null:card.category==CardCategory.Recruit?GameBootstrap.Instance.Assets.Load<Sprite>(GameBootstrap.Instance.LegionConfig.Unit(card.requiredUnit).PortraitKey):LegionUiAssets.Icon(Symbol(card.id));
             if(card!=null&&card.category!=CardCategory.Recruit&&image.GetComponent<Ui54Art>()!=null)image.sprite=Ui54Art.Symbol(Symbol(card.id))??image.sprite;
             if(parent.GetComponent<Ui61ShopRow>()!=null&&card!=null)image.sprite=Ui61Shop.Art(card.category==CardCategory.Recruit?card.requiredUnit:card.id);
+            if(card!=null&&card.id=="C43")image.sprite=Resources.Load<Sprite>("Art/Cards83/C43");
+            if(card!=null&&card.id=="C44")image.sprite=Resources.Load<Sprite>("Art/Cards90/C44");
             image.enabled=card!=null;
         }
     }

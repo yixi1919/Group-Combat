@@ -4,6 +4,8 @@ namespace Legion
     // Shared transparent sprite art. Bounded pool and battle time keep pause/reuse deterministic.
     public sealed class AlliedAttackVfx73:MonoBehaviour
     {
+        public System.Func<UnitRuntime,Vector2> FireOrigin;
+        Vector2 Origin(UnitRuntime source)=>FireOrigin!=null?FireOrigin(source):source.position+Vector2.up*.32f;
         public const int Capacity=192;
         sealed class Item
         {
@@ -28,7 +30,7 @@ namespace Legion
             Emit(AlliedVfxArt73.Prefix(source.definition.kind)+"_Impact",target.position,target.position+Vector2.up*.3f,time,.22f,.26f);
         }
         public void Sniper(UnitRuntime source,UnitRuntime target,float time)
-        {Emit("U03_Piercer",source.position+Vector2.up*.32f,target.position+Vector2.up*.32f,time,.18f,0,.14f,true);}
+        {Emit("U03_Piercer",Origin(source),target.position+Vector2.up*.32f,time,.18f,0,.14f,true);}
         public void Impact(UnitRuntime source,Vector2 point,float time)
         {if(source!=null&&!source.IsEnemy)Emit(AlliedVfxArt73.Prefix(source.definition.kind)+"_Impact",point,point+Vector2.up*.28f,time,.24f,.25f);}
         public void Heal(UnitRuntime source,UnitRuntime target,float time)
@@ -61,10 +63,10 @@ namespace Legion
             if(item.follow)active&=item.source.Alive&&item.target.Alive&&item.source.generation==item.sourceGeneration&&item.target.generation==item.targetGeneration;
             if(item.muzzle)active&=item.source.Alive&&item.source.generation==item.sourceGeneration;
             item.renderer.enabled=active;if(!active)return;
-            if(item.follow){item.origin=item.source.position+Vector2.up*.32f;item.end=item.target.position+Vector2.up*.32f;}
+            if(item.follow){item.origin=Origin(item.source);item.end=item.target.position+Vector2.up*.32f;}
             var sprite=item.frames[Mathf.Min(item.frames.Length-1,Mathf.FloorToInt(age/item.duration*item.frames.Length))];item.renderer.sprite=sprite;
             var node=item.renderer.transform;var direction=item.end-item.origin;
-            node.position=item.muzzle?item.source.position+Vector2.up*.32f+item.origin*(item.source.definition.kind==UnitKind.ArmorBreaker?.62f:.27f):item.beam?(item.origin+item.end)*.5f:item.end+Vector2.up*(item.rise?age*.65f:0);
+            node.position=item.muzzle?Origin(item.source):item.beam?(item.origin+item.end)*.5f:item.end+Vector2.up*(item.rise?age*.65f:0);
             if(item.muzzle)direction=item.origin;
             node.rotation=Quaternion.Euler(0,0,item.beam||!item.rise?Mathf.Atan2(direction.y,direction.x)*Mathf.Rad2Deg:0);
             var size=sprite.bounds.size;

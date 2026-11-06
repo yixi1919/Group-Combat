@@ -56,6 +56,10 @@ namespace Legion
             var nodes=GetComponentsInChildren<UiSceneNode>(true);var node=nodes.FirstOrDefault(n=>n.logicalParent==logical&&n.key==key&&n.slot==slot);
             if(node==null)
             {
+                // Chest states share one authored image slot; only their sprite changes.
+                if(key.StartsWith("Box/Picture/Art-Chest"))
+                    node=nodes.FirstOrDefault(n=>n.logicalParent==logical&&n.slot==slot&&n.key.StartsWith("Box/Picture/Art-Chest"));
+                if(node!=null){node.name=name;node.BeginBind();node.gameObject.SetActive(node.visibleWhenBound);touched.Add(node);return (RectTransform)node.transform;}
                 var prototype=nodes.FirstOrDefault(n=>n.logicalParent==logical&&n.key==key);
                 if(prototype==null)throw new InvalidOperationException("Serialized UI binding missing: "+name+" ["+key+"] under "+parent.name);
                 var copy=Instantiate(prototype.gameObject,prototype.transform.parent,false);node=copy.GetComponent<UiSceneNode>();node.slot=slot;node.name=name;
@@ -93,7 +97,8 @@ namespace Legion
             foreach(var data in GetComponentsInChildren<Ui54DialogData>())data.Refresh();
             foreach(var result in GetComponentsInChildren<Ui54ResultPresentation>())result.Refresh();
             foreach(var admission in GetComponentsInChildren<Ui54AdmissionSummary>())admission.Refresh();
-            foreach(var list in GetComponentsInChildren<UiSceneListLayout>())if(list.isActiveAndEnabled)list.Arrange();foreach(var adaptive in GetComponentsInChildren<Ui55ResearchLayout>())adaptive.Arrange();flushing=false;
+            foreach(var list in GetComponentsInChildren<UiSceneListLayout>())if(list.isActiveAndEnabled)list.Arrange();foreach(var adaptive in GetComponentsInChildren<Ui55ResearchLayout>())adaptive.Arrange();foreach(var stageList in GetComponentsInChildren<UnityEngine.RectTransform>())if(stageList.name=="StageList"){var canvas=stageList.GetComponentInParent<Canvas>();if(canvas!=null&&canvas.pixelRect.height>canvas.pixelRect.width){var scrolling=stageList.GetComponent<UiExpeditionScroll93>();if(scrolling==null)scrolling=stageList.gameObject.AddComponent<UiExpeditionScroll93>();scrolling.Arrange();}}
+            UiBlueTheme85.Apply(transform);UiMobileLayout94.Apply(this);UniformTextFont.Validate(transform);flushing=false;
         }
     }
 }

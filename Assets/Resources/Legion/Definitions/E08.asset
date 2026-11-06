@@ -25,12 +25,13 @@ MonoBehaviour:
   attack: 7
   interval: 1.6
   range: 0.55
-  speed: 1.8
+  speed: 1.26
   armor: 8
   healing: 0
   population: 0
   aoeLimit: 1
   visualScale: 0.6
+  spawnCount: 1
   threat: 2
   experience: 2
   teachingWarning: 1

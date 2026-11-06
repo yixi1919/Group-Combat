@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const path='Development/Balance/军团数值平衡表.xlsx';
+const w=await SpreadsheetFile.importXlsx(await FileBlob.load(path));
+const units=w.worksheets.getItemAt(0), cards=w.worksheets.getItemAt(1),effects=w.worksheets.getItemAt(2);
+units.getRange('K4').values=[[2.75]];
+const cv=cards.getRange('A1:I150').values;let cr=cv.findIndex(r=>r[0]==='C43');if(cr<0)cr=cv.reduce((last,r,i)=>r[0]?i+1:last,0);cr++;
+cards.getRange(`A${cr}:I${cr}`).values=[['C43','射程延伸','Upgrade',0,8,99,'U02',1,'步枪兵基础射程+10%，可叠加，各品质固定10%。']];
+const ev=effects.getRange('A1:J180').values;let er=ev.findIndex(r=>r[0]==='C43');if(er<0)er=ev.reduce((last,r,i)=>r[0]?i+1:last,0);er++;
+effects.getRange(`A${er}:J${er}`).values=[['C43','C43_RifleRange','U02','Add',0.1,0,99,'rifle_range_add','run_end','步枪兵基础射程+10%，可叠加。']];
+await (await SpreadsheetFile.exportXlsx(w)).save(path);
+const preview=await w.render({sheetName:cards.name,range:`A${cr}:I${cr}`,scale:1,format:'png'});await fs.writeFile('Development/Range83/excel-preview.png',new Uint8Array(await preview.arrayBuffer()));
+console.log('updated workbook',cr,er,units.getRange('K4').values);

@@ -37,7 +37,7 @@ namespace Legion
             if(!Meta.TryBeginRun(index,challenge,seed)){notice.text=Meta.LastMessage;return;}
             if(!GameBootstrap.Instance.Levels.Enter("chapter-"+(index/8+1),Data.stages[index].id)){Meta.CancelAdmission();notice.text="战场未能载入，体力已返还";}
         }
-        private void Act(Func<bool> action){Meta.ClearMessage();bool result=action();notice.text=string.IsNullOrEmpty(Meta.LastMessage)?(result?"已完成":"条件尚未满足"):Meta.LastMessage;}
+        private void Act(Func<bool> action){Meta.ClearMessage();bool result=action();LegionSfx.Play(result?Sfx.Upgrade:Sfx.Denied,.4f);notice.text=string.IsNullOrEmpty(Meta.LastMessage)?(result?"已完成":"条件尚未满足"):Meta.LastMessage;}
         private void Draw()
         {
             if(ui==null)return;
@@ -52,7 +52,7 @@ namespace Legion
         private void RewardAct(Func<bool> action){Meta.ClearReward();Act(action);if(Meta.LastReward!=null&&Meta.LastReward.entries.Count>0)LegionRewardPanel.Show(ui,Meta.LastReward);}
         private void ConfirmStage(int index)
         {
-            RectTransform panel;var overlay=ui.Popup("LegionStageConfirm",out panel);ui.Text(panel,Data.stages[index].displayName,.08f,.73f,.84f,.10f,48);ui.Text(panel,"确认进入此副本？\n消耗10体力。胜利可获金币、随机碎片和1个盲盒。",.08f,.47f,.84f,.20f,32);
+            RectTransform panel;var overlay=ui.Popup("LegionStageConfirm",out panel);ui.Text(panel,Data.stages[index].displayName,.08f,.73f,.84f,.10f,48);ui.Text(panel,"建议主力 Lv."+CampaignProgression.RecommendedLevel(index)+" / 防具Lv."+CampaignProgression.RecommendedArmor(index)+"\n10体力 · 胜利 "+Data.stages[index].coins+"金币、碎片、盲盒"+(Meta.Profile.IsStageCleared(index)?"\n重刷额外 "+CampaignProgression.ReplayDiamonds(index)+"钻石":"\n首通宝箱另领金币与30钻石"),.08f,.47f,.84f,.20f,32);
             ui.Button(panel,"取消",.08f,.14f,.39f,.14f,()=>ClosePanel(overlay));ui.Button(panel,"确认出征",.53f,.14f,.39f,.14f,()=>{ClosePanel(overlay);EnterStage(index);});
         }
         private void ShowRefill()

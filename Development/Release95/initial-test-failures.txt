@@ -1,0 +1,231 @@
+Battle68Tests.EveryMonsterHasReadableWorldSizedHealthOnlyWhenInjuredAndFusionMarkerHasOutline
+  B01
+  Expected: False
+  But was:  True
+
+at Battle68Tests.EveryMonsterHasReadableWorldSizedHealthOnlyWhenInjuredAndFusionMarkerHasOutline () [0x000c6] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Battle68Tests.cs:45
+
+Battle68Tests.PressureFromSevenMinutesHalvesBothOrdinaryAndHordeIntervals
+  Expected: 5.0f
+  But was:  -419.899994f
+
+at Battle68Tests.PressureFromSevenMinutesHalvesBothOrdinaryAndHordeIntervals () [0x0008c] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Battle68Tests.cs:38
+
+Battle68Tests
+One or more child tests had errors
+
+BattleShopTests.BuyingTwoItemsKeepsShopOpenAndRejectsRepeatPurchase
+  Expected: 148
+  But was:  161
+
+at BattleShopTests.BuyingTwoItemsKeepsShopOpenAndRejectsRepeatPurchase () [0x0009f] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\BattleShopTests.cs:13
+
+BattleShopTests
+One or more child tests had errors
+
+Combat78Tests.RifleKeepsFiringAndDealingDamageWhileTheSquadMoves
+  Expected: True
+  But was:  False
+
+at Combat78Tests.RifleKeepsFiringAndDealingDamageWhileTheSquadMoves () [0x00174] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Combat78Tests.cs:19
+
+Combat78Tests
+One or more child tests had errors
+
+EnemyUi09Tests.EnemyFieldAndCodexIllustrationsAreIndependentAndBound
+  B01
+  Expected: not same as <B01 (UnityEngine.Sprite)>
+  But was:  <B01 (UnityEngine.Sprite)>
+
+at EnemyUi09Tests.EnemyFieldAndCodexIllustrationsAreIndependentAndBound () [0x000ca] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\EnemyUi09Tests.cs:10
+
+EnemyUi09Tests
+One or more child tests had errors
+
+LegionRulesTests.FullCommandSlotsCanDeclineWithoutLosingOldCommands
+  Expected: True
+  But was:  False
+
+at LegionRulesTests.FullCommandSlotsCanDeclineWithoutLosingOldCommands () [0x0015c] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:57
+
+LegionRulesTests.HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates
+  Expected: True
+  But was:  False
+
+at LegionRulesTests.HeadlessRunReachesEliteAndFinalBossWindowsAndTerminates () [0x00180] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:89
+
+LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels
+  Expected: True
+  But was:  False
+
+at LegionRulesTests.MidBossLegendaryChoicePrecedesQueuedRegularLevels () [0x000df] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LegionRulesTests.cs:55
+
+LegionRulesTests
+One or more child tests had errors
+
+LevelChoiceRegressionTests.SiegeBeastKillDoesNotSkipManyLevels
+  Expected: 1.79999995f +/- 0.001d
+  But was:  0.0f
+
+at LevelChoiceRegressionTests.SiegeBeastKillDoesNotSkipManyLevels () [0x00048] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\LevelChoiceRegressionTests.cs:18
+
+LevelChoiceRegressionTests
+One or more child tests had errors
+
+ProgressionRulesTests.AllEnemyKindsGiveHalfExperienceAndSmallRewardsAccumulate
+  E01
+  Expected: 0.5f +/- 9.99999975E-05f
+  But was:  0.0f
+
+at ProgressionRulesTests.AllEnemyKindsGiveHalfExperienceAndSmallRewardsAccumulate () [0x000fe] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:85
+
+ProgressionRulesTests.FirstTwoStagesHaveRecordedOutcomesWithNoGrowthNoMovementNoCommands(0,123,0,Defeat)
+  Expected: Defeat
+  But was:  Victory
+
+at ProgressionRulesTests.FirstTwoStagesHaveRecordedOutcomesWithNoGrowthNoMovementNoCommands (System.Int32 stage, System.Int32 seed, System.Int32 choice, Legion.BattleOutcome expected) [0x0022f] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:47
+
+ProgressionRulesTests.FirstTwoStagesHaveRecordedOutcomesWithNoGrowthNoMovementNoCommands(1,456,2,Defeat)
+  Expected: Defeat
+  But was:  Victory
+
+at ProgressionRulesTests.FirstTwoStagesHaveRecordedOutcomesWithNoGrowthNoMovementNoCommands (System.Int32 stage, System.Int32 seed, System.Int32 choice, Legion.BattleOutcome expected) [0x0022f] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:47
+
+ProgressionRulesTests.FirstTwoStagesHaveRecordedOutcomesWithNoGrowthNoMovementNoCommands
+One or more child tests had errors
+
+ProgressionRulesTests.NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets
+  Expected: 1.25f
+  But was:  0.0f
+
+at ProgressionRulesTests.NewPacingKeepsFractionalHalfExperienceAndIncreasesAllWaveBudgets () [0x00120] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:80
+
+ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation(0)
+  Expected: 1
+  But was:  1.20000005f
+
+at ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation (System.Int32 stage) [0x000f2] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:55
+
+ProgressionRulesTests.OnlyRecruitmentChoiceAddsSoldiersAfterInitialFormation
+One or more child tests had errors
+
+ProgressionRulesTests.TwentySixEarlySelectionsNowProduceFiftyTwoLarvae
+  Expected: 52
+  But was:  30
+
+at ProgressionRulesTests.TwentySixEarlySelectionsNowProduceFiftyTwoLarvae () [0x0006e] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\ProgressionRulesTests.cs:93
+
+ProgressionRulesTests
+One or more child tests had errors
+
+RarityEliteTests.AllFamiliesIncludingInterestProduceNinetyFiveCompatibleVariants
+  Expected: 95
+  But was:  101
+
+at RarityEliteTests.AllFamiliesIncludingInterestProduceNinetyFiveCompatibleVariants () [0x0008b] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\RarityEliteTests.cs:16
+
+RarityEliteTests.EliteAndExperienceRewardsDoNotConsumeEachOther
+  Expected: True
+  But was:  False
+
+at RarityEliteTests.EliteAndExperienceRewardsDoNotConsumeEachOther () [0x00086] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\RarityEliteTests.cs:57
+
+RarityEliteTests.EliteIsOnlyAStatAndSizeVariantAndAwardsOneRareChoice
+  Expected: 53.4600067f +/- 0.001d
+  But was:  106.920006f
+
+at RarityEliteTests.EliteIsOnlyAStatAndSizeVariantAndAwardsOneRareChoice () [0x00067] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\RarityEliteTests.cs:51
+
+RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(0,2)
+  Expected: 2
+  But was:  0
+
+at RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss (System.Int32 stage, System.Int32 expected) [0x001a7] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\RarityEliteTests.cs:69
+
+RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss(3,3)
+  Expected: 3
+  But was:  1
+
+at RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss (System.Int32 stage, System.Int32 expected) [0x001a7] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\RarityEliteTests.cs:69
+
+RarityEliteTests.TenMinuteScheduleHasTwoOrThreeElitesAndOnlyOneBoss
+One or more child tests had errors
+
+RarityEliteTests
+One or more child tests had errors
+
+Shop16Tests.EveryConfiguredPriceDoublesThePreviouslyRoundedPrice
+  C01_Common
+  Expected: 70
+  But was:  52
+
+at Shop16Tests.EveryConfiguredPriceDoublesThePreviouslyRoundedPrice () [0x000fc] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Shop16Tests.cs:21
+
+Shop16Tests
+One or more child tests had errors
+
+SpawnAndObstacle37Tests.EditedExcelReimportsIntoTheActualRuntimeStageData
+System.InvalidOperationException : 章节刷怪Excel未正确导入：Chapter10
+  at Legion.ChapterSpawnData.Load (System.Int32 stage) [0x00055] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\ChapterSpawnData.cs:22 
+  at Legion.CombatWorld..ctor (Legion.LegionConfigRepository config, Legion.LegionProfile profile, System.Int32 stage, System.UInt32 seed, System.String runId, System.Boolean challenge, System.String challengeDay) [0x002f5] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\CombatWorld.cs:93 
+  at SpawnAndObstacle37Tests.World (System.Int32 stage) [0x00000] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\SpawnAndObstacle37Tests.cs:14 
+  at SpawnAndObstacle37Tests.EditedExcelReimportsIntoTheActualRuntimeStageData () [0x000f1] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\SpawnAndObstacle37Tests.cs:106 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+SpawnAndObstacle37Tests
+One or more child tests had errors
+
+TeachingEnemies66Tests.ChapterOneUsesTimedTeachingUnlocksAndSeparatePools
+System.InvalidOperationException : 章节刷怪Excel未正确导入：Chapter10
+  at Legion.ChapterSpawnData.Load (System.Int32 stage) [0x00055] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Script\Runtime\Legion\ChapterSpawnData.cs:22 
+  at TeachingEnemies66Tests.ChapterOneUsesTimedTeachingUnlocksAndSeparatePools () [0x002f4] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\TeachingEnemies66Tests.cs:33 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+TeachingEnemies66Tests
+One or more child tests had errors
+
+Ui39PageTests.ExpeditionPreservesStageLocksChestClaimStateAndSeparateSweepButtons
+  Expected: True
+  But was:  False
+
+at Ui39PageTests.ExpeditionPreservesStageLocksChestClaimStateAndSeparateSweepButtons () [0x000bb] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Ui39PageTests.cs:40
+
+Ui39PageTests.ExpeditionReferenceLayoutBindsBadgesStarsLandscapeAndOnlyHighlightsFrontier
+  Expected: RGBA(1.000, 0.800, 0.160, 1.000)
+  But was:  RGBA(0.000, 0.000, 0.000, 1.000)
+
+at Ui39PageTests.ExpeditionReferenceLayoutBindsBadgesStarsLandscapeAndOnlyHighlightsFrontier () [0x00100] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Ui39PageTests.cs:76
+
+Ui39PageTests.ExpeditionUsesInlineClearStatusDarkLocksAndActualFrontier
+System.InvalidOperationException : Sequence contains no matching element
+  at System.Linq.Enumerable.Single[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00070] in <1cb3d10a2b5f4220af9c2670b0e7b262>:0 
+  at Ui39PageTests.ExpeditionUsesInlineClearStatusDarkLocksAndActualFrontier () [0x00027] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\Ui39PageTests.cs:61 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1fd52158108c4fe3a6817b50854eb75e>:0 
+Ui39PageTests
+One or more child tests had errors
+
+UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest("B01")
+  Expected: less than 9.99999975E-06f
+  But was:  1.52420449f
+
+at UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest (System.String id) [0x0023e] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\UnitMotionViewTests.cs:23
+
+UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest("B02")
+  Expected: less than 9.99999975E-06f
+  But was:  1.52420449f
+
+at UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest (System.String id) [0x0023e] in D:\0unity\00进行中\手游 军团幸存者\手游 军团幸存者\Assets\Tests\EditMode\UnitMotionViewTests.cs:23
+
+UnitMotionViewTests.EveryMovingUnitHopsAndScalesWithoutMovingItsLogicalPositionAndReturnsToRest
+One or more child tests had errors
+
+UnitMotionViewTests
+One or more child tests had errors
+
+D:/0unity/00进行中/手游 军团幸存者/手游 军团幸存者/Library/ScriptAssemblies/Game.Tests.dll
+One or more child tests had errors
+
+军团幸存者
+One or more child tests had errors
+

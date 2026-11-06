@@ -1,9 +1,9 @@
 {
   "valid": true,
-  "units": 19,
-  "cards": 44,
+  "units": 37,
+  "cards": 47,
   "waves": 20,
   "drafts": [],
-  "source": "Development/Balance/军团数值平衡表.xlsx",
-  "hash": "0c8bfc68eac89d48be2be2d1df332e3a30ce776d0c2cfc96c71b8fbc626d44b9"
+  "source": "D:\\0unity\\00进行中\\手游 军团幸存者\\手游 军团幸存者\\Development\\Balance\\军团数值平衡表.xlsx",
+  "hash": "7d708330e89e115e3eae9b2610de5a23adec94525598347faedf3898e684c9c0"
 }

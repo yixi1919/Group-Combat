@@ -14,15 +14,16 @@ namespace Legion
             var asset=Resources.Load<TextAsset>("Legion/ShopPrices");
             return asset!=null?JsonUtility.FromJson<BattleShopSettings>(asset.text):new BattleShopSettings();
         }
-        public static float ProgressPriceMultiplier(float elapsedSeconds)=>1+5f*Mathf.Clamp01(elapsedSeconds/600f);
+        public static float ProgressPriceMultiplier(float elapsedSeconds)=>1+2.5f*Mathf.Clamp01(elapsedSeconds/600f);
         public int Price(CardOffer offer,float elapsedSeconds=0)
         {
             if(offer.id=="C42")return 1;
+            if(offer.id=="C44")return 23;
             int value=25;if(prices!=null)foreach(var p in prices)if(p.id==offer.id){value=p.coins;break;}
             float multiplier=offer.definition!=null&&(offer.definition.category==CardCategory.Recruit||offer.definition.category==CardCategory.Command)?offer.Quantity:offer.rarity==CardRarity.Legendary?3:offer.rarity==CardRarity.Rare?2:1;
             int openingPrice=Mathf.Max(1,Mathf.RoundToInt(value*multiplier*priceMultiplier))*Mathf.Max(1,itemPriceScale);
             float cardDiscount=offer.id=="C15"||offer.id=="C26"?.8f:1f;
-            return Mathf.Max(1,Mathf.RoundToInt(openingPrice*cardDiscount*ProgressPriceMultiplier(elapsedSeconds)));
+            return Mathf.Max(1,Mathf.RoundToInt(openingPrice*cardDiscount*.75f*ProgressPriceMultiplier(elapsedSeconds)));
         }
     }
     public sealed partial class CombatWorld

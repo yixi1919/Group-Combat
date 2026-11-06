@@ -11,7 +11,7 @@ namespace Legion
         public float BaseValue(string id,float fallback,int effect=0)
         {
             int i=Index(id);var d=i>=0?definitions[i]:null;if(d==null||d.effects==null||d.effects.Length<=effect)return fallback;
-            return d.effects[effect].value*(d.category==CardCategory.Upgrade&&!d.FixedEnhancement&&id!="C15"&&profile!=null?profile.EnhancementPower(id):1);
+            return d.effects[effect].value*(d.category==CardCategory.Upgrade&&!d.FixedEnhancement&&id!="C15"&&id!="C43"&&id!="C44"&&profile!=null?profile.EnhancementPower(id):1);
         }
         public float Value(string id,float fallback,int effect=0)
         {
@@ -26,7 +26,7 @@ namespace Legion
         {
             if(string.IsNullOrEmpty(id)||id.Length!=3)return -1;
             int number=(id[1]-'0')*10+id[2]-'0';
-            return id[0]=='C'&&number>=1&&number<=40?number-1:id[0]=='C'&&number>=41&&number<=42?number+3:id[0]=='L'&&number>=1&&number<=4?39+number:-1;
+            return id[0]=='C'&&number>=1&&number<=40?number-1:id[0]=='C'&&number>=41&&number<=44?number+3:id[0]=='L'&&number>=1&&number<=4?39+number:-1;
         }
         public int Stack(string id){int i=Index(id);return i<0?0:stacks[i];}
         public void Add(string id){Add(id,1,1);}
@@ -60,8 +60,9 @@ namespace Legion
                 float attackSpeed=(d.kind==UnitKind.Rifle?build.Stack("C10")*build.Value("C10",.15f):0)+(u.stimulantUntil>now?build.Value("C19",.4f)*(1+.05f*Mathf.Max(0,profile.CommandLevel("C19")-1)):0);
                 u.interval=CombatMath.Interval(d.interval,attackSpeed);
                 u.range=d.range;
+                if(d.kind==UnitKind.Rifle)u.range*=1+build.Stack("C43")*build.Value("C43",.1f);
                 if(d.kind==UnitKind.ArmorBreaker&&u.focusUntil>now)u.range*=1+build.Value("C35",.5f)*(1+.05f*Mathf.Max(0,profile.CommandLevel("C35")-1));
-                u.healing=d.healing*(1+(d.kind==UnitKind.Medic?build.Stack("C13")*build.Value("C13",.2f):build.Stack("C14")*build.Value("C14",.2f)))*fusion;
+                u.healing=d.healing*CombatMath.AttackGrowth(profile.levels[index],profile.stars[index],0,0)*(1+(d.kind==UnitKind.Medic?build.Stack("C13")*build.Value("C13",.2f):build.Stack("C14")*build.Value("C14",.2f)))*fusion;
                 u.aoeRadius=Mathf.Min(GrenadeRadiusCap,GrenadeBaseRadius+build.Value("C12",.125f)*build.Stack("C12"))+(build.Stack("L04")>0?build.Value("L04",.2f,1):0);
                 u.aoeRadius*=1.3f*(1+build.Stack("C39")*build.Value("C39",.4f));
                 u.aoeLimit=d.kind==UnitKind.Grenadier?CombatWorld.EntityCapacity:d.aoeLimit;

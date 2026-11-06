@@ -1,0 +1,5 @@
+{
+    "success": false,
+    "action": "mobile93tests",
+    "message": "System.InvalidOperationException: Unknown local art job\r\n  at LegionArt09Job.Poll () [0x00dce] in D:\\0unity\\00进行中\\手游 军团幸存者\\手游 军团幸存者\\Assets\\Editor\\LegionArt09Job.cs:80 "
+}

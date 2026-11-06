@@ -1,0 +1,31 @@
+Page 0 / state 0 OK
+Page 1 / state 0 OK
+Page 2 / state 0 OK
+Page 3 / state 0 OK
+Page 0 / state 1 OK
+Page 1 / state 1 OK
+Page 2 / state 1 OK
+Page 3 / state 1 OK
+Page 0 / state 2 OK
+Page 1 / state 2 OK
+Page 2 / state 2 OK
+Page 3 / state 2 OK
+Page 0 / state 3 OK
+Page 1 / state 3 OK
+Page 2 / state 3 OK
+Page 3 / state 3 OK
+ShowUnits OK
+ShowEnhancements OK
+ShowCommands OK
+ShowCodex OK
+ShowChallenge OK
+ShowLeaderboard OK
+ShowRefill OK
+Command refresh OK
+Base settings/rewards OK
+HUD OK
+Choice 0 OK
+Choice 1 OK
+Choice 2 OK
+Battle settings/rewards OK
+ALL BINDINGS PASSED

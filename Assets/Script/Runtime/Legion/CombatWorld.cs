@@ -22,10 +22,15 @@ namespace Legion
         public readonly string ChallengeEntryDay;
         public float EnemyDamageScale=>Stage.enemyDamageScale*(IsChallenge?1.2f:1);
         public float EnemyStrength=>Mathf.Max(.01f,Stage.enemyStrength);
+        public static float StageDuration(int index)=>index==0?180:index==1?300:360+Mathf.Min(6,Mathf.Max(0,index-2))*10;
+        public float SpawnEndTime=>StageDuration(Stage.index);
+        public bool SpawningFinished=>GameTime>=SpawnEndTime;
+        readonly float[] unseenSince=new float[EntityCapacity];
         public Vector2 Anchor {get;private set;}
         public Vector2 Heading {get;private set;}=Vector2.up;
         public Vector2 AnchorVelocity {get;private set;}
-        public Vector2 ViewHalfExtents=new Vector2(6.75f,12);
+        // Spawn bounds use the maximum zoom-out in the portrait design viewport.
+        public Vector2 ViewHalfExtents=new Vector2(7.2f*9f/16f,7.2f);
         public BattleOutcome Outcome {get;private set;}
         public float GameTime=>(float)clock;
         public int Level {get;private set;}=1;
@@ -45,6 +50,8 @@ namespace Legion
         public readonly Rect[] Obstacles;
         public readonly LegionObstacle[] ObstacleShapes;
         public readonly StageSpawnData SpawnSchedule;
+        public Func<UnitRuntime,Vector2> ProjectileOrigin;
+        public Vector2 FireOrigin(UnitRuntime unit)=>ProjectileOrigin!=null&&!unit.IsEnemy?ProjectileOrigin(unit):unit.position;
         public event Action<UnitRuntime> Spawned,Died;
         public event Action<UnitRuntime,float> EnemyDamaged;
         public event Action<UnitRuntime,UnitRuntime> Healed;
@@ -106,9 +113,11 @@ namespace Legion
             BattleCoins=Mathf.Max(0,ShopSettings.startingCoins);pendingInitialUnits=Mathf.Clamp(Profile.initialUnitBonus,0,5);QueueExperienceChoices();
             UpdateSquadBounds();grid.Rebuild();TraceEvent("run_start",Stage.id+";seed="+Seed+";balance="+Config.Data.balanceVersion+";hash="+Config.Data.contentHash);
         }
+        public void StopMoveInput(){input=Vector2.zero;IsRallying=false;AnchorVelocity=Vector2.zero;}
         public void SetMoveInput(Vector2 value){input=Vector2.ClampMagnitude(value,1);if(input.sqrMagnitude>.01f)IsRallying=false;}
         public UnitRuntime Spawn(UnitDefinitionSO definition,Vector2 position,bool summoned=false,int summonerId=0,bool elite=false)
         {
+            if(definition.IsEnemy&&SpawningFinished&&(!definition.IsBoss||Stage.index<2||finalBossSpawned))return null;
             if(definition.kind==UnitKind.Blade&&Stage.index<8)return null;
             if(definition.id=="E06"&&Stage.index<8)return null;
             if(definition.IsEnemy&&!definition.IsBoss&&EnemyCount>=160)return null;
@@ -134,7 +143,7 @@ namespace Legion
         public void Tick(float dt=TickInterval)
         {
             if(Outcome!=BattleOutcome.Running||IsChoosing)return;
-            clock=Math.Min(600.0,clock+dt);MoveAnchor(dt);
+            clock+=dt;MoveAnchor(dt);
             foreach(var far in Entities)if(far.Alive&&far.IsEnemy&&!far.IsBoss&&!far.isElite&&(far.position-Anchor).sqrMagnitude>80*80){far.summoned=true;far.deathExplosionTriggered=true;far.active=false;EnemyCount--;counts[(int)far.definition.kind]--;Died?.Invoke(far);}
             SpawnTick();UpdateSquadBounds();
             foreach(var u in Entities)if(u.Alive)
@@ -149,9 +158,17 @@ namespace Legion
             }
             grid.Rebuild();
             foreach(var u in Entities)if(u.Alive&&!u.isDecoy)ActorTick(u,dt);
-            grid.Rebuild();HealingRayTick(dt);ProjectileTick(dt);ResolveDamage();TriggerDeathExplosions();HazardTick(dt);ResolveDamage();TriggerDeathExplosions();RemoveDead();
-            Outcome=CombatMath.Outcome(AllyCount,finalBossDead,GameTime);
-            if(Outcome!=BattleOutcome.Running){Finish(Outcome==BattleOutcome.Victory?"终局 Boss 已击破":AllyCount==0?lastDeath:"超时：终局 Boss 仍存活");return;}
+            grid.Rebuild();HealingRayTick(dt);ProjectileTick(dt);ResolveDamage();TriggerDeathExplosions();HazardTick(dt);ResolveDamage();TriggerDeathExplosions();RemoveDead();PickupExperienceTick();
+            if(SpawningFinished)foreach(var enemy in Entities)
+            {
+                if(!enemy.Alive||!enemy.IsEnemy){unseenSince[enemy.slot]=0;continue;}
+                var delta=enemy.position-Anchor;bool visible=Mathf.Abs(delta.x)<=ViewHalfExtents.x+1&&Mathf.Abs(delta.y+.4f)<=ViewHalfExtents.y+1;
+                if(visible||enemy.IsBoss||GameTime-enemy.lastDamageTime<5){unseenSince[enemy.slot]=0;continue;}
+                if(unseenSince[enemy.slot]<=0)unseenSince[enemy.slot]=GameTime;
+                if(GameTime-unseenSince[enemy.slot]>=45){enemy.summoned=true;enemy.deathExplosionTriggered=true;enemy.active=false;EnemyCount--;counts[(int)enemy.definition.kind]--;Died?.Invoke(enemy);}
+            }
+            Outcome=AllyCount<=0?BattleOutcome.Defeat:SpawningFinished&&EnemyCount==0&&(Stage.index<2||finalBossDead)?BattleOutcome.Victory:BattleOutcome.Running;
+            if(Outcome!=BattleOutcome.Running){Finish(Outcome==BattleOutcome.Victory?"敌军已全部肃清":AllyCount==0?lastDeath:"超时：终局 Boss 仍存活");return;}
             QueueExperienceChoices();
         }
         private void MoveAnchor(float dt)
@@ -171,7 +188,7 @@ namespace Legion
         private void ApplyStageScaling(UnitRuntime u,bool fresh)
         {
             if(!u.IsEnemy)return;float scale=(u.IsBoss?Stage.bossHealthScale:Stage.enemyHealthScale)*(IsChallenge?1.2f:1);
-            u.maxHp*=scale*EnemyStrength*(u.isElite?6:1);u.attack*=EnemyDamageScale*EnemyStrength*(u.isElite?1.75f:1);if(fresh)u.hp=u.maxHp;else u.hp=Mathf.Min(u.hp,u.maxHp);
+            u.maxHp*=scale*EnemyStrength*(u.isElite?12:1);u.attack*=EnemyDamageScale*EnemyStrength*(u.isElite?1.75f:1);if(fresh)u.hp=u.maxHp;else u.hp=Mathf.Min(u.hp,u.maxHp);
         }
         public Vector2 SafePosition(Vector2 position)
         {
@@ -231,7 +248,7 @@ namespace Legion
                 {
                     if(!u.IsBoss)EnemyCount--;AwardKillCoins(u);
                     if(u.isElite&&!u.summoned){pendingElites++;TraceEvent("elite_defeated",u.entityId.ToString());}
-                    if(!u.summoned){Experience+=((EnemyDefinitionSO)u.definition).experience*KillExperienceMultiplier;Kills++;Discovered?.Invoke(u.definition.id);}
+                    if(!u.summoned){DropExperience(u);Kills++;Discovered?.Invoke(u.definition.id);}
                     if(u.definition.kind==UnitKind.Hive&&!midBossDead){midBossDead=true;pendingLegendary=true;}
                     if(u.definition.kind==UnitKind.Warlord)finalBossDead=true;
                 }

@@ -13,14 +13,19 @@ namespace Legion
         public static string Hash(string text)
         { using(var hash=SHA256.Create()) return BitConverter.ToString(hash.ComputeHash(Encoding.UTF8.GetBytes(text))).Replace("-","").ToLowerInvariant(); }
         public static bool TryRead<T>(string path,out T data,out bool recovered) where T:class
+        {return TryRead(path,out data,out recovered,null);}
+        public static bool TryRead<T>(string path,out T data,out bool recovered,Func<T,bool> validate) where T:class
         {
             recovered=false;
-            if(ReadOne(path,out data))return true;
-            if(ReadOne(path+".bak",out data)){recovered=true;return true;}
+            if(ReadOne(path,out data)&&Accept(data,validate))return true;
+            if(ReadOne(path+".bak",out data)&&Accept(data,validate)){recovered=true;return true;}
             // A flushed first save interrupted before rename is also recoverable.
-            if(ReadOne(path+".tmp",out data)){recovered=true;return true;}
+            if(ReadOne(path+".tmp",out data)&&Accept(data,validate)){recovered=true;return true;}
+            data=null;
             return false;
         }
+        private static bool Accept<T>(T data,Func<T,bool> validate)
+        {try{return validate==null||validate(data);}catch(Exception){return false;}}
         private static bool ReadOne<T>(string path,out T data) where T:class
         {
             data=null;
@@ -33,8 +38,9 @@ namespace Legion
             }
             catch(Exception){return false;}
         }
-        public static void Write<T>(string path,T data) where T:class
+        public static void Write<T>(string path,T data,Func<T,bool> validate=null) where T:class
         {
+            if(data==null||!Accept(data,validate))throw new InvalidDataException("Refusing invalid save data.");
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             string payload=JsonUtility.ToJson(data);
             var bytes=Encoding.UTF8.GetBytes(JsonUtility.ToJson(new Envelope{checksum=Hash(payload),payload=payload},true));
@@ -42,7 +48,7 @@ namespace Legion
             {stream.Write(bytes,0,bytes.Length);stream.Flush(true);}
             if(File.Exists(path))
             {
-                bool primaryGood=ReadOne<T>(path,out _);
+                bool primaryGood=ReadOne<T>(path,out var previous)&&Accept(previous,validate);
                 // Keep an existing good backup when repairing a corrupt primary.
                 File.Replace(path+".tmp",path,primaryGood?path+".bak":null);
             }

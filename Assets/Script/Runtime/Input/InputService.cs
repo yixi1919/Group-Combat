@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -15,6 +16,8 @@ public sealed class InputService : MonoBehaviour
     private InputActionMap playerMap;
     private InputActionMap uiMap;
     private EventSystem globalEventSystem;
+    private readonly Dictionary<string,InputActionReference> uiReferences=new Dictionary<string,InputActionReference>();
+    private InputActionReference UiReference(string name){if(!uiReferences.TryGetValue(name,out var reference)){reference=InputActionReference.Create(uiMap.FindAction(name,true));uiReferences.Add(name,reference);}return reference;}
 
     public InputAction Move { get; private set; }
     public InputAction Jump { get; private set; }
@@ -62,6 +65,7 @@ public sealed class InputService : MonoBehaviour
     private void OnDestroy()
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
+        foreach(var reference in uiReferences.Values)if(reference!=null)Destroy(reference);
         if (actions != null) Destroy(actions);
     }
 
@@ -124,5 +128,13 @@ public sealed class InputService : MonoBehaviour
         var inputModule = eventSystem.GetComponent<InputSystemUIInputModule>();
         if (inputModule == null) inputModule = eventSystem.gameObject.AddComponent<InputSystemUIInputModule>();
         inputModule.actionsAsset = actions;
+        inputModule.point=UiReference("Point");inputModule.leftClick=UiReference("Click");inputModule.scrollWheel=UiReference("ScrollWheel");
+        inputModule.move=UiReference("Navigate");inputModule.submit=UiReference("Submit");inputModule.cancel=UiReference("Cancel");
+        uiMap.Enable();
+#if UNITY_EDITOR
+        // A phone remains interactive when focus moves away from the PC Game window.
+        if(!string.IsNullOrEmpty(UnityEditor.EditorSettings.unityRemoteDevice)&&UnityEditor.EditorSettings.unityRemoteDevice!="None")
+        {InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;}
+#endif
     }
 }

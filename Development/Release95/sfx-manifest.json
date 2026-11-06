@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Click",
+    "duration": 0.055,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Denied",
+    "duration": 0.18,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Rifle",
+    "duration": 0.095,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Piercing",
+    "duration": 0.16,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Grenade",
+    "duration": 0.14,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Melee",
+    "duration": 0.1,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Impact",
+    "duration": 0.065,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Explosion",
+    "duration": 0.42,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "EnemyDeath",
+    "duration": 0.16,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "AllyDeath",
+    "duration": 0.32,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Heal",
+    "duration": 0.25,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Pickup",
+    "duration": 0.075,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Warning",
+    "duration": 0.48,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Command",
+    "duration": 0.28,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Upgrade",
+    "duration": 0.45,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Reward",
+    "duration": 0.48,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Victory",
+    "duration": 1.15,
+    "peak": 0.67138671875
+  },
+  {
+    "name": "Defeat",
+    "duration": 0.85,
+    "peak": 0.67138671875
+  }
+]

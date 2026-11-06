@@ -16,13 +16,13 @@ MonoBehaviour:
   displayName: "\u6BD2\u7206\u866B"
   prefabKey: Legion/Units/E04_ToxicBomber
   spriteKey: Art/FieldScifi02/E04_ToxicBomber
-  description: "1.2\u7C73\u63A5\u654C\u540E0.9\u79D2\u9884\u8B66\u81EA\u7206\uFF1B\u534A\u5F841.8\u7C73\uFF1B\u4E3B\u52A8\u51FB\u6740\u4E0D\u7206"
+  description: "\u63A5\u89E6/\u84C4\u529B\u81EA\u7206\u9020\u6210\u653B\u51FB\u529B10\u500D\u7684\u7206\u70B8\u4F24\u5BB3\uFF1B\u57FA\u7840\u653B\u51FB8\uFF0C\u4F18\u5148\u5C04\u6740\u6216\u8D70\u4F4D\u907F\u5F00\uFF0C\u5347\u7EA7\u751F\u547D\u4E0E\u62A4\u7532\u53EF\u63D0\u9AD8\u5BB9\u9519\u3002"
   kind: 9
   damageType: 3
   heavy: 0
   mechanical: 0
   hp: 45
-  attack: 38
+  attack: 8
   interval: 1
   range: 0.8
   speed: 4.65
@@ -31,5 +31,12 @@ MonoBehaviour:
   population: 0
   aoeLimit: 1
   visualScale: 1
+  spawnCount: 1
   threat: 3
   experience: 2
+  teachingWarning: 1
+  teachingDuration: 4.5
+  teachingProjectileSpeed: 2.4
+  teachingProjectileLife: 6
+  teachingRadiusX: 1.4
+  teachingRadiusY: 0.9

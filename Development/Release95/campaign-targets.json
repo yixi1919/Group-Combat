@@ -1,0 +1,994 @@
+{
+  "variants": [
+    {
+      "id": "E11",
+      "chapter": 2,
+      "base": "E02",
+      "name": "锈甲卫虫"
+    },
+    {
+      "id": "E12",
+      "chapter": 2,
+      "base": "E03",
+      "name": "锈针射手"
+    },
+    {
+      "id": "E13",
+      "chapter": 3,
+      "base": "E03",
+      "name": "巷道猎手"
+    },
+    {
+      "id": "E14",
+      "chapter": 3,
+      "base": "E05",
+      "name": "巡街护盾蜂"
+    },
+    {
+      "id": "E15",
+      "chapter": 4,
+      "base": "E04",
+      "name": "瘴气爆虫"
+    },
+    {
+      "id": "E16",
+      "chapter": 4,
+      "base": "E01",
+      "name": "沼行兽"
+    },
+    {
+      "id": "E17",
+      "chapter": 5,
+      "base": "E02",
+      "name": "堡垒甲虫"
+    },
+    {
+      "id": "E18",
+      "chapter": 5,
+      "base": "E06",
+      "name": "攻城蚀甲兽"
+    },
+    {
+      "id": "E19",
+      "chapter": 6,
+      "base": "E06",
+      "name": "矿脉蚀甲兽"
+    },
+    {
+      "id": "E20",
+      "chapter": 6,
+      "base": "E02",
+      "name": "晶壳卫虫"
+    },
+    {
+      "id": "E21",
+      "chapter": 7,
+      "base": "E03",
+      "name": "霜针猎手"
+    },
+    {
+      "id": "E22",
+      "chapter": 7,
+      "base": "E01",
+      "name": "雪原疾行兽"
+    },
+    {
+      "id": "E23",
+      "chapter": 8,
+      "base": "E04",
+      "name": "熔核爆虫"
+    },
+    {
+      "id": "E24",
+      "chapter": 8,
+      "base": "E06",
+      "name": "熔甲巨兽"
+    },
+    {
+      "id": "E25",
+      "chapter": 9,
+      "base": "E05",
+      "name": "巢卫护盾蜂"
+    },
+    {
+      "id": "E26",
+      "chapter": 9,
+      "base": "E01",
+      "name": "巢群疾行兽"
+    },
+    {
+      "id": "E27",
+      "chapter": 10,
+      "base": "E02",
+      "name": "终焉重甲卫"
+    },
+    {
+      "id": "E28",
+      "chapter": 10,
+      "base": "E03",
+      "name": "终焉穿刺者"
+    }
+  ],
+  "targets": [
+    {
+      "stage": 1,
+      "recommendedLevel": 1,
+      "coins": 100,
+      "health": 0.180000007152557,
+      "damage": 0.0799999982118607,
+      "budget": 1,
+      "armorLevel": 0,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 2,
+      "recommendedLevel": 1,
+      "coins": 107,
+      "health": 0.1253999920472509,
+      "damage": 0.08178018969386748,
+      "budget": 1.04499995708466,
+      "armorLevel": 0,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 3,
+      "recommendedLevel": 2,
+      "coins": 160,
+      "health": 0.65,
+      "damage": 0.45,
+      "budget": 0.75,
+      "armorLevel": 1,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 4,
+      "recommendedLevel": 2,
+      "coins": 170,
+      "health": 0.6754403999999999,
+      "damage": 0.4582814249977845,
+      "budget": 0.756363,
+      "armorLevel": 2,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 5,
+      "recommendedLevel": 2,
+      "coins": 180,
+      "health": 0.7011016,
+      "damage": 0.46660567521302176,
+      "budget": 0.7627419000000001,
+      "armorLevel": 3,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 6,
+      "recommendedLevel": 3,
+      "coins": 190,
+      "health": 0.7269734499999999,
+      "damage": 0.47495256455092444,
+      "budget": 0.7691568499999999,
+      "armorLevel": 4,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 7,
+      "recommendedLevel": 3,
+      "coins": 200,
+      "health": 0.7530762000000001,
+      "damage": 0.483332007835194,
+      "budget": 0.7755978,
+      "armorLevel": 4,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 8,
+      "recommendedLevel": 4,
+      "coins": 210,
+      "health": 0.77939975,
+      "damage": 0.49174389594838885,
+      "budget": 0.7820647499999999,
+      "armorLevel": 5,
+      "technologyLevel": 0,
+      "initialBonus": 0
+    },
+    {
+      "stage": 9,
+      "recommendedLevel": 4,
+      "coins": 220,
+      "health": 0.8059441,
+      "damage": 0.5001982696771351,
+      "budget": 0.7885474,
+      "armorLevel": 6,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 10,
+      "recommendedLevel": 4,
+      "coins": 230,
+      "health": 0.83270925,
+      "damage": 0.5086747487343951,
+      "budget": 0.7950662999999999,
+      "armorLevel": 7,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 11,
+      "recommendedLevel": 5,
+      "coins": 240,
+      "health": 0.8596848,
+      "damage": 0.5171833512246891,
+      "budget": 0.8016112000000001,
+      "armorLevel": 8,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 12,
+      "recommendedLevel": 5,
+      "coins": 250,
+      "health": 0.8868914999999999,
+      "damage": 0.5257341945170583,
+      "budget": 0.8081820999999999,
+      "armorLevel": 8,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 13,
+      "recommendedLevel": 5,
+      "coins": 260,
+      "health": 0.914319,
+      "damage": 0.5343067537894314,
+      "budget": 0.8147685000000001,
+      "armorLevel": 9,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 14,
+      "recommendedLevel": 6,
+      "coins": 270,
+      "health": 0.9419673,
+      "damage": 0.5429111238218461,
+      "budget": 0.82139135,
+      "armorLevel": 10,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 15,
+      "recommendedLevel": 6,
+      "coins": 280,
+      "health": 0.9698364,
+      "damage": 0.5515472022828146,
+      "budget": 0.8280402000000001,
+      "armorLevel": 11,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 16,
+      "recommendedLevel": 7,
+      "coins": 290,
+      "health": 0.9979156499999999,
+      "damage": 0.5602252076388566,
+      "budget": 0.8347150499999999,
+      "armorLevel": 12,
+      "technologyLevel": 1,
+      "initialBonus": 0
+    },
+    {
+      "stage": 17,
+      "recommendedLevel": 7,
+      "coins": 300,
+      "health": 1.0262263,
+      "damage": 0.568924423803373,
+      "budget": 0.8414052,
+      "armorLevel": 12,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 18,
+      "recommendedLevel": 7,
+      "coins": 310,
+      "health": 1.05475775,
+      "damage": 0.5776550467796503,
+      "budget": 0.848132,
+      "armorLevel": 13,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 19,
+      "recommendedLevel": 8,
+      "coins": 320,
+      "health": 1.08351,
+      "damage": 0.5864273701218251,
+      "budget": 0.8548848000000001,
+      "armorLevel": 14,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 20,
+      "recommendedLevel": 8,
+      "coins": 330,
+      "health": 1.1124722,
+      "damage": 0.5952205353618942,
+      "budget": 0.8616636,
+      "armorLevel": 15,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 21,
+      "recommendedLevel": 8,
+      "coins": 340,
+      "health": 1.1416660000000003,
+      "damage": 0.6040448136860378,
+      "budget": 0.8684575,
+      "armorLevel": 16,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 22,
+      "recommendedLevel": 9,
+      "coins": 350,
+      "health": 1.1710806,
+      "damage": 0.6129001088998923,
+      "budget": 0.87528825,
+      "armorLevel": 16,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 23,
+      "recommendedLevel": 9,
+      "coins": 360,
+      "health": 1.2007160000000001,
+      "damage": 0.6217968137261561,
+      "budget": 0.8821450000000002,
+      "armorLevel": 17,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 24,
+      "recommendedLevel": 10,
+      "coins": 370,
+      "health": 1.2305722,
+      "damage": 0.6307138812488591,
+      "budget": 0.88902775,
+      "armorLevel": 18,
+      "technologyLevel": 2,
+      "initialBonus": 1
+    },
+    {
+      "stage": 25,
+      "recommendedLevel": 10,
+      "coins": 380,
+      "health": 1.2606381000000002,
+      "damage": 0.6396616819507012,
+      "budget": 0.8959254000000001,
+      "armorLevel": 19,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 26,
+      "recommendedLevel": 10,
+      "coins": 390,
+      "health": 1.29093585,
+      "damage": 0.6486506822408344,
+      "budget": 0.9028601,
+      "armorLevel": 20,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 27,
+      "recommendedLevel": 11,
+      "coins": 400,
+      "health": 1.3214544000000001,
+      "damage": 0.6576596948939475,
+      "budget": 0.9098208,
+      "armorLevel": 20,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 28,
+      "recommendedLevel": 11,
+      "coins": 410,
+      "health": 1.35219375,
+      "damage": 0.6666991641756421,
+      "budget": 0.9168075,
+      "armorLevel": 21,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 29,
+      "recommendedLevel": 11,
+      "coins": 420,
+      "health": 1.3831538999999997,
+      "damage": 0.6757689994613543,
+      "budget": 0.9238088999999999,
+      "armorLevel": 22,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 30,
+      "recommendedLevel": 12,
+      "coins": 430,
+      "health": 1.4143235,
+      "damage": 0.6848797645178313,
+      "budget": 0.9308475500000001,
+      "armorLevel": 23,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 31,
+      "recommendedLevel": 12,
+      "coins": 440,
+      "health": 1.4457252,
+      "damage": 0.6940100863820352,
+      "budget": 0.9379121999999999,
+      "armorLevel": 24,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 32,
+      "recommendedLevel": 12,
+      "coins": 450,
+      "health": 1.4773477,
+      "damage": 0.7031705068061372,
+      "budget": 0.9449914,
+      "armorLevel": 24,
+      "technologyLevel": 3,
+      "initialBonus": 1
+    },
+    {
+      "stage": 33,
+      "recommendedLevel": 13,
+      "coins": 460,
+      "health": 1.509191,
+      "damage": 0.7123716619258518,
+      "budget": 0.952108,
+      "armorLevel": 25,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 34,
+      "recommendedLevel": 13,
+      "coins": 470,
+      "health": 1.5412550999999999,
+      "damage": 0.7215920404629613,
+      "budget": 0.9592506000000001,
+      "armorLevel": 26,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 35,
+      "recommendedLevel": 14,
+      "coins": 480,
+      "health": 1.5735283999999998,
+      "damage": 0.730842256635452,
+      "budget": 0.9664191999999999,
+      "armorLevel": 27,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 36,
+      "recommendedLevel": 14,
+      "coins": 490,
+      "health": 1.60603405,
+      "damage": 0.7401222248902543,
+      "budget": 0.9736021499999999,
+      "armorLevel": 28,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 37,
+      "recommendedLevel": 14,
+      "coins": 500,
+      "health": 1.6387604999999998,
+      "damage": 0.7494426770153938,
+      "budget": 0.9808226999999999,
+      "armorLevel": 28,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 38,
+      "recommendedLevel": 15,
+      "coins": 510,
+      "health": 1.6717077500000002,
+      "damage": 0.758781918603758,
+      "budget": 0.9880692500000001,
+      "armorLevel": 29,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 39,
+      "recommendedLevel": 15,
+      "coins": 520,
+      "health": 1.7048757999999997,
+      "damage": 0.768150659654732,
+      "budget": 0.9953417999999999,
+      "armorLevel": 30,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 40,
+      "recommendedLevel": 15,
+      "coins": 530,
+      "health": 1.7382528,
+      "damage": 0.7775597030829852,
+      "budget": 1.0026285,
+      "armorLevel": 31,
+      "technologyLevel": 4,
+      "initialBonus": 2
+    },
+    {
+      "stage": 41,
+      "recommendedLevel": 16,
+      "coins": 540,
+      "health": 1.7718624,
+      "damage": 0.7869872180861643,
+      "budget": 1.0099529999999999,
+      "armorLevel": 32,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 42,
+      "recommendedLevel": 16,
+      "coins": 550,
+      "health": 1.8056928,
+      "damage": 0.7964439858869551,
+      "budget": 1.0173035,
+      "armorLevel": 32,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 43,
+      "recommendedLevel": 17,
+      "coins": 560,
+      "health": 1.839744,
+      "damage": 0.8059299255642515,
+      "budget": 1.02468,
+      "armorLevel": 33,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 44,
+      "recommendedLevel": 17,
+      "coins": 570,
+      "health": 1.8740039500000003,
+      "damage": 0.8154559340749198,
+      "budget": 1.03207045,
+      "armorLevel": 34,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 45,
+      "recommendedLevel": 17,
+      "coins": 580,
+      "health": 1.9084967,
+      "damage": 0.8250000000000001,
+      "budget": 1.0394989,
+      "armorLevel": 35,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 46,
+      "recommendedLevel": 18,
+      "coins": 590,
+      "health": 1.9432102500000001,
+      "damage": 0.834572998732885,
+      "budget": 1.0469533500000001,
+      "armorLevel": 36,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 47,
+      "recommendedLevel": 18,
+      "coins": 600,
+      "health": 1.9781445999999998,
+      "damage": 0.8441858971826052,
+      "budget": 1.0544338,
+      "armorLevel": 36,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 48,
+      "recommendedLevel": 18,
+      "coins": 610,
+      "health": 2.0132997500000003,
+      "damage": 0.8538165493842924,
+      "budget": 1.061928,
+      "armorLevel": 37,
+      "technologyLevel": 5,
+      "initialBonus": 2
+    },
+    {
+      "stage": 49,
+      "recommendedLevel": 19,
+      "coins": 620,
+      "health": 2.0486634,
+      "damage": 0.8634759007795179,
+      "budget": 1.0694604,
+      "armorLevel": 38,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 50,
+      "recommendedLevel": 19,
+      "coins": 630,
+      "health": 2.0842601000000003,
+      "damage": 0.8731638746899119,
+      "budget": 1.0770188,
+      "armorLevel": 39,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 51,
+      "recommendedLevel": 20,
+      "coins": 640,
+      "health": 2.1200776,
+      "damage": 0.8828915305426823,
+      "budget": 1.0846032,
+      "armorLevel": 40,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 52,
+      "recommendedLevel": 20,
+      "coins": 650,
+      "health": 2.1561159,
+      "damage": 0.892636544176856,
+      "budget": 1.0922011500000002,
+      "armorLevel": 40,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 53,
+      "recommendedLevel": 20,
+      "coins": 660,
+      "health": 2.192375,
+      "damage": 0.9024099536795901,
+      "budget": 1.0998375,
+      "armorLevel": 41,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 54,
+      "recommendedLevel": 21,
+      "coins": 670,
+      "health": 2.22884235,
+      "damage": 0.9122228873172936,
+      "budget": 1.10749985,
+      "armorLevel": 42,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 55,
+      "recommendedLevel": 21,
+      "coins": 680,
+      "health": 2.265543,
+      "damage": 0.9220528881653156,
+      "budget": 1.1151756,
+      "armorLevel": 43,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 56,
+      "recommendedLevel": 21,
+      "coins": 690,
+      "health": 2.30246445,
+      "damage": 0.9319110632450395,
+      "budget": 1.1228898999999999,
+      "armorLevel": 44,
+      "technologyLevel": 6,
+      "initialBonus": 3
+    },
+    {
+      "stage": 57,
+      "recommendedLevel": 22,
+      "coins": 700,
+      "health": 2.3396067,
+      "damage": 0.9417973397748582,
+      "budget": 1.1306302000000001,
+      "armorLevel": 44,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 58,
+      "recommendedLevel": 22,
+      "coins": 710,
+      "health": 2.3769697499999998,
+      "damage": 0.951722937093564,
+      "budget": 1.1383964999999998,
+      "armorLevel": 45,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 59,
+      "recommendedLevel": 23,
+      "coins": 720,
+      "health": 2.4145408,
+      "damage": 0.9616652224137046,
+      "budget": 1.146176,
+      "armorLevel": 46,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 60,
+      "recommendedLevel": 23,
+      "coins": 730,
+      "health": 2.4523453999999996,
+      "damage": 0.9716353939549547,
+      "budget": 1.15399425,
+      "armorLevel": 47,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 61,
+      "recommendedLevel": 23,
+      "coins": 740,
+      "health": 2.4903708,
+      "damage": 0.9816447388383436,
+      "budget": 1.1618385,
+      "armorLevel": 48,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 62,
+      "recommendedLevel": 24,
+      "coins": 750,
+      "health": 2.5286169999999997,
+      "damage": 0.9916704932312447,
+      "budget": 1.1697087499999999,
+      "armorLevel": 48,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 63,
+      "recommendedLevel": 24,
+      "coins": 760,
+      "health": 2.567084,
+      "damage": 1.0017239232293498,
+      "budget": 1.177592,
+      "armorLevel": 49,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 64,
+      "recommendedLevel": 24,
+      "coins": 770,
+      "health": 2.60575875,
+      "damage": 1.0118049596392082,
+      "budget": 1.1855142,
+      "armorLevel": 50,
+      "technologyLevel": 7,
+      "initialBonus": 3
+    },
+    {
+      "stage": 65,
+      "recommendedLevel": 25,
+      "coins": 780,
+      "health": 2.6446673,
+      "damage": 1.0219249792797904,
+      "budget": 1.1934624,
+      "armorLevel": 51,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 66,
+      "recommendedLevel": 25,
+      "coins": 790,
+      "health": 2.6837966499999997,
+      "damage": 1.0320610447061744,
+      "budget": 1.2014365999999999,
+      "armorLevel": 52,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 67,
+      "recommendedLevel": 26,
+      "coins": 800,
+      "health": 2.7231468000000003,
+      "damage": 1.0422245118361013,
+      "budget": 1.2094236,
+      "armorLevel": 52,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 68,
+      "recommendedLevel": 26,
+      "coins": 810,
+      "health": 2.7627045,
+      "damage": 1.0524268242649937,
+      "budget": 1.21744975,
+      "armorLevel": 53,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 69,
+      "recommendedLevel": 26,
+      "coins": 820,
+      "health": 2.8024961999999998,
+      "damage": 1.062644915160751,
+      "budget": 1.2255019,
+      "armorLevel": 54,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 70,
+      "recommendedLevel": 27,
+      "coins": 830,
+      "health": 2.8425087,
+      "damage": 1.0728902073099091,
+      "budget": 1.23358005,
+      "armorLevel": 55,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 71,
+      "recommendedLevel": 27,
+      "coins": 840,
+      "health": 2.8827420000000004,
+      "damage": 1.0831626348309844,
+      "budget": 1.2416708,
+      "armorLevel": 56,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 72,
+      "recommendedLevel": 27,
+      "coins": 850,
+      "health": 2.9231960999999997,
+      "damage": 1.0934737297082175,
+      "budget": 1.2498009,
+      "armorLevel": 56,
+      "technologyLevel": 8,
+      "initialBonus": 4
+    },
+    {
+      "stage": 73,
+      "recommendedLevel": 28,
+      "coins": 860,
+      "health": 2.9638575000000005,
+      "damage": 1.1038002536691138,
+      "budget": 1.257957,
+      "armorLevel": 57,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 74,
+      "recommendedLevel": 28,
+      "coins": 870,
+      "health": 3.00475315,
+      "damage": 1.114153718011119,
+      "budget": 1.2661391,
+      "armorLevel": 58,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 75,
+      "recommendedLevel": 28,
+      "coins": 880,
+      "health": 3.0458696,
+      "damage": 1.124545720536075,
+      "budget": 1.2743336,
+      "armorLevel": 59,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 76,
+      "recommendedLevel": 29,
+      "coins": 890,
+      "health": 3.0872068500000003,
+      "damage": 1.134952895184862,
+      "budget": 1.2825676499999998,
+      "armorLevel": 60,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 77,
+      "recommendedLevel": 29,
+      "coins": 900,
+      "health": 3.1287649,
+      "damage": 1.1453868191632903,
+      "budget": 1.2908277000000001,
+      "armorLevel": 60,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 78,
+      "recommendedLevel": 30,
+      "coins": 910,
+      "health": 3.17053,
+      "damage": 1.155847429653888,
+      "budget": 1.29911375,
+      "armorLevel": 61,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 79,
+      "recommendedLevel": 30,
+      "coins": 920,
+      "health": 3.2125296,
+      "damage": 1.166346411598201,
+      "budget": 1.307412,
+      "armorLevel": 62,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    },
+    {
+      "stage": 80,
+      "recommendedLevel": 30,
+      "coins": 930,
+      "health": 3.25475,
+      "damage": 1.176860229593982,
+      "budget": 1.31575,
+      "armorLevel": 63,
+      "technologyLevel": 9,
+      "initialBonus": 4
+    }
+  ]
+}

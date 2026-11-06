@@ -31,5 +31,12 @@ MonoBehaviour:
   population: 0
   aoeLimit: 1
   visualScale: 1
+  spawnCount: 1
   threat: 3
   experience: 2.5
+  teachingWarning: 1
+  teachingDuration: 4.5
+  teachingProjectileSpeed: 2.4
+  teachingProjectileLife: 6
+  teachingRadiusX: 1.4
+  teachingRadiusY: 0.9

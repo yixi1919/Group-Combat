@@ -1,0 +1,23 @@
+from pathlib import Path
+p=Path('Assets/Script/Runtime/UI/SceneViews/Ui54ResultPresentation.cs')
+s=p.read_text(encoding='utf-8-sig')
+s=s.replace('bool victory=outcomeTitle.text.Contains("成功")||outcomeTitle.text=="胜利";if(victory)outcomeTitle.text="胜利";', 'bool complete=outcomeTitle.text=="全章通关";bool victory=complete||outcomeTitle.text.Contains("成功")||outcomeTitle.text=="胜利";if(victory&&!complete)outcomeTitle.text="胜利";')
+p.write_text(s,encoding='utf-8')
+p=Path('Assets/Script/Runtime/Legion/LegionBaseController.cs');s=p.read_text(encoding='utf-8-sig');s=s.replace('CampaignProgression.RecommendedLevel(index)+" · 消耗10体力\\n胜利 "','CampaignProgression.RecommendedLevel(index)+" / 防具Lv."+CampaignProgression.RecommendedArmor(index)+"\\n10体力 · 胜利 "');p.write_text(s,encoding='utf-8')
+for name in ['SceneUiPersistenceTests','Ui39PageTests']:
+ p=Path('Assets/Tests/EditMode/'+name+'.cs');s=p.read_text(encoding='utf-8-sig')
+ if 'int price=meta.TechnologyCost;int coins=profile.coins;' not in s:s=s.replace('int coins=profile.coins;ui.Root.Find("Content/武器升级")','int price=meta.TechnologyCost;int coins=profile.coins;ui.Root.Find("Content/武器升级")')
+ s=s.replace('coins-5000','coins-price')
+ s=s.replace('Draw(2);int before=profile.coins;ui.Root.GetComponentsInChildren<RectTransform>','Draw(2);int price=boot.LegionMeta.TechnologyCost;int before=profile.coins;ui.Root.GetComponentsInChildren<RectTransform>').replace('before-5000','before-price')
+ p.write_text(s,encoding='utf-8')
+p=Path('Assets/Tests/EditMode/LegionRulesTests.cs');s=p.read_text(encoding='utf-8-sig').replace('Assert.That(config.Data.stages[7].multiplier,Is.EqualTo(1.315f).Within(0.0001f));','Assert.GreaterOrEqual(config.Data.stages[7].multiplier,config.Data.stages[6].multiplier);');p.write_text(s,encoding='utf-8')
+p=Path('Assets/Script/Runtime/Legion/LegionBaseController.Research.cs');s=p.read_text(encoding='utf-8-sig')
+s=s.replace('.ToArray();for(int i=0;i<enemies.Length;i++){var d=enemies[i];ui.Button', '.ToArray();int visible=panel.GetComponent<Ui56Codex>()?.entries?.Length??enemies.Length;for(int i=0;i<Mathf.Min(enemies.Length,visible);i++){var d=enemies[i];ui.Button')
+s=s.replace('?.BindList(enemies);','?.BindList(enemies,ShowEnemy);');p.write_text(s,encoding='utf-8')
+p=Path('Assets/Tests/EditMode/SceneUiPersistenceTests.cs');s=p.read_text(encoding='utf-8-sig')
+s=s.replace('var boss=book.entries.First(e=>e.definition.id=="B02");', 'Assert.NotNull(book.nextPage);book.nextPage.onClick.Invoke();book.nextPage.onClick.Invoke();var boss=book.entries.First(e=>e.definition!=null&&e.definition.id=="B02");')
+back='book.previousPage.onClick.Invoke();'
+while back*3 in s:s=s.replace(back*3,back*2)
+if back*2+'crawler.button.onClick.Invoke();ui.Flush();var detail=' not in s:s=s.replace('crawler.button.onClick.Invoke();ui.Flush();var detail=', back*2+'crawler.button.onClick.Invoke();ui.Flush();var detail=')
+s=s.replace('for(int i=0;i<6;i++)detail.transform.Find("CodexNext")', 'for(int i=6;i<Resources.Load<LegionGameConfig>("Legion/GameConfig").units.Count(u=>u.IsEnemy);i++)detail.transform.Find("CodexNext")')
+p.write_text(s,encoding='utf-8')

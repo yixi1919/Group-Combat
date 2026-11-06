@@ -6,13 +6,14 @@ namespace Legion
         public SpriteRenderer sprite;public LineRenderer line;
         private readonly Vector3[] points=new Vector3[64];
         private Vector2 lastPoint;
-        Sprite original;
+        Sprite original;PurpleProjectileTrail85 purpleTrail;HazardFill85 warningFill;
         void RestoreSprite(){if(original==null)original=sprite.sprite;sprite.sprite=original;sprite.sortingOrder=24000;}
         public void Projectile(ProjectileRuntime p,float time=0)
         {
             RestoreSprite();
             if(p.linear)
             {
+                if(purpleTrail==null)purpleTrail=gameObject.AddComponent<PurpleProjectileTrail85>();purpleTrail.Present(p.position,time);
                 line.enabled=false;sprite.enabled=true;sprite.sprite=Enemy66Art.Effect("Orb"+(Mathf.FloorToInt((time-p.spawned)*6)%3));sprite.color=Color.white;transform.position=p.position;
                 float pulse=.42f+.07f*(.5f+.5f*Mathf.Sin((time-p.spawned)*Mathf.PI*4));transform.localScale=Vector3.one*(pulse/Mathf.Max(.01f,sprite.sprite.bounds.size.x));return;
             }
@@ -22,7 +23,7 @@ namespace Legion
                 sprite.sprite=AlliedVfxArt73.Frame(AlliedVfxArt73.ProjectileKey(p.sourceDefinition.kind),Mathf.Max(0,time-p.spawned));sprite.color=Color.white;
                 var forward=p.destination-p.position;if(forward.sqrMagnitude<.00001f)forward=p.position-lastPoint;
                 if(forward.sqrMagnitude>.00001f)transform.rotation=Quaternion.Euler(0,0,Mathf.Atan2(forward.y,forward.x)*Mathf.Rad2Deg);
-                transform.position=p.position+Vector2.up*.32f;float width=AlliedProjectileWidth(p.sourceDefinition.kind);
+                transform.position=p.position;float width=AlliedProjectileWidth(p.sourceDefinition.kind);
                 transform.localScale=Vector3.one*(width/Mathf.Max(.01f,sprite.sprite!=null?sprite.sprite.bounds.size.x:1));lastPoint=p.position;return;
             }
             line.enabled=false;sprite.enabled=true;
@@ -38,7 +39,7 @@ namespace Legion
         {sprite.enabled=false;line.enabled=true;transform.position=Vector3.zero;transform.rotation=Quaternion.identity;transform.localScale=Vector3.one;line.startColor=line.endColor=color;int count=geometry.Outline(points);line.positionCount=count;for(int i=0;i<count;i++)line.SetPosition(i,points[i]);}
         public void Hazard(HazardRuntime h,float time,Color color)
         {
-            if(h.kind!=HazardKind.Spore){Geometry(h.geometry,color);return;}
+            if(h.kind!=HazardKind.Spore){Geometry(h.geometry,color);if(time<h.trigger&&h.kind!=HazardKind.Entrance){if(warningFill==null)warningFill=gameObject.AddComponent<HazardFill85>();warningFill.Present(h.geometry,Mathf.InverseLerp(h.start,h.trigger,time));}else if(warningFill!=null)warningFill.Clear();return;}
             RestoreSprite();line.enabled=false;sprite.enabled=true;
             bool warning=time<h.trigger;int frame=warning?Mathf.FloorToInt(time*4)%2:h.fading?4:Mathf.FloorToInt((time-h.trigger)*5)%4;
             sprite.sprite=Enemy66Art.Effect((warning?"Warning":"Fog")+frame);sprite.sortingOrder=100;
@@ -46,7 +47,7 @@ namespace Legion
             sprite.color=new Color(1,1,1,warning?1:.55f*fade);transform.position=h.geometry.origin;
             var size=sprite.sprite.bounds.size;transform.localScale=new Vector3(2*h.geometry.radius/size.x,2*h.geometry.width/size.y,1);
         }
-        public void OnSpawned(){lastPoint=Vector2.zero;transform.rotation=Quaternion.identity;line.enabled=sprite.enabled=false;}
-        public void OnReleased(){line.enabled=sprite.enabled=false;}
+        public void OnSpawned(){if(purpleTrail!=null)purpleTrail.Clear();if(warningFill!=null)warningFill.Clear();lastPoint=Vector2.zero;transform.rotation=Quaternion.identity;line.enabled=sprite.enabled=false;}
+        public void OnReleased(){if(purpleTrail!=null)purpleTrail.Clear();if(warningFill!=null)warningFill.Clear();line.enabled=sprite.enabled=false;}
     }
 }

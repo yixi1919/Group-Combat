@@ -16,6 +16,8 @@ namespace Legion
             art.sprite=Ui61Shop.Art(Ui61Shop.ArtKey(offer));art.enabled=art.sprite!=null;
             var d=offer.definition;
             summaryValue=d==null?offer.Description:d.category==CardCategory.Recruit?CardPreview.Describe(world,offer):d.description;
+            if(d!=null&&d.id=="C44")summaryValue="经验颗粒拾取范围提高20%。\n最多5层，累计提高100%。";
+            if(d!=null&&d.id=="C43")summaryValue="步枪兵射程提高10%。\n可重复叠加，每层效果相加。";
             if(d!=null&&d.category==CardCategory.Upgrade&&!d.FixedEnhancement&&offer.EffectMultiplier>1)summaryValue+="\n本次强化效果 ×"+offer.EffectMultiplier.ToString("0");
             if(d!=null&&d.category==CardCategory.Command)summaryValue+="\n获得"+offer.Quantity+"张指令";
             detailsButton.onClick.RemoveAllListeners();

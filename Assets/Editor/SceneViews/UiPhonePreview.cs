@@ -17,6 +17,11 @@ public static class UiPhonePreview
     public static void Tablet()=>ShowSize(1536,2048);
     public static void ShowSize(int width,int height)
     {
+        SetGameSizeOnly(width,height);
+        FrameCanvas();EditorApplication.delayCall+=FrameCanvas;
+    }
+    public static void SetGameSizeOnly(int width,int height)
+    {
         previewWidth=width;previewHeight=height;
         var assembly=typeof(Editor).Assembly;
         var sizesType=assembly.GetType("UnityEditor.GameViewSizes");
@@ -39,8 +44,7 @@ public static class UiPhonePreview
         }
         var game=EditorWindow.GetWindow(assembly.GetType("UnityEditor.GameView"));
         game.GetType().GetProperty("selectedSizeIndex",Flags).SetValue(game,index);game.Repaint();
-        FrameCanvas();EditorApplication.delayCall+=FrameCanvas;
-    }
+        }
     static void FrameCanvas()
     {
         Canvas.ForceUpdateCanvases();

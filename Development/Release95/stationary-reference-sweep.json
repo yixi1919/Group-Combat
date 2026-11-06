@@ -1,0 +1,33 @@
+{
+    "note": "Every chapter finale and key transitions; seed 9501, gameplay step 0.05s, stationary bot, no ads/commands; reference levels, one-star units, no optional technology. Not a human win-rate.",
+    "rows": [
+        {
+            "stage": 1,
+            "level": 1,
+            "seed": 9501,
+            "ticks": 3621,
+            "steps": 3635,
+            "victory": true,
+            "finished": true,
+            "seconds": 181.0500030517578,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 10,
+            "kills": 620,
+            "reason": "敌军已全部肃清"
+        },
+        {
+            "stage": 2,
+            "level": 1,
+            "seed": 9501,
+            "ticks": 6057,
+            "steps": 6098,
+            "victory": true,
+            "finished": true,
+            "seconds": 302.8500061035156,
+            "stepSeconds": 0.05000000074505806,
+            "allies": 16,
+            "kills": 1921,
+            "reason": "敌军已全部肃清"
+        }
+    ]
+}

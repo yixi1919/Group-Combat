@@ -11,6 +11,8 @@ namespace Legion
         public static readonly Dictionary<string,Sprite> sprites=new Dictionary<string,Sprite>();
         public static Sprite Art(string key)
         {
+            if(key=="C44")return Resources.Load<Sprite>("Art/Cards90/C44");
+            if(key=="C43")return Resources.Load<Sprite>("Art/Cards83/C43");
             if(key=="C42")return Ui54Skin.Art("Coins");
             if(sprites.Count==0)foreach(var sheet in new[]{"units","enhancements-a","enhancements-b","commands","legendary","skins","controls","background"})
                 foreach(var s in Resources.LoadAll<Sprite>("Art/Shop61/"+sheet))sprites[s.name]=s;

@@ -51,7 +51,7 @@ public sealed class Ui39PageTests
     }
     [Test]public void WeaponUpgradeAndChapterArrowKeepOriginalActions()
     {
-        Draw(2);int before=profile.coins;ui.Root.GetComponentsInChildren<RectTransform>(true).Single(r=>r.name=="武器升级").GetComponentInChildren<Button>(true).onClick.Invoke();Assert.AreEqual(1,profile.technology);Assert.AreEqual(before-5000,profile.coins);
+        Draw(2);int price=boot.LegionMeta.TechnologyCost;int before=profile.coins;ui.Root.GetComponentsInChildren<RectTransform>(true).Single(r=>r.name=="武器升级").GetComponentInChildren<Button>(true).onClick.Invoke();Assert.AreEqual(1,profile.technology);Assert.AreEqual(before-price,profile.coins);
         Draw(1);ui.Root.GetComponentsInChildren<RectTransform>(true).Single(r=>r.name=="ChapterSelector").GetComponentsInChildren<Button>(true).Last().onClick.Invoke();Assert.NotNull(Button("StageEnter8"));Assert.False(Button("StageEnter8").interactable);
     }
 

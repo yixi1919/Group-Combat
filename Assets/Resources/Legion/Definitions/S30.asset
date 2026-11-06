@@ -14,14 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: S30
   displayName: "\u5267\u6BD2\u6CBC\u6CFD \xB7 6"
-  mechanic: "\u7B2C4\u7AE0\uFF0C\u88C2\u950B\u5175\u53EF\u62DB\u52DF\uFF1B\u6CBF\u7528\u5BF9\u5E94\u6218\u573A\u89C4\u5219\u3002"
+  mechanic: "\u5EFA\u8BAE\u4E3B\u529BLv.12\u3001\u9632\u5177Lv.23\uFF1B\u7634\u6C14\u7206\u866B
+    / \u6CBC\u884C\u517D\uFF1B\u7A33\u6B65\u63A8\u8FDB\u3002\u91D1\u5E01\u53EF\u91CD\u590D\u5237\u53D6\uFF0C\u7B7E\u5230\u52A0\u901F\u517B\u6210\u3002"
   index: 29
-  coins: 249
+  coins: 430
   fragments: 6
-  multiplier: 2.3925781
-  enemyHealthScale: 1.404928
-  enemyDamageScale: 1.259712
-  bossHealthScale: 1.520875
-  budgetScale: 1.124864
+  multiplier: 1.135
+  enemyHealthScale: 1.2461
+  enemyDamageScale: 0.64286
+  bossHealthScale: 1.06364
+  budgetScale: 0.82013
   enemyDamageTakenMultiplier: 1
   enemyStrength: 1

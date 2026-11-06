@@ -12,7 +12,7 @@ namespace Legion
         public string RarityName=>rarity==CardRarity.Common?"普通":rarity==CardRarity.Rare?"稀有":"传奇";
         public string VariantId=>id+"_"+rarity;
         public int Quantity=>definition!=null&&(definition.category==CardCategory.Recruit||definition.category==CardCategory.Command)&&rarity==CardRarity.Rare?2:1;
-        public float EffectMultiplier=>definition!=null&&definition.category==CardCategory.Upgrade&&!definition.FixedEnhancement?(int)rarity+1:1;
+        public float EffectMultiplier=>definition!=null&&definition.category==CardCategory.Upgrade&&!definition.FixedEnhancement&&id!="C43"&&id!="C44"?(int)rarity+1:1;
         public int PopulationIncrease=>(int)rarity+1;
         public string Name=>definition!=null?definition.displayName:id=="F01"?"战地治疗":id=="F03"?"净化协议":id=="X01"?"传奇后勤 · 生命":id=="X02"?"传奇后勤 · 火力":id=="X03"?"传奇后勤 · 编制":"后勤补给";
         public string Description=>definition!=null?definition.description:id=="F01"?"全军回复10%最大生命；满血时改为30金币。":id=="F03"?"清除全军负面状态；无负面时改为30金币。":id=="X01"?"全军最大生命+20%，补足新增生命差。":id=="X02"?"全军攻击+15%。":id=="X03"?"人口上限+3（至多60），全军回复20%最大生命。":"结算时额外获得30金币。";

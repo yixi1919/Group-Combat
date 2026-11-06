@@ -24,7 +24,7 @@ MonoBehaviour:
   hp: 71.25
   attack: 9
   interval: 0.7
-  range: 5.5
+  range: 2.75
   speed: 2.6
   armor: 5
   healing: 0

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E20
+  m_EditorClassIdentifier: 
+  id: E20
+  displayName: "\u6676\u58F3\u536B\u866B"
+  prefabKey: Legion/Units/E02_IronShell
+  spriteKey: Art/FieldScifi02/E02_IronShell
+  description: "\u7B2C6\u7AE0\u53D8\u79CD\uFF1B\u751F\u547D-20%\u3001\u79FB\u901F+15%\u3001\u653B\u51FB\u95F4\u9694-10%\u3002\u6CBF\u7528\u94C1\u58F3\u5175\u884C\u4E3A\uFF0C\u7AE0\u8282\u914D\u8272\u533A\u5206\u3002"
+  kind: 7
+  damageType: 1
+  heavy: 1
+  mechanical: 1
+  hp: 144
+  attack: 13
+  interval: 1.44
+  range: 0.8
+  speed: 2.5875
+  armor: 30
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  visualScale: 1
+  spawnCount: 1
+  threat: 3
+  experience: 2.625
+  teachingWarning: 1
+  teachingDuration: 4.5
+  teachingProjectileSpeed: 2.4
+  teachingProjectileLife: 6
+  teachingRadiusX: 1.4
+  teachingRadiusY: 0.9

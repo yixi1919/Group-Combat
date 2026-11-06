@@ -30,7 +30,7 @@ namespace Legion
         private RewardEntry RandomShard()
         {
             var types=new List<RewardEntry>();for(int i=0;i<ProgressionRules.UnitCount;i++)if(i!=6||Profile.IsStageUnlocked(8))types.Add(new RewardEntry{kind=RewardKind.UnitFragment,index=i});
-            foreach(var c in config.cards)if(c.category==CardCategory.Command)types.Add(new RewardEntry{kind=RewardKind.CommandFragment,index=ProgressionRules.CommandIndex(c.id)});else if(c.category==CardCategory.Upgrade&&!c.FixedEnhancement)types.Add(new RewardEntry{kind=RewardKind.EnhancementFragment,index=RunBuild.Index(c.id)});
+            foreach(var c in config.cards)if(c.category==CardCategory.Command)types.Add(new RewardEntry{kind=RewardKind.CommandFragment,index=ProgressionRules.CommandIndex(c.id)});else if(c.category==CardCategory.Upgrade&&!c.FixedEnhancement&&c.id!="C43"&&c.id!="C44")types.Add(new RewardEntry{kind=RewardKind.EnhancementFragment,index=RunBuild.Index(c.id)});
             return types[SecureRange(types.Count)];
         }
         private void RandomFragments(int pieces){for(int i=0;i<pieces;i++){var e=RandomShard();Award(e.kind,e.index,1);}}
@@ -46,7 +46,7 @@ namespace Legion
         public bool ClaimStageChest(int index)
         {
             if(index<0||index>=ProgressionRules.StageCount||!Profile.IsStageCleared(index)||Profile.ChestClaimed(index))return false;
-            BeginRewards("首通宝箱 · "+config.stages[index].displayName);Profile.stageChestClaimed[index]=true;if(index<8)Profile.stageChestMask|=1<<index;Award(RewardKind.Coins,0,100);RandomFragments(5);
+            BeginRewards("首通宝箱 · "+config.stages[index].displayName);Profile.stageChestClaimed[index]=true;if(index<8)Profile.stageChestMask|=1<<index;Award(RewardKind.Coins,0,Mathf.Max(100,config.stages[index].coins));RandomFragments(5);
             if(index>=8||(Profile.firstClearDiamondMask&(1<<index))==0){Award(RewardKind.Diamonds,0,30);if(index<8)Profile.firstClearDiamondMask|=1<<index;}Commit();return true;
         }
         public const int StaminaRefillPrice=30;
@@ -55,9 +55,11 @@ namespace Legion
             RefreshDay(DateTime.UtcNow);if(Profile.stamina>=100||Profile.diamonds<StaminaRefillPrice)return false;
             Profile.diamonds-=StaminaRefillPrice;Profile.stamina=100;Profile.staminaTick=Profile.lastTrustedUtcTicks;Commit();return true;
         }
-        public int ArmorCost=>5000+5000*Profile.armorTechnology;
-        public int InitialUnitCost=>25000*(Profile.initialUnitBonus+1)*(Profile.initialUnitBonus+1);
-        public int TechnologyCost=>5000*(Profile.technology+1)*(Profile.technology+1);
+        public int ArmorCost=>180+16*Profile.armorTechnology;
+        public int InitialUnitCost=>1200*(Profile.initialUnitBonus+1);
+        public int TechnologyCost=>250+150*Profile.technology;
+        public int SupplyCoins(int index)
+        {int highest=0;for(int i=0;i<ProgressionRules.StageCount;i++)if(Profile.IsStageCleared(i))highest=i;float scale=index==0?.8f:index==6?1.2f:4;return Mathf.FloorToInt(config.stages[highest].coins*scale);}
         public int EnhancementCost(string id){int level=Profile.EnhancementLevel(id);return 150+15*level;}
         public int EnhancementPieces(string id)=>1+Profile.EnhancementLevel(id)/20;
         public bool UpgradeEnhancement(string id)
@@ -85,7 +87,7 @@ namespace Legion
                 if(Profile.dailyAdProgress[index]<required){Commit();return true;}
             }
             BeginRewards("每日补给");Profile.dailySupplyMask|=1<<index;
-            switch(index){case 0:Award(RewardKind.Coins,0,80);break;case 1:Award(RewardKind.Diamonds,0,10);break;case 2:RandomFragments(1);break;case 3:Award(RewardKind.AdTicket,0,2);break;case 4:RandomFragments(3);break;case 5:Award(RewardKind.AdTicket,0,8);break;case 6:Award(RewardKind.Coins,0,120);break;case 7:Award(RewardKind.Diamonds,0,15);break;case 8:Award(RewardKind.Coins,0,400);break;}Commit();return true;
+            switch(index){case 0:Award(RewardKind.Coins,0,SupplyCoins(0));break;case 1:Award(RewardKind.Diamonds,0,10);break;case 2:RandomFragments(1);break;case 3:Award(RewardKind.AdTicket,0,2);break;case 4:RandomFragments(3);break;case 5:Award(RewardKind.AdTicket,0,8);break;case 6:Award(RewardKind.Coins,0,SupplyCoins(6));break;case 7:Award(RewardKind.Diamonds,0,15);break;case 8:Award(RewardKind.Coins,0,SupplyCoins(8));break;}Commit();return true;
         }
         private bool EnsureShop()
         {

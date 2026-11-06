@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e2090a724c1854bb4626dc3821fd05, type: 3}
+  m_Name: E19
+  m_EditorClassIdentifier: 
+  id: E19
+  displayName: "\u77FF\u8109\u8680\u7532\u517D"
+  prefabKey: Legion/Units/E06_SiegeBeast
+  spriteKey: Art/FieldScifi02/E06_SiegeBeast
+  description: "\u7B2C6\u7AE0\u53D8\u79CD\uFF1B\u751F\u547D+25%\u3001\u79FB\u901F-15%\uFF0C\u4F53\u578B\u7565\u5927\u3002\u6CBF\u7528\u8680\u7532\u517D\u884C\u4E3A\uFF0C\u7AE0\u8282\u914D\u8272\u533A\u5206\u3002"
+  kind: 13
+  damageType: 1
+  heavy: 1
+  mechanical: 0
+  hp: 153.75
+  attack: 12
+  interval: 2.4
+  range: 1.8
+  speed: 1.445
+  armor: 37
+  healing: 0
+  population: 0
+  aoeLimit: 1
+  visualScale: 1.1
+  spawnCount: 1
+  threat: 2
+  experience: 4.3199997
+  teachingWarning: 1
+  teachingDuration: 4.5
+  teachingProjectileSpeed: 2.4
+  teachingProjectileLife: 6
+  teachingRadiusX: 1.4
+  teachingRadiusY: 0.9

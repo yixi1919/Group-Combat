@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using TMPro;
@@ -25,40 +25,48 @@ namespace Legion
         private readonly List<string> journal=new List<string>(4096);
         private AudioClip warningSound,selectSound;private Enemy66Feedback teachingFeedback;private Battle68Hud battleHud;private Battle68DamageNumbers damageNumbers;private LegionDeathBurst69 deathBursts;
         private GameBootstrap Boot=>GameBootstrap.Instance;
+        private ExperiencePickupView90 pickupView90;
         private bool cameraZoomDragging;
         public void SetCameraZoomDragging(bool value){cameraZoomDragging=value;if(value)ClearMove();}
         private void Start()
         {
             if(Boot==null||Boot.LegionConfig==null){UnityEngine.SceneManagement.SceneManager.LoadScene("Bootstrap");return;}
             int stage=0;for(int i=0;i<Boot.LegionConfig.Data.stages.Length;i++)if(Boot.LegionConfig.Data.stages[i].id==Boot.Levels.SelectedLevelId)stage=i;
-            if(!Boot.LegionMeta.PendingAdmission&&!Boot.LegionMeta.TryBeginRun(stage)){Boot.Scenes.Load("LegionBase");return;}
+            // An editor-loaded gameplay scene must not start or charge admission behind the base UI.
+            if(!Boot.LegionMeta.PendingAdmission){enabled=false;return;}
+            if(UnityEngine.SceneManagement.SceneManager.GetSceneByName("LegionBase").isLoaded){enabled=false;return;}
             if(!Boot.LegionMeta.ConsumeAdmission(stage,out bool challenge,out string challengeDay)){Boot.Scenes.Load("LegionBase");return;}
             uint seed=Boot.LegionMeta.PendingSeed;if(seed==0){byte[] bytes=new byte[4];using(var rng=System.Security.Cryptography.RandomNumberGenerator.Create())rng.GetBytes(bytes);seed=BitConverter.ToUInt32(bytes,0);if(seed==0)seed=1;}
             Boot.LegionMeta.PendingSeed=seed;World=new CombatWorld(Boot.LegionConfig,Boot.LegionMeta.Profile,stage,seed,null,challenge,challengeDay);
+            World.ProjectileOrigin=source=>units[source.slot]!=null?units[source.slot].FireOrigin(source):source.position;
             battleCamera.orthographicSize=Boot.LegionMeta.Profile.cameraSize;
             warningSound=Boot.Assets.Load<AudioClip>("Legion/Audio/Warning");selectSound=Boot.Assets.Load<AudioClip>("Legion/Audio/Confirm");
-            World.Trace+=(name,detail)=>{if(journal.Count>=4096)journal.RemoveAt(1);journal.Add(World.GameTime.ToString("F2",System.Globalization.CultureInfo.InvariantCulture)+"|"+name+"|"+detail);if(name=="warning")Boot.Audio.PlayClip(warningSound,0.4f);else if(name=="card_pick"||name=="command")Boot.Audio.PlayClip(selectSound,0.35f);};
+            World.Trace+=(name,detail)=>{if(journal.Count>=4096)journal.RemoveAt(1);journal.Add(World.GameTime.ToString("F2",System.Globalization.CultureInfo.InvariantCulture)+"|"+name+"|"+detail);if(name=="warning"||name=="boss_enter")LegionSfx.Play(Sfx.Warning,.65f);else if(name=="card_pick"||name=="fusion")LegionSfx.Play(Sfx.Upgrade,.5f);else if(name=="command")LegionSfx.Play(Sfx.Command,.5f);else if(name=="experience_pickup")LegionSfx.Play(Sfx.Pickup,.16f);};
             effectPrefab=Boot.Assets.Load<GameObject>("Legion/Effects/Effect");
             foreach(var d in Boot.LegionConfig.Data.units)Boot.Pools.Prewarm(Boot.Assets.Load<GameObject>(d.prefabKey),d.IsBoss?1:d.IsEnemy?12:5);
             Boot.Pools.Prewarm(effectPrefab,64);
             combatVfx=gameObject.AddComponent<LegionCombatVfx>();combatVfx.material=effectPrefab.GetComponent<LegionEffectView>().line.sharedMaterial;deathFade=gameObject.AddComponent<LegionDeathFade>();explosionSprites=gameObject.AddComponent<LegionExplosionSprites>();
-            alliedVfx73=gameObject.AddComponent<AlliedAttackVfx73>();
+            alliedVfx73=gameObject.AddComponent<AlliedAttackVfx73>();alliedVfx73.FireOrigin=World.FireOrigin;
             enemyMelee77=gameObject.AddComponent<EnemyMeleeVfx77>();
             deathBursts=gameObject.AddComponent<LegionDeathBurst69>();deathBursts.world=World;
             teachingFeedback=gameObject.AddComponent<Enemy66Feedback>();teachingFeedback.world=World;teachingFeedback.viewCamera=battleCamera;
             World.Healed+=OnHeal;World.ExplosionArtRequested+=OnExplosion;World.MeleeAttacked+=OnMelee;World.SniperFired+=OnSniper;
-            World.WeaponFired+=(source,target)=>alliedVfx73.Muzzle(source,target,World.GameTime);
+            World.WeaponFired+=(source,target)=>{alliedVfx73.Muzzle(source,target,World.GameTime);if(!source.IsEnemy)LegionSfx.Play(source.definition.kind==UnitKind.ArmorBreaker?Sfx.Piercing:source.definition.kind==UnitKind.Grenadier?Sfx.Grenade:Sfx.Rifle,.2f);};
+            World.MeleeAttacked+=(source,target)=>{if(!source.IsEnemy)LegionSfx.Play(Sfx.Melee,.14f);};
+            World.Healed+=(source,target)=>LegionSfx.Play(Sfx.Heal,.18f);
+            World.ExplosionArtRequested+=(position,radius,kind)=>LegionSfx.Play(Sfx.Explosion,.28f);
+            World.ProjectileImpacted+=(source,position)=>LegionSfx.Play(Sfx.Impact,.08f);
             World.ProjectileImpacted+=(source,point)=>alliedVfx73.Impact(source,point,World.GameTime);
             World.Spawned+=OnSpawn;World.Died+=OnDeath;World.Discovered+=OnDiscover;World.Finished+=OnFinish;
             ui=new LegionUi(transform,font);BuildHud();battleHud=GetComponentInChildren<Battle68Hud>(true);damageNumbers=gameObject.AddComponent<Battle68DamageNumbers>();damageNumbers.world=World;World.EnemyDamaged+=damageNumbers.Emit;BuildTerrain();World.StartRun();RefreshHud();
         }
         private void OnSpawn(UnitRuntime u)
         {var go=Boot.Pools.Spawn(Boot.Assets.Load<GameObject>(u.definition.prefabKey),u.position,Quaternion.identity,transform);var view=go.GetComponent<LegionUnitView>();view.Bind(u);units[u.slot]=view;}
-        private void OnDeath(UnitRuntime u){if(teachingFeedback!=null&&teachingFeedback.Pop(u))Boot.Audio.PlayClip(selectSound,.1f);if(deathBursts!=null)deathBursts.Emit(u,World.GameTime);if(u.IsBoss&&u.hp<=0&&combatVfx!=null)combatVfx.Emit(LegionCombatVfx.Kind.Shards,u.position,u.position,World.GameTime,LegionCombatVfx.BodyColor(u.definition.kind),1,u.entityId);if(units[u.slot]!=null){if(!u.IsEnemy&&!u.isDecoy&&u.hp<=0&&deathFade!=null)deathFade.Capture(units[u.slot],u.position.y);Boot.Pools.Release(units[u.slot].gameObject);units[u.slot]=null;}}
+        private void OnDeath(UnitRuntime u){if(u.hp<=0&&!u.isDecoy)LegionSfx.Play(u.IsEnemy?Sfx.EnemyDeath:Sfx.AllyDeath,u.IsEnemy?.12f:.6f);if(teachingFeedback!=null&&teachingFeedback.Pop(u))Boot.Audio.PlayClip(selectSound,.1f);if(deathBursts!=null)deathBursts.Emit(u,World.GameTime);if(u.IsBoss&&u.hp<=0&&combatVfx!=null)combatVfx.Emit(LegionCombatVfx.Kind.Shards,u.position,u.position,World.GameTime,LegionCombatVfx.BodyColor(u.definition.kind),1,u.entityId);if(units[u.slot]!=null){if(!u.IsEnemy&&!u.isDecoy&&u.hp<=0&&deathFade!=null)deathFade.Capture(units[u.slot],u.position.y);Boot.Pools.Release(units[u.slot].gameObject);units[u.slot]=null;}}
         private void OnDiscover(string id){Boot.LegionMeta.Discover(id);}
         private void OnFinish(RunResult result)
         {
-            Boot.LegionMeta.ClaimRun(result);ended=true;CancelAim();ClearMove();Boot.Pause.SetPaused(resultOwner,true);
+            Boot.LegionMeta.ClaimRun(result);LegionSfx.Play(result.victory?Sfx.Victory:Sfx.Defeat,.7f);ended=true;CancelAim();ClearMove();Boot.Pause.SetPaused(resultOwner,true);
             try{string dir=Path.Combine(Application.persistentDataPath,"legion-replays");Directory.CreateDirectory(dir);File.WriteAllLines(Path.Combine(dir,result.runId+".log"),journal);var files=new DirectoryInfo(dir).GetFiles("*.log");Array.Sort(files,(a,b)=>b.LastWriteTimeUtc.CompareTo(a.LastWriteTimeUtc));for(int i=20;i<files.Length;i++)files[i].Delete();}catch(Exception e){Debug.LogWarning("Local replay could not be saved: "+e.Message);}
             ShowResult();
         }
@@ -84,7 +92,7 @@ namespace Legion
                 commandIcons[i]=ui.Icon(r,LegionUiIcon.Kind.Command,.104f,.104f,.792f,.792f);
                 r.gameObject.SetActive(i<capacity);
             }
-            aimText=ui.Text(ui.Root,"按住战场移动 · 松开停止",.06f,.13f,.88f,.03f,23,LegionUi.Muted,TextAlignmentOptions.Center);
+            aimText=ui.Text(ui.Root,"按下并拖动控制方向 · 松开停止",.06f,.13f,.88f,.03f,23,LegionUi.Muted,TextAlignmentOptions.Center);
             commandDetails=ui.Box(ui.Root,"CommandDetails",.04f,.175f,.92f,.155f,LegionUi.Panel);
             commandDetailIcon=ui.Icon(commandDetails,LegionUiIcon.Kind.Command,.025f,.20f,.16f,.64f);
             commandDetailTitle=ui.Text(commandDetails,"",.21f,.67f,.74f,.25f,34,LegionUi.Amber);
@@ -122,10 +130,11 @@ namespace Legion
         private void LateUpdate()
         {
             if(World==null)return;
+            if(pickupView90==null)pickupView90=gameObject.AddComponent<ExperiencePickupView90>();pickupView90.Present(World);
             StreamTerrain();UpdateSupportVfx();if(deathFade!=null)deathFade.Present(Time.unscaledDeltaTime,World.Anchor.y,!ended&&(World.IsChoosing||manualPaused||backgroundPaused));
             battleCamera.orthographicSize=Boot.LegionMeta.Profile.cameraSize;
             var desired=new Vector3(World.Anchor.x,World.Anchor.y-.4f,-10);battleCamera.transform.position=Vector3.Lerp(battleCamera.transform.position,desired,1-Mathf.Exp(-8*Time.unscaledDeltaTime));
-            World.ViewHalfExtents=new Vector2(battleCamera.orthographicSize*battleCamera.aspect,battleCamera.orthographicSize);
+            World.ViewHalfExtents=new Vector2(7.2f*Mathf.Min(9f/16f,battleCamera.aspect),7.2f);
             float alpha=World.IsChoosing||Boot.Pause.IsPaused?1:accumulator/CombatWorld.TickInterval;
             foreach(var view in units)if(view!=null)view.Present(alpha,World.GameTime,World.Anchor.y,World.AnchorVelocity);
             for(int i=0;i<bullets.Length;i++){var p=World.Projectiles[i];if(p.active){if(bullets[i]==null)bullets[i]=Effect();bullets[i].Projectile(p,World.GameTime);}else if(bullets[i]!=null){Boot.Pools.Release(bullets[i].gameObject);bullets[i]=null;}}
@@ -135,10 +144,10 @@ namespace Legion
         private void RefreshHud()
         {
             battleCoinText.text="战币 "+World.BattleCoins;
-            header.text=(World.IsChallenge?"每日挑战":World.Stage.displayName)+"   "+TimeSpan.FromSeconds(World.GameTime).ToString(@"mm\:ss")+" / 10:00";
+            header.text=(World.IsChallenge?"每日挑战":World.Stage.displayName)+"   "+TimeSpan.FromSeconds(World.GameTime).ToString(@"mm\:ss");
             status.text="人口 "+World.Population+" / "+World.Build.PopulationCap;status.color=new Color(.32f,.94f,1f);
             xp.fillAmount=Mathf.Clamp01(World.Experience/CombatMath.ExperienceNeeded(World.Level));
-            bossText.text=World.GameTime<540?"间歇精英增援 / 05:00 传奇补给 / 09:00 关底Boss":"关底Boss · 10:00 前完成击破";
+            bossText.text=World.SpawningFinished?"停止增援 · 肃清剩余敌人":World.Stage.index<2?"坚持到增援结束，肃清敌人即可胜利":"等待关底Boss增援";
             bossHealth.enabled=false;
             foreach(var u in World.Entities)if(u.Alive&&u.IsBoss){var delta=u.position-World.Anchor;string dir=Mathf.Abs(delta.x)>Mathf.Abs(delta.y)?(delta.x>0?"东侧":"西侧"):(delta.y>0?"北侧":"南侧");bossText.text=dir+" "+u.definition.displayName+"   "+Mathf.CeilToInt(u.hp)+" / "+Mathf.CeilToInt(u.maxHp);bossHealth.enabled=true;bossHealth.fillAmount=u.hp/u.maxHp;}
             for(int i=0;i<8;i++)
@@ -245,7 +254,7 @@ namespace Legion
             ui.Text(modal,"战术暂停",0.08f,0.78f,0.84f,0.1f,56);ui.Button(modal,"继续作战",0.08f,0.57f,0.84f,0.11f,Resume);
             ui.Button(modal,"撤离并结算",0.08f,0.40f,0.84f,0.11f,ShowQuitConfirmation);
             ui.Button(modal,"设置",0.08f,0.29f,0.84f,0.07f,()=>LegionSettingsWindow.Show(ui));
-            ui.Text(modal,"按住战场移动；松开停止。\n点选指令后在战场释放，\n或从槽位拖动施放。",0.08f,0.08f,0.84f,0.16f,30,LegionUi.Muted);
+            ui.Text(modal,"按下并拖动控制方向；松开停止。\n点选指令后在战场释放，\n或从槽位拖动施放。",0.08f,0.08f,0.84f,0.16f,30,LegionUi.Muted);
         }
         private void ShowQuitConfirmation()
         {CloseModal();modal=ui.Modal("LegionQuit");ui.Text(modal,"确认撤离？",0.08f,0.7f,0.84f,0.1f,50);ui.Text(modal,"本局不支持中途续战。撤离或失败按存活时间折算金币，每局至少获得1金币；失败不掉落碎片。",0.08f,0.46f,0.84f,0.20f,34);ui.Button(modal,"继续战斗",0.08f,0.3f,0.4f,0.10f,Resume);ui.Button(modal,"确认撤离",0.52f,0.3f,0.4f,0.10f,()=>{manualPaused=false;Boot.Pause.SetPaused(manualOwner,false);World.Quit();});}
@@ -253,7 +262,8 @@ namespace Legion
         private void ShowResult()
         {
             CloseModal();RectTransform content;modal=ui.Popup("LegionResult",out content,.92f,.82f);var result=World.Result;
-            ui.Text(content,result.victory?"通关成功":"作战失败",.07f,.85f,.86f,.09f,58);ui.Text(content,result.reason,.07f,.79f,.86f,.045f,30,LegionUi.Accent);
+            bool campaignComplete=result.victory&&!result.isChallenge&&result.stageIndex==ProgressionRules.StageCount-1;
+            ui.Text(content,campaignComplete?"全章通关":result.victory?"通关成功":"作战失败",.07f,.85f,.86f,.09f,58);ui.Text(content,campaignComplete?"十章战线全部收复！可返回基地继续挑战旧关。":result.reason,.07f,.79f,.86f,.045f,30,LegionUi.Accent);
             ui.Text(content,"进度33% "+((result.starMask&1)!=0?"达成":"未达成")+"  /  进度67% "+((result.starMask&2)!=0?"达成":"未达成")+"  /  击败Boss "+((result.starMask&4)!=0?"达成":"未达成"),.07f,.73f,.86f,.05f,26,LegionUi.Accent);
             ui.Text(content,"存活 "+TimeSpan.FromSeconds(result.time).ToString(@"mm\:ss")+" · 生还 "+result.aliveAllies+"\n金币 +"+result.coinsAwarded+" · 随机碎片 +"+(result.fragmentTenthsAwarded/10)+"\n钻石 +"+result.diamondsAwarded+" · 胜利盲盒 +"+result.blindBoxesAwarded,.07f,.58f,.86f,.13f,29);
             string shards="";if(result.fragmentRewards!=null)foreach(var e in result.fragmentRewards.entries)if(e.kind==RewardKind.UnitFragment||e.kind==RewardKind.CommandFragment||e.kind==RewardKind.EnhancementFragment)shards+=e.name+" ×"+e.amount+"  ";
@@ -267,6 +277,7 @@ namespace Legion
         private void ReleasePause(){Boot.Pause.SetPaused(choiceOwner,false);Boot.Pause.SetPaused(manualOwner,false);Boot.Pause.SetPaused(aimOwner,false);Boot.Pause.SetPaused(backgroundOwner,false);Boot.Pause.SetPaused(resultOwner,false);}
         private void OnDestroy()
         {
+            MobileTouchFeedback94.HideJoystick();
             if(Boot==null)return;ReleaseSupportVfx();ReleasePause();foreach(var view in units)if(view!=null)Boot.Pools.Release(view.gameObject);foreach(var view in bullets)if(view!=null)Boot.Pools.Release(view.gameObject);foreach(var view in warnings)if(view!=null)Boot.Pools.Release(view.gameObject);if(aimView!=null)Boot.Pools.Release(aimView.gameObject);
         }
         private bool InBattle(Vector2 p)
@@ -279,31 +290,34 @@ namespace Legion
             return y>(deck!=null?deck.rect.height:0)+70*ui.Root.rect.width/1080f&&y<ui.Root.rect.height-(top!=null?top.rect.height:0);
         }
         private Vector2 ScreenWorld(Vector2 p){var v=battleCamera.ScreenToWorldPoint(new Vector3(p.x,p.y,10));return World.SafePosition(v);}
-        private void ClearMove(){mouseMoving=false;moveFinger=-1;World?.SetMoveInput(Vector2.zero);}
+        private Vector2 moveOrigin;
+        private void ClearMove(){mouseMoving=false;moveFinger=-1;World?.StopMoveInput();MobileTouchFeedback94.HideJoystick();}
+        private void BeginMovePointer(Vector2 p){moveOrigin=p;World.StopMoveInput();MobileTouchFeedback94.BeginJoystick(p);}
         private void MovePointer(Vector2 p)
-        {if(!InBattle(p)){ClearMove();return;}var anchorScreen=battleCamera.WorldToScreenPoint(World.Anchor);var delta=p-new Vector2(anchorScreen.x,anchorScreen.y);World.SetMoveInput(delta.magnitude<48*Screen.width/1080f?Vector2.zero:(ScreenWorld(p)-World.Anchor).normalized);}
+        {World.SetMoveInput(MobileTouchFeedback94.Direction(moveOrigin,p,12*Screen.width/1080f));MobileTouchFeedback94.DragJoystick(moveOrigin,p);}
         private void ReadInput()
         {
             if(cameraZoomDragging||ended||World.IsChoosing||manualPaused||backgroundPaused||Boot.UI.IsOpen("LegionSettings")){ClearMove();return;}
+            bool touchHeld=false;
+            if(Touchscreen.current!=null)
+            {
+                foreach(var touch in Touchscreen.current.touches)
+                {
+                    int id=touch.touchId.ReadValue();var phase=touch.phase.ReadValue();var p=touch.position.ReadValue();touchHeld|=touch.press.isPressed;
+                    if(aimSlot>=0&&aimReleased){if(touch.press.isPressed)UpdateAim(p);if(phase==UnityEngine.InputSystem.TouchPhase.Ended&&InBattle(p))ReleaseAim(p);continue;}
+                    if(aimSlot<0&&moveFinger<0&&phase==UnityEngine.InputSystem.TouchPhase.Began&&InBattle(p)){moveFinger=id;mouseMoving=false;BeginMovePointer(p);}
+                    if(moveFinger==id){if(phase==UnityEngine.InputSystem.TouchPhase.Ended||phase==UnityEngine.InputSystem.TouchPhase.Canceled)ClearMove();else MovePointer(p);}
+                }
+                if(moveFinger>=0||touchHeld)return;
+            }
             var mouse=Mouse.current;
             if(mouse!=null)
             {
                 Vector2 p=mouse.position.ReadValue();
                 if(aimSlot>=0&&aimReleased){UpdateAim(p);if(mouse.leftButton.wasReleasedThisFrame&&InBattle(p))ReleaseAim(p);return;}
-                if(mouse.leftButton.wasPressedThisFrame&&InBattle(p)){mouseMoving=true;moveFinger=-1;}
-                if(mouse.leftButton.wasReleasedThisFrame)mouseMoving=false;
+                if(aimSlot<0&&mouse.leftButton.wasPressedThisFrame&&InBattle(p)){mouseMoving=true;moveFinger=-1;BeginMovePointer(p);}
+                if(mouse.leftButton.wasReleasedThisFrame&&mouseMoving)ClearMove();
                 if(mouseMoving){MovePointer(p);return;}
-            }
-            if(Touchscreen.current!=null)
-            {
-                foreach(var touch in Touchscreen.current.touches)
-                {
-                    int id=touch.touchId.ReadValue();var phase=touch.phase.ReadValue();var p=touch.position.ReadValue();
-                    if(aimSlot>=0&&aimReleased){if(touch.press.isPressed)UpdateAim(p);if(phase==UnityEngine.InputSystem.TouchPhase.Ended&&InBattle(p))ReleaseAim(p);continue;}
-                    if(moveFinger<0&&phase==UnityEngine.InputSystem.TouchPhase.Began&&InBattle(p))moveFinger=id;
-                    if(moveFinger==id){if(phase==UnityEngine.InputSystem.TouchPhase.Ended||phase==UnityEngine.InputSystem.TouchPhase.Canceled){moveFinger=-1;World.SetMoveInput(Vector2.zero);}else MovePointer(p);}
-                }
-                if(moveFinger>=0)return;
             }
             World.SetMoveInput(aimSlot>=0?Vector2.zero:Boot.Input.ReadMove());
         }
@@ -318,7 +332,7 @@ namespace Legion
         public void UpdateAim(Vector2 screen){aimScreen=screen;if(Vector2.Distance(screen,aimStart)>12*Screen.width/1080f)aimDragged=true;}
         public void ReleaseAim(Vector2 screen)
         {if(aimSlot<0)return;aimReleased=true;aimScreen=screen;if(InBattle(screen)){if(World.CastCommand(aimSlot,ScreenWorld(screen)))CancelAim();}else if(aimDragged||screen.y>Screen.height*.125f)CancelAim();}
-        public void CancelAim(){if(battleHud!=null)battleHud.Hide();aimSlot=-1;aimReleased=false;if(commandDetails!=null)commandDetails.gameObject.SetActive(false);if(Boot!=null)Boot.Pause.SetPaused(aimOwner,false);if(aimView!=null){Boot.Pools.Release(aimView.gameObject);aimView=null;}if(aimText!=null)aimText.text="按住战场移动 · 松开停止";}
+        public void CancelAim(){if(battleHud!=null)battleHud.Hide();aimSlot=-1;aimReleased=false;if(commandDetails!=null)commandDetails.gameObject.SetActive(false);if(Boot!=null)Boot.Pause.SetPaused(aimOwner,false);if(aimView!=null){Boot.Pools.Release(aimView.gameObject);aimView=null;}if(aimText!=null)aimText.text="按下并拖动控制方向 · 松开停止";}
         private void OnApplicationPause(bool paused){backgroundPaused=paused;if(World==null||Boot==null)return;ClearMove();CancelAim();Boot.Pause.SetPaused(backgroundOwner,paused);}
         private void OnApplicationFocus(bool focused){OnApplicationPause(!focused);}
     }

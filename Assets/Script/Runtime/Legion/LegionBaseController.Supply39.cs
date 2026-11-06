@@ -13,6 +13,7 @@ namespace Legion
         {return ui.Box(content,name,x,1-(top+height)/SupplyHeight,width,height/SupplyHeight,color);}
         private void DrawSupply()
         {
+            if(ui.Root.GetComponent<UiFontAtlasRepair>()==null)ui.Root.gameObject.AddComponent<UiFontAtlasRepair>();
             var p=Meta.Profile;var content=ui.Scroll(body,0,0,1,1,SupplyHeight);
             content.parent.GetComponent<ScrollRect>().scrollSensitivity=35;var hitArea=UiSceneComponent.Get<Image>(content.parent.gameObject);hitArea.color=Color.clear;hitArea.raycastTarget=true;
             var title=SupplyBox(content,"SupplyTitle",0,85,0,1,new Color(.15f,.29f,.27f));ui.Text(title,"补给",0,0,1,1,58,Color.white,TextAlignmentOptions.Center);
@@ -25,7 +26,7 @@ namespace Legion
             TaskInk(blind,"胜利盲盒 ×"+p.blindBoxes,.18f,.06f,.52f,.88f,34);
             PaintedButton(blind,"开启",.73f,.08f,.25f,.84f,()=>RewardAct(Meta.OpenBlindBox),p.blindBoxes>0,"ButtonGreen",40);
             var daily=SupplyBox(content,"DailySection",610,960,0,1,new Color(.22f,.39f,.34f));SupplyText(daily,"每日补给",.025f,1-76f/960,.95f,76f/960,62);
-            int[] amounts={80,10,1,2,3,8,120,15,400};
+            int[] amounts={Meta.SupplyCoins(0),10,1,2,3,8,Meta.SupplyCoins(6),15,Meta.SupplyCoins(8)};
             for(int i=0;i<9;i++)
             {
                 int n=i,need=LegionMetaService.DailyAdNeeds[i];bool claimed=(p.dailySupplyMask&(1<<i))!=0,voucherAllowed=i!=3&&i!=5;

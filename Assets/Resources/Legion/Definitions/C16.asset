@@ -15,18 +15,18 @@ MonoBehaviour:
   id: C16
   displayName: "\u524D\u7EBF\u8FDE\u643A"
   requiredUnit: U01
-  description: "\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
+  description: "\u76FE\u536B\u81F3\u5C114\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
   category: 1
   rare: 1
   weight: 5
   maxStacks: 1
-  requiredCount: 2
+  requiredCount: 4
   effects:
   - effectId: C16
     targetTag: U01
     multiplierGroup: run_additive
     undoRule: run_end
-    visibleText: "\u76FE\u536B\u81F3\u5C112\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
+    visibleText: "\u76FE\u536B\u81F3\u5C114\u540D\u65F6\uFF0C\u63D0\u5347\u9644\u8FD1\u6B65\u67AA\u624B\u706B\u529B\u3002"
     operation: 0
     value: 0.15
     duration: 0

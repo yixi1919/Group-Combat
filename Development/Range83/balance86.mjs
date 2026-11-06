@@ -1,0 +1,2 @@
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const w=await SpreadsheetFile.importXlsx(await FileBlob.load('Development/Balance/军团数值平衡表-85更新.xlsx'));const s=w.worksheets.getItemAt(0);const rows=s.getRange('A1:X100').values;for(let i=0;i<rows.length;i++)if(rows[i][1]==='B02')s.getRange(`H${i+1}`).values=[[6864]];await(await SpreadsheetFile.exportXlsx(w)).save('Development/Balance/军团数值平衡表-86更新.xlsx');console.log('B02 HP saved 6864');

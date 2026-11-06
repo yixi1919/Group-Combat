@@ -27,6 +27,24 @@ MonoBehaviour:
   - 0
   - 0
   - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   enemyIds:
   - E01
   - E02
@@ -38,6 +56,24 @@ MonoBehaviour:
   - E08
   - E09
   - E10
+  - E16
+  - E22
+  - E26
+  - E11
+  - E17
+  - E20
+  - E27
+  - E12
+  - E13
+  - E21
+  - E28
+  - E15
+  - E23
+  - E14
+  - E25
+  - E18
+  - E19
+  - E24
   hordeIds: []
   eliteIds: []
   summonIds: []

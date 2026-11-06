@@ -16,6 +16,8 @@ namespace Legion
         public Image portrait;
         public GameObject unknown,stats,bossTag,behaviorDiagram;
         public Button back,topBack;
+        public Button previousPage,nextPage;
+        int page;Action<UnitDefinitionSO> selectEnemy;
         public Button[] tabs,targets;
         public string selectedId="E01";
         UnitDefinitionSO[] definitions;
@@ -33,6 +35,8 @@ namespace Legion
         }
         void OnEnable()
         {
+            if(previousPage!=null){previousPage.onClick.RemoveAllListeners();previousPage.onClick.AddListener(()=>TurnPage(-1));}
+            if(nextPage!=null){nextPage.onClick.RemoveAllListeners();nextPage.onClick.AddListener(()=>TurnPage(1));}
             if(topBack!=null&&back!=null){topBack.onClick.RemoveAllListeners();topBack.onClick.AddListener(()=>back.onClick.Invoke());}
             if(tabs==null)return;
             for(int i=0;i<tabs.Length;i++){int n=i;if(tabs[i]==null)continue;tabs[i].onClick.RemoveAllListeners();tabs[i].onClick.AddListener(()=>Navigate(n));}
@@ -43,7 +47,8 @@ namespace Legion
             foreach(var page in host.GetComponentsInChildren<Ui56Codex>())if(page.transform.parent==host){var panel=page.GetComponent<UiPanel>();if(boot!=null)boot.UI.Unregister(panel);page.gameObject.SetActive(false);if(Application.isPlaying)Destroy(page.gameObject);else DestroyImmediate(page.gameObject);}
             if(targets!=null&&targets[index]!=null)targets[index].onClick.Invoke();
         }
-        public void BindList(UnitDefinitionSO[] enemies){definitions=enemies;OnEnable();Refresh();}
+        public void BindList(UnitDefinitionSO[] enemies,Action<UnitDefinitionSO> select=null){definitions=enemies;selectEnemy=select;page=0;OnEnable();Refresh();}
+        void TurnPage(int direction){if(definitions==null||entries==null||entries.Length==0)return;page=Mathf.Clamp(page+direction,0,(definitions.Length-1)/entries.Length);LegionSfx.Play(Sfx.Click,.3f);Refresh();}
         public void BindEnemy(UnitDefinitionSO enemy,UnitDefinitionSO[] enemies){selectedId=enemy.id;definitions=enemies;OnEnable();Refresh();}
         public void Refresh()
         {
@@ -51,18 +56,23 @@ namespace Legion
             if(definitions==null){var config=boot?.LegionConfig?.Data??Resources.Load<LegionGameConfig>("Legion/GameConfig");if(config==null)return;definitions=config.units.Where(d=>d.IsEnemy).OrderBy(d=>d.IsBoss).ThenBy(d=>d.id,StringComparer.Ordinal).ToArray();}
             if(overview)
             {
-                if(entries==null)return;int count=0;
-                for(int i=0;i<entries.Length&&i<definitions.Length;i++)
+                if(entries==null||entries.Length==0)return;int count=profile==null?0:definitions.Count(d=>profile.discovered.Contains(d.id));int pages=Mathf.Max(1,Mathf.CeilToInt(definitions.Length/(float)entries.Length));
+                if(previousPage!=null){previousPage.gameObject.SetActive(page>0);previousPage.interactable=page>0;}
+                if(nextPage!=null){nextPage.gameObject.SetActive(page<pages-1);nextPage.interactable=page<pages-1;}
+                for(int i=0;i<entries.Length;i++)
                 {
-                    var e=entries[i];var d=definitions[i];e.definition=d;bool known=profile!=null&&profile.discovered.Contains(d.id);if(known)count++;
-                    e.title.text=known?d.displayName:"未发现";e.art.sprite=known?EnemyArt(d):Resources.Load<Sprite>("Art/FieldScifi02/E01_Crawler");e.art.color=known?Color.white:Color.black;e.question.gameObject.SetActive(!known);e.boss.SetActive(known&&d.IsBoss);
+                    var e=entries[i];int entryIndex=page*entries.Length+i;e.button.gameObject.SetActive(entryIndex<definitions.Length);if(entryIndex>=definitions.Length){e.definition=null;continue;}
+                    var d=definitions[entryIndex];e.definition=d;bool known=profile!=null&&profile.discovered.Contains(d.id);
+                    if(selectEnemy!=null){e.button.onClick.RemoveAllListeners();e.button.onClick.AddListener(()=>{LegionSfx.Play(Sfx.Click,.3f);selectEnemy(d);});}
+                    e.title.text=known?d.displayName:"未发现";e.art.sprite=known?EnemyArt(d):Resources.Load<Sprite>("Art/FieldScifi02/E01_Crawler");e.art.color=known?CampaignProgression.VariantColor(d.id):Color.black;e.question.gameObject.SetActive(!known);e.boss.SetActive(known&&d.IsBoss);
                     var skin=e.button.GetComponent<Ui55Skin>();skin.normal=Art(!known?"UnknownCard":d.IsBoss?"BossCard":"EnemyCard");skin.disabled=skin.normal;skin.Apply(e.button.image,"Panel");e.button.interactable=known;
                 }
-                if(found!=null)found.text="已发现 <color=#FFD938>"+count+"</color> / "+definitions.Length;
+                if(found!=null)found.text="已发现 <color=#FFD938>"+count+"</color> / "+definitions.Length+"   "+(page+1)+"/"+pages;
                 return;
             }
             var enemy=definitions.FirstOrDefault(d=>d.id==selectedId);if(enemy==null)return;bool discovered=profile!=null&&profile.discovered.Contains(enemy.id);int index=Array.IndexOf(definitions,enemy);
             enemyName.text=discovered?enemy.displayName:"未发现";number.text=(index+1).ToString("00")+" / "+definitions.Length.ToString("00");portrait.sprite=discovered?EnemyArt(enemy):null;portrait.enabled=discovered;unknown.SetActive(!discovered);bossTag.SetActive(discovered&&enemy.IsBoss);
+            portrait.color=CampaignProgression.VariantColor(enemy.id);
             armorTag.text=discovered?(enemy.heavy?"重甲":"轻甲"):"未知";biologyTag.text=discovered?(enemy.mechanical?"机械":"生物"):"未知";
             health.text=discovered?EnemyRatings82.Health(enemy):"—";armor.text=discovered?EnemyRatings82.Armor(enemy):"—";attack.text=discovered?EnemyRatings82.Attack(enemy):"—";speed.text=discovered?EnemyRatings82.Speed(enemy):"—";
             behavior.text=discovered?Behavior(enemy):"击破此敌军后\n解锁详细资料";

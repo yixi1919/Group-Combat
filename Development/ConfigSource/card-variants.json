@@ -663,5 +663,47 @@
     "rarity": "传奇",
     "quantity": 1,
     "effectMultiplier": 1
+  },
+  {
+    "id": "C43_Common",
+    "familyId": "C43",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C43_Rare",
+    "familyId": "C43",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C43_Legendary",
+    "familyId": "C43",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
+  },
+  {
+    "id": "C44_Common",
+    "familyId": "C44",
+    "rarity": "普通",
+    "quantity": 1,
+    "effectMultiplier": 1
+  },
+  {
+    "id": "C44_Rare",
+    "familyId": "C44",
+    "rarity": "稀有",
+    "quantity": 1,
+    "effectMultiplier": 2
+  },
+  {
+    "id": "C44_Legendary",
+    "familyId": "C44",
+    "rarity": "传奇",
+    "quantity": 1,
+    "effectMultiplier": 3
   }
 ]

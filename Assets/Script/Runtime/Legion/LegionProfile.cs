@@ -20,6 +20,7 @@ namespace Legion
         public string balanceVersion="0.3",playerLocalId=Guid.NewGuid().ToString("N");
         public int diamonds,stamina=100,commandSlots=3,firstClearDiamondMask;
         public long staminaTick;
+        public int pendingAdmissionCost;public bool pendingAdmissionChallenge;public string pendingAdmissionDay="";
         public float cameraSize=4.8f;public int cameraRevision,campaignRevision;
         public int starRevision;
         public bool[] stageChestClaimed=new bool[ProgressionRules.StageCount];

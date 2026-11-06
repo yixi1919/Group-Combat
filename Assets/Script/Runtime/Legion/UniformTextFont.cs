@@ -9,12 +9,9 @@ namespace Legion
     {
         static bool updating;
         static readonly Regex Tags=new Regex("<[^>]*>");
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-        static void Initialize()
+        public static void Validate(Transform root)
         {
-            TMPro_EventManager.TEXT_CHANGED_EVENT.Remove(OnTextChanged);
-            TMPro_EventManager.TEXT_CHANGED_EVENT.Add(OnTextChanged);
-            foreach(var text in Resources.FindObjectsOfTypeAll<TMP_Text>())OnTextChanged(text);
+            foreach(var text in root.GetComponentsInChildren<TMP_Text>(true))if(text.enabled&&text.gameObject.activeInHierarchy)OnTextChanged(text);
         }
         static bool Covers(TMP_FontAsset font,string text)
         {
