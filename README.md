@@ -10,8 +10,6 @@ Unity 竖屏移动端军团生存游戏。招募、融合与指令组成核心�
 
 电脑开发快捷键：F1大量资源，F2全部资源归零（含体力），F3重置长期成长，N完成最新未通关副本。
 
-建议远程仓库名：`biehuang-wo-you-yige-juntuan`；项目中文名称保留在本README与仓库描述中。
-
 数值工作流：[可导入Excel](Development/Balance/军团数值平衡表.xlsx) · [从填表到SO的操作教程](Development/Balance/数值驱动上手流程.md)。Unity菜单：Legion > Balance。
 
 历史0.5.0我方美术：[立绘与站场总览](Development/Verification22/allied-field-and-portraits.png) · [素材与生成记录](ArtProduction/AlliedIndustrial08/README.md)。
